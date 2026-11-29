@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -557,7 +556,6 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           </div>
           <p id="authSyncStatus" class="text-[11px] text-emerald-700 font-semibold mt-3">Tiến độ khách được lưu trên thiết bị này.</p>
-          <button id="studentProfileMenuButton" onclick="openBaobeiStudentProfileModal(true); document.getElementById('accountMenu')?.classList.add('hidden');" class="hidden mt-3 w-full rounded-xl bg-purple-50 hover:bg-purple-100 px-3 py-2 text-xs font-bold text-panda-purple">Hồ sơ học viên</button>
           <button id="signOutButton" onclick="signOutBaobei()" class="hidden mt-3 w-full rounded-xl bg-gray-50 hover:bg-red-50 px-3 py-2 text-xs font-bold text-red-600">Đăng xuất</button>
           </div>
           </div>
@@ -2218,6 +2216,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  function startAdventureLesson(lessonId) {
  const id = Number(lessonId) || 1;
+ if (!baobeiUser) return requireLearnerLogin(() => startAdventureLesson(id), 'Đăng nhập để bắt đầu nhiệm vụ phiêu lưu và lưu chương đang học.');
+ state.currentAdventureId = id;
+ if (id > 18) { activeStudyLevel='hsk4'; state.studyLevel='hsk4'; hsk4ActiveLesson=id-18; state.hsk4ActiveLesson=hsk4ActiveLesson; }
+ else { activeStudyLevel='hsk3'; state.studyLevel='hsk3'; state.currentLessonId=id; }
+ persistLearnerProfile();
  openAdventureDetail(id);
  }
 
@@ -2226,12 +2229,12 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // =========================================================================
  const STORAGE_KEY = 'baobei_panda_hsk3_state_v1';
  let baobeiUser = null;
- let baobeiStudentProfile = null;
  let baobeiAuth = null;
  let baobeiDb = null;
  let cloudSaveTimer = null;
  let cloudSyncBusy = false;
  let firebaseInitialized = false;
+ let pendingStudyAction = null;
 
  function scopedStorageKey(uid = baobeiUser?.uid || 'guest') {
  return `${STORAGE_KEY}_${uid}`;
@@ -2248,7 +2251,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  function defaultLearningState() {
  return {
- currentLessonId: 1, currentAdventureId: 1, reviewProgress: {}, xp: 0, streak: 1,
+ currentLessonId: 1, currentAdventureId: 1, studyLevel: 'hsk3', hsk4ActiveLesson: 1,
+ reviewProgress: {}, xp: 0, streak: 1,
  lastStudyDate: new Date().toDateString(),
  mastered: {}, matchRecords: {}
  };
@@ -2256,6 +2260,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  let state = {
  currentLessonId: 1,
  currentAdventureId: 1,
+ studyLevel: 'hsk3',
+ hsk4ActiveLesson: 1,
  reviewProgress: {},
  xp: 0,
  streak: 1,
@@ -2351,7 +2357,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  try {
  await baobeiDb.collection('users').doc(uid).collection('appData').doc('progress').set({
  state: snapshot,
- schemaVersion: 1,
+ studyLevel: activeStudyLevel || snapshot.studyLevel || 'hsk3',
+ currentLessonId: snapshot.currentLessonId || 1,
+ currentAdventureId: snapshot.currentAdventureId || 1,
+ hsk4ActiveLesson: hsk4ActiveLesson || snapshot.hsk4ActiveLesson || 1,
+ schemaVersion: 2,
  updatedAt: firebase.firestore.FieldValue.serverTimestamp()
  }, { merge: true });
  const status = document.getElementById('authSyncStatus');
@@ -2369,6 +2379,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  try {
  const progressRef = baobeiDb.collection('users').doc(user.uid).collection('appData').doc('progress');
  const doc = await progressRef.get();
+ const profileRef = baobeiDb.collection('users').doc(user.uid);
+ const profileDoc = await profileRef.get();
+ const profile = profileDoc.exists ? profileDoc.data() : {};
  if (doc.exists && doc.data()?.state) {
  state = { ...defaultLearningState(), ...doc.data().state };
  } else {
@@ -2376,22 +2389,34 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const guestState = readStoredState('guest');
  if (guestState) state = { ...defaultLearningState(), ...guestState };
  }
+ // Restore course and lesson selection from the learner profile if present.
+ state.studyLevel = profile.studyLevel || state.studyLevel || 'hsk3';
+ state.currentLessonId = profile.currentLessonId || state.currentLessonId || 1;
+ state.currentAdventureId = profile.currentAdventureId || state.currentAdventureId || 1;
+ state.hsk4ActiveLesson = profile.hsk4ActiveLesson || state.hsk4ActiveLesson || 1;
+ activeStudyLevel = state.studyLevel === 'hsk4' ? 'hsk4' : 'hsk3';
+ hsk4ActiveLesson = Number(state.hsk4ActiveLesson) || 1;
+ try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {}
  localStorage.setItem(scopedStorageKey(user.uid), JSON.stringify(state));
- const userRef=baobeiDb.collection('users').doc(user.uid);
- const userDoc=await userRef.get();
- const userData=userDoc.exists?(userDoc.data()||{}):{};
- baobeiStudentProfile=userData.studentProfile||null;
- await userRef.set({
+ await profileRef.set({
  uid: user.uid,
  displayName: user.displayName || '',
  email: user.email || '',
  photoURL: user.photoURL || '',
+ studyLevel: activeStudyLevel,
+ currentLessonId: state.currentLessonId,
+ currentAdventureId: state.currentAdventureId,
+ hsk4ActiveLesson: hsk4ActiveLesson,
  lastLoginAt: firebase.firestore.FieldValue.serverTimestamp()
  }, { merge: true });
  if (!doc.exists) {
  await progressRef.set({
  state: JSON.parse(JSON.stringify(state)),
- schemaVersion: 1,
+ studyLevel: activeStudyLevel || state.studyLevel || 'hsk3',
+ currentLessonId: state.currentLessonId || 1,
+ currentAdventureId: state.currentAdventureId || 1,
+ hsk4ActiveLesson: hsk4ActiveLesson || state.hsk4ActiveLesson || 1,
+ schemaVersion: 2,
  createdAt: firebase.firestore.FieldValue.serverTimestamp(),
  updatedAt: firebase.firestore.FieldValue.serverTimestamp()
  }, { merge: true });
@@ -2403,7 +2428,6 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  cloudSyncBusy = false;
  renderAuthUI();
  refreshAfterAccountSync();
- if(baobeiUser && (!baobeiStudentProfile || !baobeiStudentProfile.fullName || !baobeiStudentProfile.chineseLevel)) openBaobeiStudentProfileModal(false);
  }
  }
 
@@ -2421,6 +2445,37 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  }
 
+ function requireLearnerLogin(action, message='Đăng nhập hoặc tạo tài khoản để bắt đầu học và lưu tiến độ nhé!') {
+   if (baobeiUser) return true;
+   pendingStudyAction = typeof action === 'function' ? action : null;
+   openBaobeiAuthModal('login');
+   const subtitle = document.getElementById('authModalSubtitle');
+   if (subtitle) subtitle.textContent = message;
+   showAuthModalMessage('Bạn cần đăng nhập để mở bài học. Tiến độ và trình độ sẽ được lưu riêng cho tài khoản của bạn.');
+   return false;
+ }
+ function runPendingStudyAction() {
+   if (!baobeiUser || !pendingStudyAction) return;
+   const action = pendingStudyAction;
+   pendingStudyAction = null;
+   closeBaobeiAuthModal();
+   setTimeout(() => { try { action(); } catch(error) { console.error('Pending study action failed:', error); } }, 0);
+ }
+ function persistLearnerProfile() {
+   state.studyLevel = activeStudyLevel || 'hsk3';
+   state.hsk4ActiveLesson = Number(hsk4ActiveLesson) || 1;
+   saveState();
+   if (baobeiUser && baobeiDb) {
+     baobeiDb.collection('users').doc(baobeiUser.uid).set({
+       studyLevel: state.studyLevel,
+       currentLessonId: state.currentLessonId || 1,
+       currentAdventureId: state.currentAdventureId || 1,
+       hsk4ActiveLesson: state.hsk4ActiveLesson,
+       lastStudyAt: firebase.firestore.FieldValue.serverTimestamp()
+     }, { merge: true }).catch(error => console.error('Learner profile save failed:', error));
+   }
+ }
+
  function renderAuthUI() {
  const button = document.getElementById('authButton');
  const buttonText = document.getElementById('authButtonText');
@@ -2435,10 +2490,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (buttonText) buttonText.textContent = baobeiUser.displayName?.split(' ')[0] || 'Tài khoản';
  if (buttonIcon) buttonIcon.innerHTML = baobeiUser.photoURL ? `<img src="${baobeiUser.photoURL}" alt="" />` : '';
  if (avatar) avatar.src = baobeiUser.photoURL || 'assets/panda-logo.png';
- if (name) name.textContent = baobeiStudentProfile?.fullName || baobeiUser.displayName || 'Baobei learner';
- const profileMenuBtn=document.getElementById('studentProfileMenuButton'); if(profileMenuBtn)profileMenuBtn.classList.remove('hidden');
+ if (name) name.textContent = baobeiUser.displayName || 'Baobei learner';
  if (email) email.textContent = baobeiUser.email || '';
- if (status) status.textContent = baobeiStudentProfile?.chineseLevel ? `Hồ sơ học viên · ${baobeiStudentProfile.chineseLevel}` : 'Tiến độ đang đồng bộ với tài khoản.';
+ if (status) status.textContent = ' Tiến độ đang đồng bộ với tài khoản Google.';
  if (signOut) signOut.classList.remove('hidden');
  } else {
  if (buttonText) buttonText.textContent = 'Đăng nhập';
@@ -2448,46 +2502,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (email) email.textContent = 'Chưa đăng nhập';
  if (status) status.textContent = 'Tiến độ khách được lưu trên thiết bị này.';
  if (signOut) signOut.classList.add('hidden');
- const profileMenuBtn=document.getElementById('studentProfileMenuButton'); if(profileMenuBtn)profileMenuBtn.classList.add('hidden');
- baobeiStudentProfile=null;
  }
- }
-
-
- function openBaobeiStudentProfileModal(editMode=true) {
-   if(!baobeiUser) { openBaobeiAuthModal('login'); return; }
-   const modal=document.getElementById('baobeiStudentProfileModal'); if(!modal) return;
-   const p=baobeiStudentProfile||{};
-   const set=(id,v)=>{const e=document.getElementById(id);if(e)e.value=v??'';};
-   set('studentFullName',p.fullName||baobeiUser.displayName||''); set('studentBirthYear',p.birthYear||'');
-   set('studentPhone',p.phone||'');
-   set('studentChineseLevel',p.chineseLevel||''); set('studentLearningGoal',p.learningGoal||''); set('studentLearningNote',p.note||'');
-   const later=document.getElementById('studentProfileLaterButton'); if(later)later.classList.toggle('hidden',!editMode);
-   const msg=document.getElementById('studentProfileMessage');if(msg){msg.classList.add('hidden');msg.textContent='';}
-   modal.classList.remove('hidden');modal.classList.add('flex');
- }
- function closeBaobeiStudentProfileModal(){const m=document.getElementById('baobeiStudentProfileModal');if(m){m.classList.add('hidden');m.classList.remove('flex');}}
- async function saveBaobeiStudentProfile(event){
-   event.preventDefault();
-   const msg=document.getElementById('studentProfileMessage');
-   if(!baobeiUser||!baobeiDb){if(msg){msg.textContent='Bạn cần đăng nhập và kết nối Firestore để lưu hồ sơ.';msg.classList.remove('hidden');}return;}
-   const fullName=document.getElementById('studentFullName')?.value.trim()||'';
-   const yearRaw=document.getElementById('studentBirthYear')?.value||'';const birthYear=yearRaw?Number(yearRaw):null;
-   const phone=document.getElementById('studentPhone')?.value.trim()||'';
-   const chineseLevel=document.getElementById('studentChineseLevel')?.value||'';
-   const learningGoal=document.getElementById('studentLearningGoal')?.value||'';
-   const note=document.getElementById('studentLearningNote')?.value.trim()||'';
-   if(!fullName||!chineseLevel){if(msg){msg.textContent='Vui lòng điền họ tên và trình độ tiếng Trung.';msg.classList.remove('hidden');}return;}
-   if(birthYear&&(!Number.isInteger(birthYear)||birthYear<1900||birthYear>new Date().getFullYear())){if(msg){msg.textContent='Năm sinh chưa hợp lệ.';msg.classList.remove('hidden');}return;}
-   if(phone&&!/^\+?[0-9\s().-]{9,18}$/.test(phone)){if(msg){msg.textContent='Số điện thoại chưa hợp lệ. Vui lòng kiểm tra lại.';msg.classList.remove('hidden');}return;}
-   const btn=document.getElementById('studentProfileSaveButton');if(btn){btn.disabled=true;btn.textContent='Đang lưu...';}
-   try{
-     const profile={fullName,birthYear,phone,chineseLevel,learningGoal,note,updatedAt:firebase.firestore.FieldValue.serverTimestamp()};
-     await baobeiDb.collection('users').doc(baobeiUser.uid).set({studentProfile:profile,displayName:fullName,email:baobeiUser.email||'',uid:baobeiUser.uid},{merge:true});
-     if(baobeiUser.displayName!==fullName)await baobeiUser.updateProfile({displayName:fullName});
-     baobeiStudentProfile={fullName,birthYear,phone,chineseLevel,learningGoal,note};renderAuthUI();closeBaobeiStudentProfileModal();showToast('Đã lưu hồ sơ học viên thành công!');
-   }catch(error){console.error('Student profile save failed:',error);if(msg){msg.textContent='Chưa lưu được hồ sơ. Kiểm tra Firestore Rules và thử lại.';msg.classList.remove('hidden');}}
-   finally{if(btn){btn.disabled=false;btn.textContent='Lưu hồ sơ học viên';}}
  }
 
  function handleAccountButton() {
@@ -2525,13 +2540,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if(loginBtn) loginBtn.className=register?'rounded-xl bg-panda-soft text-panda-purple py-2.5 text-xs font-extrabold':'rounded-xl bg-panda-purple text-white py-2.5 text-xs font-extrabold';
  if(registerBtn) registerBtn.className=register?'rounded-xl bg-panda-purple text-white py-2.5 text-xs font-extrabold':'rounded-xl bg-panda-soft text-panda-purple py-2.5 text-xs font-extrabold';
  const password=document.getElementById('authPasswordInput');
- if(password) { password.autocomplete=register?'new-password':'current-password'; password.minLength=register?8:1; }
- const confirmWrap=document.getElementById('authPasswordConfirmWrap');
- const confirmInput=document.getElementById('authPasswordConfirmInput');
- const rules=document.getElementById('authPasswordRules');
- if(confirmWrap) confirmWrap.classList.toggle('hidden',!register);
- if(confirmInput) { confirmInput.required=register; confirmInput.value=''; }
- if(rules) rules.classList.toggle('hidden',!register);
+ if(password) password.autocomplete=register?'new-password':'current-password';
  const msg=document.getElementById('authModalMessage'); if(msg){msg.classList.add('hidden');msg.textContent='';}
  }
  function showAuthModalMessage(message) {
@@ -2548,22 +2557,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const password=document.getElementById('authPasswordInput')?.value || '';
  const name=document.getElementById('authDisplayName')?.value.trim();
  const isRegister=!document.getElementById('authDisplayNameWrap')?.classList.contains('hidden');
- const passwordConfirm=document.getElementById('authPasswordConfirmInput')?.value || '';
- if(isRegister) {
-   const strongPassword=/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}$/;
-   if(!strongPassword.test(password)) { showAuthModalMessage('Mật khẩu cần tối thiểu 8 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt.'); return; }
-   if(password!==passwordConfirm) { showAuthModalMessage('Hai lần nhập mật khẩu chưa trùng khớp.'); return; }
- }
  const submit=document.getElementById('authSubmitButton');
  if(submit){submit.disabled=true;submit.textContent='Đang xử lý...';}
  try {
    if(isRegister) {
      const credential=await baobeiAuth.createUserWithEmailAndPassword(email,password);
      if(name) await credential.user.updateProfile({displayName:name});
-     baobeiUser=credential.user;
-     renderAuthUI();
      closeBaobeiAuthModal();
-     showToast('Tạo tài khoản thành công! Hãy hoàn thiện hồ sơ học viên nhé.');
+     showToast('Tạo tài khoản thành công! Hồ sơ học viên sẽ được lưu theo tài khoản.');
    } else {
      await baobeiAuth.signInWithEmailAndPassword(email,password);
      closeBaobeiAuthModal();
@@ -2573,7 +2574,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    const messages={
      'auth/email-already-in-use':'Email này đã được đăng ký. Hãy đăng nhập nhé.',
      'auth/invalid-email':'Địa chỉ email chưa hợp lệ.',
-     'auth/weak-password':'Mật khẩu cần tối thiểu 8 ký tự theo quy tắc bảo mật.',
+     'auth/weak-password':'Mật khẩu cần ít nhất 6 ký tự.',
      'auth/user-not-found':'Không tìm thấy tài khoản với email này.',
      'auth/wrong-password':'Mật khẩu chưa chính xác.',
      'auth/invalid-credential':'Email hoặc mật khẩu chưa chính xác.',
@@ -2655,6 +2656,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  state = { ...defaultLearningState(), ...(readStoredState('guest') || {}) };
  refreshAfterAccountSync();
  }
+ if (user) runPendingStudyAction();
  });
  } catch (error) {
  console.error('Firebase initialization failed:', error);
@@ -2689,7 +2691,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    return LESSONS.find(l => l.id === state.currentLessonId) || LESSONS[0];
  }
  function setStudyLevel(level) {
-   activeStudyLevel = level === 'hsk4' ? 'hsk4' : 'hsk3';
+   const targetLevel = level === 'hsk4' ? 'hsk4' : 'hsk3';
+   if (!baobeiUser) return requireLearnerLogin(() => setStudyLevel(targetLevel), 'Đăng nhập để chọn trình độ HSK 3 hoặc HSK 4A và lưu lộ trình học.');
+   activeStudyLevel = targetLevel;
+   state.studyLevel = activeStudyLevel;
    try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {}
    if (activeStudyLevel === 'hsk4') { hsk4ActiveLesson = hsk4ActiveLesson || 1; }
    const b3=document.getElementById('studyLevel3Btn'), b4=document.getElementById('studyLevel4Btn');
@@ -2700,6 +2705,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (currentTab==='dialogue') initDialogueTab();
    if (currentTab==='games') selectGameMode(activeGameMode);
    renderLessonControls(); updateHeaderStats();
+   persistLearnerProfile();
    showToast(activeStudyLevel==='hsk4' ? 'Đã chuyển sang HSK 4A' : 'Đã chuyển sang HSK 3');
  }
 
@@ -2897,10 +2903,12 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
 
  function selectLesson(lessonId) {
- if (activeStudyLevel === 'hsk4') { hsk4ActiveLesson = lessonId === 'all' ? 'all' : Number(lessonId); if (lessonId !== 'all') state.currentAdventureId = 18 + Number(lessonId); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); rebuildFlashcardDeck(); renderVocabList(); renderGrammarList(); initWriterTab(); saveState(); return; }
+ if (!baobeiUser) return requireLearnerLogin(() => selectLesson(lessonId), 'Đăng nhập để mở bài học và lưu bài đang học.');
+ if (activeStudyLevel === 'hsk4') { hsk4ActiveLesson = lessonId === 'all' ? 'all' : Number(lessonId); state.hsk4ActiveLesson = hsk4ActiveLesson === 'all' ? 1 : hsk4ActiveLesson; state.studyLevel = 'hsk4'; if (lessonId !== 'all') state.currentAdventureId = 18 + Number(lessonId); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); rebuildFlashcardDeck(); renderVocabList(); renderGrammarList(); initWriterTab(); persistLearnerProfile(); return; }
  state.currentLessonId = lessonId;
+ state.studyLevel = 'hsk3'; activeStudyLevel='hsk3';
  if (lessonId !== 'all') state.currentAdventureId = Number(lessonId);
- saveState();
+ persistLearnerProfile();
  updateHeaderStats();
  renderLessonControls();
  renderHomeDashboard();
@@ -2959,7 +2967,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   const count=document.getElementById('hsk4LessonCount'); if(count) count.textContent=`${HSK4A_LESSONS.length} bài · 4A`;
   renderHSK4LessonDetail();
  }
- function selectHSK4Lesson(id) { hsk4ActiveLesson=id; setStudyLevel('hsk4'); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); }
+ function selectHSK4Lesson(id) {
+   if (!baobeiUser) return requireLearnerLogin(() => selectHSK4Lesson(id), 'Đăng nhập để mở bài HSK 4A và lưu tiến độ học.');
+   hsk4ActiveLesson=Number(id)||1; state.hsk4ActiveLesson=hsk4ActiveLesson; state.studyLevel='hsk4';
+   setStudyLevel('hsk4'); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile();
+ }
  function renderHSK4LessonDetail() {
   const box=document.getElementById('hsk4LessonDetail'); if(!box) return;
   const l=HSK4A_LESSONS.find(x=>x.id===hsk4ActiveLesson)||HSK4A_LESSONS[0];
@@ -2993,6 +3005,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    return shuffleReviewItems(questions).slice(0,10);
  }
  function openLessonReview(lessonNo, fromAdventure=false) {
+   if (!baobeiUser) return requireLearnerLogin(() => openLessonReview(lessonNo, fromAdventure), 'Đăng nhập để làm bài ôn tập và lưu kết quả.');
    let level=activeStudyLevel, no=Number(lessonNo);
    if (fromAdventure) { level=no>18?'hsk4':'hsk3'; no=no>18?no-18:no; }
    else if (!no) no = level==='hsk4' ? (hsk4ActiveLesson==='all'?1:Number(hsk4ActiveLesson)||1) : (Number(state.currentLessonId)||1);
@@ -3072,6 +3085,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // 5. TAB SWITCHING
  // =========================================================================
  function switchTab(tabName) {
+ const protectedTabs = ['flashcard','writer','games','dialogue','vocab','hsk4'];
+ if (protectedTabs.includes(tabName) && !baobeiUser) {
+   return requireLearnerLogin(() => switchTab(tabName), 'Đăng nhập để truy cập nội dung học, trò chơi và lưu tiến độ của bạn.');
+ }
  currentTab = tabName;
  const petals=document.getElementById('sakuraPetals');
  if(petals) petals.classList.toggle('hidden',tabName!=='home');
@@ -3106,7 +3123,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  renderVocabList();
  renderGrammarList();
  }
- if (tabName === 'hsk4') { activeStudyLevel='hsk4'; try { localStorage.setItem('baobeiStudyLevel','hsk4'); } catch(e) {} const b3=document.getElementById('studyLevel3Btn'), b4=document.getElementById('studyLevel4Btn'); if(b3)b3.className='px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted'; if(b4)b4.className='px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm'; renderHSK4Library(); renderLessonControls(); updateHeaderStats(); }
+ if (tabName === 'hsk4') { activeStudyLevel='hsk4'; state.studyLevel='hsk4'; try { localStorage.setItem('baobeiStudyLevel','hsk4'); } catch(e) {} const b3=document.getElementById('studyLevel3Btn'), b4=document.getElementById('studyLevel4Btn'); if(b3)b3.className='px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted'; if(b4)b4.className='px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm'; renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile(); }
+ if (protectedTabs.includes(tabName)) persistLearnerProfile();
  }
 
  // =========================================================================
@@ -4296,6 +4314,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function initApp() {
  const petals=document.getElementById('sakuraPetals'); if(petals) petals.classList.toggle('hidden',currentTab!=='home');
  loadState();
+ if (state.studyLevel) activeStudyLevel = state.studyLevel === 'hsk4' ? 'hsk4' : 'hsk3';
+ state.hsk4ActiveLesson = Number(state.hsk4ActiveLesson) || 1;
+ hsk4ActiveLesson = state.hsk4ActiveLesson;
  updateHeaderStats();
  renderLessonControls();
  renderHomeDashboard();
@@ -4384,18 +4405,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
       </div>
       <div>
         <label class="block text-[11px] font-bold text-inkMuted mb-1">Mật khẩu</label>
-        <input id="authPasswordInput" type="password" autocomplete="current-password" minlength="8" required placeholder="Tối thiểu 8 ký tự" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/>
+        <input id="authPasswordInput" type="password" autocomplete="current-password" minlength="6" required placeholder="Ít nhất 6 ký tự" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/>
       </div>
-
-      <div id="authPasswordConfirmWrap" class="hidden">
-        <label class="block text-[11px] font-bold text-inkMuted mb-1">Nhập lại mật khẩu</label>
-        <input id="authPasswordConfirmInput" type="password" autocomplete="new-password" minlength="8" placeholder="Nhập lại mật khẩu" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/>
-      </div>
-      <div id="authPasswordRules" class="hidden rounded-xl bg-purple-50 p-3 text-[11px] leading-5 text-slate-600">
-        <b class="text-panda-purple">Quy tắc mật khẩu:</b> tối thiểu 8 ký tự, có chữ hoa, chữ thường, số và ký tự đặc biệt.
-        <div>Ví dụ mẫu: <b>Panda@2026</b> — hãy tự tạo mật khẩu riêng, không dùng lại ví dụ này.</div>
-      </div>
-
       <button id="authSubmitButton" type="submit" class="w-full rounded-xl bg-panda-purple hover:brightness-105 text-white py-3 font-extrabold text-sm">Đăng nhập</button>
     </form>
     <button id="authResetPassword" type="button" onclick="resetBaobeiPassword()" class="mt-3 text-xs font-bold text-panda-purple hover:underline">Quên mật khẩu?</button>
@@ -4403,30 +4414,6 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
     <button type="button" onclick="signInWithGoogleBaobei()" class="w-full rounded-xl border border-slate-200 bg-white hover:bg-slate-50 py-3 text-sm font-extrabold text-slate-700">G Tiếp tục với Google</button>
     <p id="authModalMessage" class="hidden mt-3 rounded-xl bg-amber-50 text-amber-800 text-xs font-semibold p-3"></p>
     <p class="text-[10px] text-slate-400 text-center mt-4">Khi tạo tài khoản, tiến độ học sẽ được đồng bộ qua Firebase.</p>
-  </div>
-</div>
-
-
-<div id="baobeiStudentProfileModal" class="hidden fixed inset-0 z-[125] bg-slate-950/55 backdrop-blur-sm items-center justify-center p-4">
-  <div class="w-full max-w-xl max-h-[92vh] overflow-y-auto rounded-[28px] bg-white border border-purple-100 shadow-2xl p-5 sm:p-7 relative">
-    <div class="text-center mb-5"><div class="mx-auto mb-2 w-14 h-14 rounded-2xl bg-purple-50 flex items-center justify-center text-3xl">🐼</div>
-      <p class="text-[10px] uppercase tracking-widest font-extrabold text-panda-purple">BAOBEI PANDA · HỒ SƠ HỌC VIÊN</p>
-      <h2 class="text-xl font-black text-ink mt-1">Thông tin học viên</h2>
-      <p class="text-xs text-inkMuted mt-1">Hoàn thiện hồ sơ để cá nhân hóa lộ trình học tập.</p></div>
-    <form id="baobeiStudentProfileForm" onsubmit="saveBaobeiStudentProfile(event)" class="space-y-3">
-      <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Họ và tên *</label><input id="studentFullName" type="text" required maxlength="80" autocomplete="name" placeholder="Nguyễn Văn A" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/></div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Năm sinh</label><input id="studentBirthYear" type="number" min="1900" max="2026" inputmode="numeric" placeholder="Ví dụ: 2003" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/></div>
-        <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Số điện thoại</label><input id="studentPhone" type="tel" autocomplete="tel" inputmode="tel" maxlength="18" placeholder="Ví dụ: 0912345678" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"/><p class="text-[10px] text-slate-400 mt-1">Không bắt buộc · Có thể nhập mã quốc gia, ví dụ +84.</p></div>
-        <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Trình độ tiếng Trung *</label><select id="studentChineseLevel" required class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400">
-          <option value="">Chọn trình độ</option><option>Mới bắt đầu</option><option>HSK 1</option><option>HSK 2</option><option>HSK 3</option><option>HSK 4</option><option>HSK 5</option><option>HSK 6</option><option>HSK 7–9</option><option>Chưa xác định</option></select></div>
-      </div>
-      <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Mục tiêu học tập</label><select id="studentLearningGoal" class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"><option value="">Chọn mục tiêu</option><option>Giao tiếp hằng ngày</option><option>Thi chứng chỉ HSK</option><option>Du học / học bổng Trung Quốc</option><option>Công việc</option><option>Du lịch</option><option>Học tập cá nhân</option></select></div>
-      <div><label class="block text-[11px] font-bold text-inkMuted mb-1">Ghi chú học viên</label><textarea id="studentLearningNote" rows="3" maxlength="1000" placeholder="Ví dụ: Muốn cải thiện nghe và nói, mục tiêu HSK 4 trong 6 tháng..." class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-purple-400"></textarea></div>
-      <p id="studentProfileMessage" class="hidden rounded-xl bg-amber-50 text-amber-800 text-xs font-semibold p-3"></p>
-      <button id="studentProfileSaveButton" type="submit" class="w-full rounded-xl bg-panda-purple hover:brightness-105 text-white py-3 font-extrabold text-sm">Lưu hồ sơ học viên</button>
-      <button id="studentProfileLaterButton" type="button" onclick="closeBaobeiStudentProfileModal()" class="hidden w-full rounded-xl bg-slate-100 text-slate-600 py-2.5 font-bold text-xs">Để sau</button>
-    </form><p class="text-[10px] text-slate-400 text-center mt-3">Hồ sơ được lưu trong tài khoản Firebase. Mật khẩu không được lưu tại đây.</p>
   </div>
 </div>
 
