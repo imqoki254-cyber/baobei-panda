@@ -1,0 +1,1 @@
+Trang chủ Baobei Panda: panel banner đầu tiên dùng video assets/baobei-intro.mp4. Video chạy tự động, tắt tiếng, lặp vô hạn và hiển thị poster nếu autoplay bị chặn. Giữ nguyên toàn bộ thư mục assets và cấu hình Firebase.
