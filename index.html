@@ -96,32 +96,64 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 
  html {
  min-height: 100%;
- background: #EAF3FF url("assets/background.png") center center / cover fixed no-repeat;
+ background: #F0F7FF;
  }
  body {
  min-height: 100vh;
- background-color: transparent !important;
- background-image: linear-gradient(rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.16)), url("assets/background.png");
- background-size: cover;
- background-position: center center;
- background-repeat: no-repeat;
+ background: radial-gradient(circle at 12% 8%, rgba(147, 197, 253, 0.35), transparent 36%),
+             radial-gradient(circle at 88% 12%, rgba(196, 181, 253, 0.28), transparent 34%),
+             linear-gradient(180deg, #EFF7FF 0%, #F8FBFF 52%, #F3F6FF 100%) !important;
  background-attachment: fixed;
  color: #1E2438;
  overflow-x: hidden;
  }
 
- /* Hero Gradient matching Lingua / Baobei Panda aesthetic */
+ /* Tactile Duolingo-style 3D buttons & surfaces */
+ .duo-btn {
+ transition: transform 0.14s ease, box-shadow 0.14s ease, filter 0.14s ease;
+ border-bottom-width: 4px;
+ }
+ .duo-btn:hover {
+ transform: translateY(-1px);
+ filter: brightness(1.03);
+ }
+ .duo-btn:active {
+ transform: translateY(2px);
+ border-bottom-width: 2px;
+ }
+ .duo-btn-sky {
+ background: linear-gradient(180deg, #3B9EFF 0%, #2482F5 100%);
+ border-color: #1562C7;
+ color: #FFFFFF;
+ box-shadow: 0 10px 22px -10px rgba(36, 130, 245, 0.55);
+ }
+ .duo-btn-emerald {
+ background: linear-gradient(180deg, #22C55E 0%, #16A34A 100%);
+ border-color: #15803D;
+ color: #FFFFFF;
+ box-shadow: 0 10px 22px -10px rgba(22, 163, 74, 0.5);
+ }
+ .duo-btn-white {
+ background: #FFFFFF;
+ border: 2px solid #D8E8FC;
+ border-bottom: 4px solid #BDD7F8;
+ color: #185B9D;
+ }
+ .no-scrollbar::-webkit-scrollbar { display: none; }
+ .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+ /* Hero Gradient matching Baobei Panda pastel-sky & lavender aesthetic */
  .panda-hero-grad {
- background: linear-gradient(135deg, #7C5DFA 0%, #987EFF 60%, #B39EFF 100%);
- box-shadow: 0 18px 36px -14px rgba(124, 93, 250, 0.42);
+ background: linear-gradient(135deg, #2B86F6 0%, #5B7CFA 55%, #8B72FF 100%);
+ box-shadow: 0 18px 36px -14px rgba(43, 134, 246, 0.40);
  }
 
  /* Clean white elevated cards */
  .surface-card {
  background: #FFFFFF;
- border: 1px solid #ECEAF6;
- box-shadow: 0 10px 30px -12px rgba(30, 36, 56, 0.07), 0 2px 6px -2px rgba(124, 93, 250, 0.04);
- transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+ border: 2px solid #E6EFFA;
+ box-shadow: 0 10px 28px -14px rgba(24, 91, 157, 0.10), 0 2px 6px -2px rgba(59, 130, 246, 0.05);
+ transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
  }
 
 
@@ -458,8 +490,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 }
 
 
-/* Soft sakura petals, visible only on the home tab */
-.sakura-petals { position:fixed; inset:0; z-index:30; overflow:hidden; pointer-events:none; }
+/* Soft sakura petals, visible only on the home tab (subtle, never blocks text) */
+.sakura-petals { position:fixed; inset:0; z-index:1; overflow:hidden; pointer-events:none; opacity:0.5; }
 .sakura-petals.hidden { display:none; }
 .sakura-petals span {
   position:absolute; top:-9vh; left:var(--left); font-size:var(--size);
@@ -535,61 +567,61 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   <span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span>
   <span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span><span>🌸</span>
 </div>
-          <!-- ==================== TOP HEADER (BAOBEI PANDA BRANDING) ==================== -->
-          <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-xl border-b border-blue-100/80 shadow-[0_4px_18px_-14px_rgba(36,91,145,0.16)]">
-          <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+          <!-- ==================== TOP HEADER (BAOBEI PANDA DUOLINGO-STYLE BRANDING) ==================== -->
+          <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-xl border-b-2 border-sky-100 shadow-[0_6px_22px_-16px_rgba(24,91,157,0.22)]">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2.5">
           <!-- Brand Logo & Name: Baobei Panda -->
-          <div class="flex items-center gap-3 min-w-0 cursor-pointer" onclick="switchTab('home')">
-          <img src="assets/panda-logo.png" alt="Baobei Panda mascot logo" class="brand-logo-image" />
+          <div class="flex items-center gap-3 min-w-0 cursor-pointer group" onclick="switchTab('home')">
+          <img src="assets/baobei-mascot-orig.jpg" alt="Baobei Panda mascot logo" class="brand-logo-image group-hover:scale-105 transition-transform bg-white" />
           <div class="min-w-0">
           <div class="flex items-center gap-2">
-          <h1 class="brand-script text-[25px] sm:text-[31px] text-[#185B9D] truncate">
+          <h1 class="brand-script text-[24px] sm:text-[30px] text-[#185B9D] truncate">
  Baobei Panda
  </h1>
-          <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full bg-panda-soft text-[11px] font-extrabold text-panda-purple">
- 宝贝 · HSK 3.0
+          <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full bg-sky-50 border border-sky-200/80 text-[11px] font-extrabold text-[#1868C7]">
+ 宝贝 · HSK 3.0 &amp; 4A
  </span>
           </div>
-          <p class="brand-tagline text-[15px] sm:text-[17px] text-[#397BB5] truncate">
- Cùng học tiếng Trung mỗi ngày
+          <p class="brand-tagline text-[13px] sm:text-[16px] text-[#3B82C4] truncate">
+ Học tiếng Trung vui mỗi ngày
  </p>
           </div>
           </div>
           <!-- Right Stats Pills (Streak + XP + Lesson Trigger) -->
-          <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
           <!-- Lesson Quick Switcher -->
           <button onclick="openLessonModal()"
- class="btn-press hidden md:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white hover:bg-blue-50 border border-blue-100 text-xs font-extrabold text-panda-purple">
-          <span></span>
+ class="duo-btn duo-btn-white hidden md:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-extrabold">
+          <span>📚</span>
           <span id="headerLessonPill">Bài 1 / 18</span>
           <span class="text-[10px]">▼</span>
           </button>
-          <!-- Streak Badge (Like Lingua flame 12) -->
-          <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-xs font-extrabold text-amber-700" title="Chuỗi ngày học liên tiếp">
-          <span></span>
+          <!-- Streak Badge -->
+          <div class="flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-amber-50 border-2 border-amber-200/80 text-xs font-extrabold text-amber-700" title="Chuỗi ngày học liên tiếp">
+          <span>🔥</span>
           <span id="streakStat">1</span>
           </div>
           <!-- XP Badge -->
-          <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-panda-soft border border-panda-softBorder text-xs font-extrabold text-panda-purple">
-          <span></span>
+          <div class="flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-sky-50 border-2 border-sky-200/80 text-xs font-extrabold text-[#1D6FD8]" title="Điểm kinh nghiệm XP">
+          <span>⚡</span>
           <span id="xpStat">0</span>
           <span class="hidden sm:inline text-[11px]">XP</span>
           </div>
           <!-- Mastered Progress -->
-          <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-xs font-extrabold text-emerald-700">
-          <span></span>
+          <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 border-2 border-emerald-200/80 text-xs font-extrabold text-emerald-700" title="Số từ đã thuộc">
+          <span>🎯</span>
           <span id="masteredCount">0</span>/<span id="totalVocabCount">0</span>
           </div>
           <!-- Google account / per-user cloud save -->
           <div class="relative">
           <button id="authButton" onclick="handleAccountButton()"
- class="btn-press inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white hover:bg-blue-50 px-3 py-2 text-xs font-extrabold text-[#185B9D] shadow-sm">
-          <span id="authButtonIcon">G</span>
+ class="duo-btn duo-btn-white inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-extrabold">
+          <span id="authButtonIcon" class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sky-100 text-[#1D6FD8] font-black text-[11px]">G</span>
           <span id="authButtonText" class="hidden sm:inline">Đăng nhập</span>
           </button>
-          <div id="accountMenu" class="hidden absolute right-0 top-full mt-2 z-50 w-64 rounded-2xl border border-blue-100 bg-white p-3 shadow-xl">
+          <div id="accountMenu" class="hidden absolute right-0 top-full mt-2 z-50 w-64 rounded-2xl border-2 border-sky-100 bg-white p-3.5 shadow-xl">
           <div class="flex items-center gap-3">
-          <img id="authAvatar" src="assets/panda-logo.png" alt="Ảnh đại diện" class="w-10 h-10 rounded-full object-cover border border-blue-100" />
+          <img id="authAvatar" src="assets/baobei-mascot-orig.jpg" alt="Ảnh đại diện" class="w-10 h-10 rounded-full object-cover border-2 border-sky-100" />
           <div class="min-w-0">
           <p id="authName" class="text-sm font-extrabold text-ink truncate">Baobei learner</p>
           <p id="authEmail" class="text-[11px] text-inkMuted truncate">Chưa đăng nhập</p>
@@ -601,190 +633,262 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           </div>
           </div>
-          <!-- Bottom Pill Navigation Bar (Lingua Style Tabs) -->
-          <div class="border-t border-gray-100 bg-white">
-          <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <!-- Bottom Pill Navigation Bar (Duolingo-inspired Tactile Tabs) -->
+          <div class="border-t border-sky-100/80 bg-white/95">
+          <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2 flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar">
           <button onclick="switchTab('home')" id="tab-home"
- class="tab-btn active-tab btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold flex items-center gap-2 bg-panda-purple text-white shadow-sm shadow-purple-500/20">
-          <span></span> Trang Chủ
+ class="tab-btn active-tab btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-extrabold flex items-center gap-1.5 bg-[#2482F5] text-white shadow-sm shadow-sky-500/25">
+          <span>🏠</span> Trang Chủ
  </button>
           <button onclick="switchTab('adventure')" id="tab-adventure"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Phiêu Lưu
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>🗺️</span> Phiêu Lưu
  </button>
           <button onclick="switchTab('flashcard')" id="tab-flashcard"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Flashcard
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>🃏</span> Flashcard
  </button>
           <button onclick="switchTab('writer')" id="tab-writer"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Tập Viết Nét
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>✍️</span> Tập Viết Nét
  </button>
           <button onclick="switchTab('games')" id="tab-games"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Luyện Game
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>🎮</span> Luyện Game
  </button>
           <button onclick="switchTab('dialogue')" id="tab-dialogue"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Luyện Nói
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>🎙️</span> Luyện Nói
  </button>
           <button onclick="switchTab('vocab')" id="tab-vocab"
- class="tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60">
-          <span></span> Kho Bài Học
+ class="tab-btn btn-press shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50">
+          <span>📚</span> Kho Bài Học
  </button>
           </div>
           </div>
           </header>
           <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
-          <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
-          <!-- ==================== TAB 0: HOME DASHBOARD (LINGUA / BAOBEI PANDA STYLE) ==================== -->
-          <section id="view-home" class="animate-pop">
-          <div class="mb-6 relative group overflow-hidden rounded-[28px] bg-[#EAF4FF] shadow-[0_16px_38px_-18px_rgba(50,93,160,.28)]">
-          <video id="baobeiIntroVideo" class="panda-banner-video" autoplay muted loop playsinline preload="metadata" poster="assets/baobei-panda-banner.png" aria-label="Video giới thiệu Baobei Panda">
-            <source src="assets/baobei-intro.mp4" type="video/mp4" />
-          </video>
-          <button onclick="switchTab('adventure')" class="absolute bottom-4 left-4 sm:bottom-6 sm:left-7 rounded-full bg-white/95 hover:bg-white text-[#1765B8] px-4 py-2.5 text-xs sm:text-sm font-extrabold shadow-lg btn-press border border-blue-100">Khám phá thế giới Panda</button>
-          </div>
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <!-- Left Column: Baobei Panda branded feature panel image with interactive text overlays -->
-          <div class="lg:col-span-4">
-          <div class="relative w-full overflow-hidden rounded-[28px] shadow-[0_16px_38px_-18px_rgba(50,93,160,.22)]" style="isolation:isolate;">
-          <img src="assets/home-layout.png" alt="Baobei Panda — Chinh phục HSK 3.0" class="block w-full h-auto" />
-          <button onclick="switchTab('flashcard')" aria-label="Mở Flashcard Ô Chữ Mễ" class="absolute text-left rounded-xl hover:bg-white/35 focus:outline-none focus:ring-2 focus:ring-purple-400 transition" style="left:37%;right:4%;top:33.1%;height:10.1%;padding:1.2% 2%;">
-          <span class="block text-[10px] sm:text-[11px] lg:text-[10px] xl:text-[11px] font-extrabold text-[#252B43]">Flashcard Ô Chữ Mễ</span>
-          <span class="block mt-0.5 text-[8px] sm:text-[9px] lg:text-[8px] xl:text-[9px] leading-snug font-medium text-[#68738F]">Lật thẻ 3D, phát âm chuẩn & câu ví dụ sách</span>
-          </button>
-          <button onclick="switchTab('dialogue')" aria-label="Mở Luyện Nói và Đóng Vai" class="absolute text-left rounded-xl hover:bg-white/35 focus:outline-none focus:ring-2 focus:ring-blue-400 transition" style="left:37%;right:4%;top:45.5%;height:10.1%;padding:1.2% 2%;">
-          <span class="block text-[10px] sm:text-[11px] lg:text-[10px] xl:text-[11px] font-extrabold text-[#252B43]">Luyện Nói & Đóng Vai</span>
-          <span class="block mt-0.5 text-[8px] sm:text-[9px] lg:text-[8px] xl:text-[9px] leading-snug font-medium text-[#68738F]">Hội thoại 18 bài & trợ giảng Baobei Panda</span>
-          </button>
-          <button onclick="switchTab('writer')" aria-label="Mở Hướng Dẫn Bút Thuận" class="absolute text-left rounded-xl hover:bg-white/35 focus:outline-none focus:ring-2 focus:ring-amber-400 transition" style="left:37%;right:4%;top:58%;height:10.1%;padding:1.2% 2%;">
-          <span class="block text-[10px] sm:text-[11px] lg:text-[10px] xl:text-[11px] font-extrabold text-[#252B43]">Hướng Dẫn Bút Thuận</span>
-          <span class="block mt-0.5 text-[8px] sm:text-[9px] lg:text-[8px] xl:text-[9px] leading-snug font-medium text-[#68738F]">Tập viết từng nét chữ Hán chuẩn Khải thể</span>
-          </button>
-          <button onclick="switchTab('games')" aria-label="Mở 4 Mini-Game Siêu Nhớ" class="absolute text-left rounded-xl hover:bg-white/35 focus:outline-none focus:ring-2 focus:ring-purple-400 transition" style="left:37%;right:4%;top:70.4%;height:10.1%;padding:1.2% 2%;">
-          <span class="block text-[10px] sm:text-[11px] lg:text-[10px] xl:text-[11px] font-extrabold text-[#252B43]">4 Mini-Game Siêu Nhớ</span>
-          <span class="block mt-0.5 text-[8px] sm:text-[9px] lg:text-[8px] xl:text-[9px] leading-snug font-medium text-[#68738F]">Tích lũy XP, chuỗi Fever & mở khóa cấp bậc</span>
-          </button>
-          <div class="absolute flex items-center justify-center text-center" style="left:8%;right:8%;top:83.5%;height:10%;">
-          <p class="text-[9px] sm:text-[10px] lg:text-[9px] xl:text-[10px] leading-relaxed font-semibold text-[#68738F]">Học thêm một ngôn ngữ mới là mở ra một cánh cửa mới để thấu hiểu thế giới. Kiên trì mỗi ngày cùng Baobei Panda nhé!</p>
-          </div>
-          </div>
-          </div>
-                    <!-- Center & Right Column: Main Mobile-inspired Clean Dashboard (Matching center screen in reference) -->
-          <div class="lg:col-span-8 space-y-6">
-          <!-- Greeting & Lesson Selector Header -->
-          <div class="flex flex-wrap items-center justify-between gap-3">
-          <div>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">Chào bạn! </h2>
-          <p class="text-xs sm:text-sm font-medium text-inkMuted mt-0.5">Hôm nay bạn muốn chinh phục bài học nào?</p>
-          </div>
-          <button onclick="openLessonModal()"
- class="btn-press inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-panda-softBorder shadow-xs text-xs font-extrabold text-panda-purple hover:bg-panda-soft">
-          <span> Chọn bài học (1–18)</span>
-          <span>▾</span>
-          </button>
-          </div>
-          <!-- Hero Banner: custom Panda artwork with live lesson information -->
-          <div class="home-lesson-banner relative w-full overflow-hidden rounded-[28px] sm:rounded-[30px]">
-            <img src="assets/home-hero-banner.png" alt="Baobei Panda tiếp tục hành trình học tập" class="absolute inset-0 w-full h-full object-cover" />
-            <div class="home-lesson-badge absolute flex items-center justify-center text-center font-extrabold">
-              <span>Tiếp tục bài đang học</span><span class="mx-1.5">•</span><span id="homeHeroBadge">Bài 1</span>
-            </div>
-            <div class="home-lesson-copy absolute text-white">
-              <h3 id="homeHeroLessonTitle" class="font-zh font-bold leading-tight">我们去机场接你们</h3>
-              <p id="homeHeroLessonSub" class="font-medium mt-1">Chúng tôi ra sân bay đón các bạn</p>
-            </div>
-            <div class="home-lesson-progress absolute flex items-center gap-3">
-              <div class="flex-1 rounded-full bg-white/45 overflow-hidden"><div id="homeHeroBar" class="h-full rounded-full bg-white transition-all duration-500" style="width:0%"></div></div>
-              <span id="homeHeroPct" class="font-extrabold text-white">0%</span>
-            </div>
-            <button onclick="switchTab('flashcard')" class="home-lesson-primary absolute btn-press inline-flex items-center justify-center gap-2 rounded-full bg-white text-[#7658F7] font-extrabold shadow-lg">
-              Tiếp tục học ngay <span class="inline-flex items-center justify-center rounded-full bg-[#7658F7] text-white">›</span>
+          <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-7">
+          <!-- ==================== TAB 0: HOME DASHBOARD (VIDEO HERO + IMAGE-FIRST 5-LEVEL HUB) ==================== -->
+          <section id="view-home" class="animate-pop space-y-6">
+          <!-- 1. ORIGINAL MOVING BEAR INTRO VIDEO (KEPT UNCHANGED AT TOP) -->
+          <div class="relative group overflow-hidden rounded-[28px] border-2 border-white bg-[#EAF4FF] shadow-[0_18px_42px_-18px_rgba(24,91,157,0.32)]">
+            <video id="baobeiIntroVideo" class="panda-banner-video" autoplay muted loop playsinline preload="metadata" poster="assets/baobei-panda-banner.png" aria-label="Video giới thiệu Baobei Panda">
+              <source src="assets/baobei-intro.mp4" type="video/mp4" />
+            </video>
+            <button onclick="switchTab('adventure')" class="absolute bottom-3.5 left-3.5 sm:bottom-6 sm:left-7 rounded-full bg-white/95 hover:bg-white text-[#1765B8] px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-extrabold shadow-lg btn-press border border-blue-100 flex items-center gap-1.5">
+              <span>🗺️</span> Khám phá thế giới Panda
             </button>
-            <button onclick="switchTab('games')" class="home-lesson-secondary absolute btn-press inline-flex items-center justify-center rounded-full bg-white/30 hover:bg-white/45 text-white font-extrabold backdrop-blur-sm">
-              Chơi Game ôn từ
+            <button onclick="switchTab('flashcard')" class="absolute bottom-3.5 right-3.5 sm:bottom-6 sm:right-7 duo-btn duo-btn-emerald rounded-full px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-extrabold shadow-lg flex items-center gap-1.5">
+              <span>▶</span> Học ngay
             </button>
-            <div class="home-lesson-mascot absolute flex flex-col items-center justify-center text-white">
-              <span class="rounded-full bg-white text-[#7658F7] font-extrabold">你好!</span>
-              <span class="font-zh font-bold">宝贝</span>
-              <span class="font-extrabold">HSK 3.0</span>
+          </div>
+
+          <!-- 2. 5-LEVEL VISUAL COURSE GALLERY (HSK 1 · HSK 2 · HSK 3 · HSK 4A · HSK 4B) -->
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-base sm:text-lg font-extrabold text-ink flex items-center gap-2"><span>🐼</span> Chọn Cấp Độ HSK 3.0</h3>
+              <span class="text-xs font-extrabold text-[#1D6FD8] bg-sky-50 border border-sky-100 px-3 py-1 rounded-full">5 cấp độ · 68 bài học</span>
+            </div>
+            <div id="homeLevelGallery" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+              <button onclick="selectHomeLevel('hsk1')" data-level-card="hsk1" class="group relative overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl transition-all text-left">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-sky-50">
+                  <img src="assets/level-hsk1.jpg" alt="HSK 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-black">HSK 1</span>
+                    <span class="text-[10px] font-extrabold text-inkMuted">15 bài</span>
+                  </div>
+                  <p class="font-zh text-sm font-bold text-ink mt-1 truncate">新HSK教程 1</p>
+                </div>
+              </button>
+              <button onclick="selectHomeLevel('hsk2')" data-level-card="hsk2" class="group relative overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl transition-all text-left">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-amber-50">
+                  <img src="assets/level-hsk2.jpg" alt="HSK 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-black">HSK 2</span>
+                    <span class="text-[10px] font-extrabold text-inkMuted">15 bài</span>
+                  </div>
+                  <p class="font-zh text-sm font-bold text-ink mt-1 truncate">新HSK教程 2</p>
+                </div>
+              </button>
+              <button onclick="selectHomeLevel('hsk3')" data-level-card="hsk3" class="group relative overflow-hidden rounded-[24px] border-2 border-[#2482F5] bg-white shadow-md hover:shadow-xl transition-all text-left ring-2 ring-sky-200">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-sky-50">
+                  <img src="assets/level-hsk3.jpg" alt="HSK 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-full bg-sky-100 text-[#1868C7] text-[10px] font-black">HSK 3</span>
+                    <span class="text-[10px] font-extrabold text-inkMuted">18 bài</span>
+                  </div>
+                  <p class="font-zh text-sm font-bold text-ink mt-1 truncate">新HSK教程 3</p>
+                </div>
+              </button>
+              <button onclick="selectHomeLevel('hsk4')" data-level-card="hsk4" class="group relative overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl transition-all text-left">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-purple-50">
+                  <img src="assets/level-hsk4a.jpg" alt="HSK 4A" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 text-[10px] font-black">HSK 4A</span>
+                    <span class="text-[10px] font-extrabold text-inkMuted">10 bài</span>
+                  </div>
+                  <p class="font-zh text-sm font-bold text-ink mt-1 truncate">新HSK教程 4上</p>
+                </div>
+              </button>
+              <button onclick="selectHomeLevel('hsk4b')" data-level-card="hsk4b" class="group relative overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl transition-all text-left">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-rose-50">
+                  <img src="assets/level-hsk4b.jpg" alt="HSK 4B" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 text-[10px] font-black">HSK 4B</span>
+                    <span class="text-[10px] font-extrabold text-inkMuted">10 bài</span>
+                  </div>
+                  <p class="font-zh text-sm font-bold text-ink mt-1 truncate">新HSK教程 4下</p>
+                </div>
+              </button>
             </div>
           </div>
-          <!-- My Courses / Featured Lessons List (Like "My Courses" in reference) -->
+
+          <!-- 3. ACTIVE LESSON VISUAL BANNER + DAILY STREAK TROPHY CARD -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            <div class="lg:col-span-8 relative overflow-hidden rounded-[28px] border-2 border-white shadow-[0_18px_42px_-20px_rgba(24,91,157,0.34)] bg-[#144B8C] min-h-[250px] flex flex-col justify-end">
+              <img id="homeActiveLevelArt" src="assets/hero-study-hub.jpg" alt="Bài đang học" class="absolute inset-0 w-full h-full object-cover" />
+              <div class="absolute inset-0" style="background: linear-gradient(12deg, rgba(11,42,88,0.92) 0%, rgba(16,61,122,0.62) 48%, rgba(16,61,122,0.08) 100%);"></div>
+              <div class="relative z-10 p-5 sm:p-7 text-white">
+                <div class="inline-flex items-center gap-2 rounded-full bg-white/20 backdrop-blur-md border border-white/30 px-3 py-1 text-[11px] font-extrabold">
+                  <span>🐾 ĐANG HỌC</span>
+                  <span>•</span>
+                  <span id="homeHeroBadge">HSK 3 · Bài 1 / 18</span>
+                </div>
+                <h2 id="homeHeroLessonTitle" class="font-zh text-2xl sm:text-4xl font-bold leading-tight mt-2.5 drop-shadow-sm">我们去机场接你们</h2>
+                <p id="homeHeroLessonSub" class="text-xs sm:text-sm font-semibold text-sky-50 mt-1">Chúng tôi ra sân bay đón các bạn</p>
+                <div class="mt-3.5 max-w-md flex items-center gap-3">
+                  <div class="flex-1 h-2.5 rounded-full bg-white/30 overflow-hidden">
+                    <div id="homeHeroBar" class="h-full rounded-full bg-gradient-to-r from-emerald-300 to-lime-300 transition-all duration-500" style="width:0%"></div>
+                  </div>
+                  <span id="homeHeroPct" class="text-xs font-extrabold">0%</span>
+                </div>
+                <div class="mt-4 flex flex-wrap gap-2.5">
+                  <button onclick="switchTab('flashcard')" class="duo-btn duo-btn-emerald inline-flex items-center gap-1.5 rounded-2xl px-5 py-2.5 text-xs font-extrabold">
+                    <span>▶</span> Tiếp tục học
+                  </button>
+                  <button onclick="openLessonModal()" class="duo-btn duo-btn-white inline-flex items-center gap-1.5 rounded-2xl px-4 py-2.5 text-xs font-extrabold">
+                    <span>📖</span> Đổi bài
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 relative overflow-hidden rounded-[28px] border-2 border-white shadow-[0_18px_42px_-20px_rgba(24,91,157,0.28)] bg-white flex flex-col">
+              <div class="relative h-40 w-full overflow-hidden">
+                <img src="assets/goal-streak.jpg" alt="Mục tiêu hôm nay" class="w-full h-full object-cover" />
+                <span id="rankLabel" class="absolute top-3 right-3 px-3 py-1 rounded-full bg-white/95 text-[11px] font-extrabold text-[#1D6FD8] shadow-sm">🌱 Tân Binh</span>
+              </div>
+              <div class="p-4 flex-1 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <h4 class="text-sm font-extrabold text-ink">🎯 Mục tiêu hôm nay</h4>
+                  <span class="text-xs font-extrabold text-[#1D6FD8]"><span id="goalCurrentText">0</span>/15 từ</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-sky-100 mt-2.5 overflow-hidden">
+                  <div id="goalProgressBar" class="h-full bg-gradient-to-r from-[#2482F5] to-[#22C55E] rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. 6 VISUAL LEARNING MODES (IMAGE-FIRST PHOTO CARDS) -->
           <div>
-          <div class="flex items-center justify-between mb-3">
-          <h3 class="text-sm sm:text-base font-extrabold text-ink">Bài Học Của Tôi · 《新HSK教程3》</h3>
-          <button onclick="openLessonModal()" class="text-xs font-extrabold text-panda-purple hover:underline">
- Xem tất cả 18 bài →
- </button>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-base sm:text-lg font-extrabold text-ink flex items-center gap-2"><span>✨</span> Chọn Cách Học Cùng Baobei</h3>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+              <button onclick="switchTab('flashcard')" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-sky-50">
+                  <img src="assets/mode-flashcard.jpg" alt="Flashcard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">🃏 Flashcard</p>
+                </div>
+              </button>
+              <button onclick="switchTab('games')" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-emerald-50">
+                  <img src="assets/mode-quiz.jpg" alt="Mini-Game" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">🎮 Mini-Game</p>
+                </div>
+              </button>
+              <button onclick="switchTab('writer')" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-amber-50">
+                  <img src="assets/mode-writer.jpg" alt="Tập Viết Nét" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">✍️ Tập Viết</p>
+                </div>
+              </button>
+              <button onclick="switchTab('dialogue')" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-rose-50">
+                  <img src="assets/mode-dialogue.jpg" alt="Luyện Nói" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">🎙️ Luyện Nói</p>
+                </div>
+              </button>
+              <button onclick="switchTab('vocab')" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-indigo-50">
+                  <img src="assets/mode-vocab.jpg" alt="Kho Bài Học" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">📚 Từ Vựng</p>
+                </div>
+              </button>
+              <button onclick="openLessonReview()" class="group overflow-hidden rounded-[24px] border-2 border-white bg-white shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all text-left">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-sky-50">
+                  <img src="assets/mode-review.jpg" alt="Ôn Tập" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <div class="p-3 text-center">
+                  <p class="text-xs sm:text-sm font-extrabold text-ink">🎧 Ôn Tập</p>
+                </div>
+              </button>
+            </div>
           </div>
-          <div id="homeFeaturedCourses" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-          <!-- Populated dynamically by JS -->
+
+          <!-- 5. FEATURED ILLUSTRATED LESSONS FOR ACTIVE LEVEL -->
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 id="homeCoursesHeading" class="text-base sm:text-lg font-extrabold text-ink flex items-center gap-2"><span>📚</span> Bài Học · 《新HSK教程3》</h3>
+              <button id="homeCoursesAllBtn" onclick="openLessonModal()" class="text-xs font-extrabold text-[#1D6FD8] hover:underline">Xem tất cả →</button>
+            </div>
+            <div id="homeFeaturedCourses" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <!-- Populated dynamically by JS with lesson cover illustrations -->
+            </div>
           </div>
-          </div>
-          <button onclick="switchTab('adventure')" class="adventure-home-banner surface-card surface-card-hover w-full rounded-[24px] overflow-hidden text-left border border-blue-100 relative flex items-end sm:items-center min-h-[190px] sm:min-h-[230px]">
-          <img src="assets/adventure-mode.png" alt="Bắt đầu cuộc phiêu lưu cùng Panda" class="absolute inset-0 w-full h-full object-cover object-center" />
-          <span class="absolute inset-0 bg-gradient-to-r from-white/5 via-white/0 to-transparent"></span>
-          <span class="sr-only">Mở Adventure Mode</span>
+
+          <!-- 6. ADVENTURE MODE FULL-BLEED VISUAL BANNER -->
+          <button onclick="switchTab('adventure')" class="group surface-card surface-card-hover w-full rounded-[28px] overflow-hidden text-left border-2 border-white relative flex flex-col sm:flex-row sm:items-center sm:min-h-[220px] bg-[#144B8C] shadow-[0_18px_40px_-20px_rgba(24,91,157,0.34)]">
+            <img src="assets/adventure-duo-banner.png" alt="Phiêu lưu cùng Baobei Panda" class="w-full h-44 sm:h-full object-cover object-right sm:absolute sm:inset-0 group-hover:scale-[1.02] transition-transform duration-500" />
+            <span class="hidden sm:block absolute inset-0" style="background: linear-gradient(96deg, rgba(11,42,88,0.88) 0%, rgba(18,64,126,0.58) 48%, rgba(18,64,126,0.08) 76%, rgba(18,64,126,0) 100%);"></span>
+            <div class="relative z-10 w-full sm:w-[58%] p-5 sm:p-7 text-white bg-gradient-to-b from-[#134A8E] to-[#1A5FB3] sm:bg-none">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-400 text-[#2D1E00] px-3 py-1 text-[10px] font-black tracking-wide shadow-sm">🗺️ BẢN ĐỒ PHIÊU LƯU</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold leading-tight mt-2.5 drop-shadow-sm">Phiêu lưu cùng Baobei Panda</h3>
+              <span class="duo-btn duo-btn-sky inline-flex items-center gap-2 mt-4 rounded-2xl px-4 py-2 text-xs font-extrabold whitespace-nowrap">Mở bản đồ ngay →</span>
+            </div>
           </button>
-          <!-- Today's Goal & Quick Practice Grid (Matching bottom half of center screen) -->
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
-          <!-- Today's Goal Card -->
-          <div class="md:col-span-5 surface-card rounded-[26px] p-5 flex flex-col justify-between">
-          <div class="flex items-center justify-between mb-3">
-          <h4 class="text-sm font-extrabold text-ink">Mục Tiêu Hôm Nay</h4>
-          <span id="rankLabel" class="px-2.5 py-0.5 rounded-full bg-panda-soft text-[10px] font-extrabold text-panda-purple">
- Tân Binh
- </span>
-          </div>
-          <div class="flex items-center gap-3.5 my-2">
-          <div class="flex-1 min-w-0">
-          <p class="text-xs font-extrabold text-ink">Thuộc 15 từ vựng mới</p>
-          <p class="text-[11px] font-semibold text-inkMuted mt-0.5">
-          <span id="goalCurrentText" class="text-panda-purple font-extrabold">0</span> / 15 từ đã thuộc
- </p>
-          <div class="w-full h-2 rounded-full bg-gray-100 mt-2 overflow-hidden">
-          <div id="goalProgressBar" class="h-full bg-panda-purple rounded-full transition-all duration-500" style="width: 0%"></div>
-          </div>
-          </div>
-          </div>
-          <p class="text-[11px] font-medium text-inkMuted mt-2">
- Mỗi từ thuộc hoặc hoàn thành game sẽ tự động cộng XP!
- </p>
-          </div>
-          <!-- Quick Practice 4 Square Tiles (Vocabulary, Listening, Speaking, Grammar) -->
-          <div class="md:col-span-7 surface-card rounded-[26px] p-5 flex flex-col justify-between">
-          <div class="mb-3">
-          <h4 class="text-sm font-extrabold text-ink">Luyện Tập Nhanh</h4>
-          <p class="text-[11px] font-medium text-inkMuted">Ôn tập mọi lúc · HSK 3 và HSK 4A</p>
-          </div>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <button onclick="switchTab('flashcard')" class="btn-press p-3.5 rounded-2xl bg-[#F4F1FF] hover:bg-[#EAE3FF] text-center flex flex-col items-center gap-2">
-          <div class="w-10 h-10 rounded-xl bg-white text-panda-purple font-extrabold text-sm flex items-center justify-center shadow-xs">Aa</div>
-          <span class="text-xs font-extrabold text-ink">Từ Vựng</span>
-          </button>
-          <button onclick="switchTab('games'); selectGameMode('quiz')" class="btn-press p-3.5 rounded-2xl bg-[#FFF1F3] hover:bg-[#FFE4E8] text-center flex flex-col items-center gap-2">
-          <span class="text-xs font-extrabold text-ink">Luyện Nghe</span>
-          </button>
-          <button onclick="switchTab('dialogue')" class="btn-press p-3.5 rounded-2xl bg-[#ECFDF5] hover:bg-[#D1FAE5] text-center flex flex-col items-center gap-2">
-          <span class="text-xs font-extrabold text-ink">Luyện Nói</span>
-          </button>
-          <button onclick="switchTab('vocab')" class="btn-press p-3.5 rounded-2xl bg-[#FFFBEB] hover:bg-[#FEF3C7] text-center flex flex-col items-center gap-2">
-          <span class="text-xs font-extrabold text-ink">Ngữ Pháp</span>
-          </button>
-          </div>
-          </div>
-          </div>
-          </div>
-          </div>
           </section>
           <!-- ==================== LESSON CONTROL BAR (SHARED ACROSS STUDY TABS) ==================== -->
           <div id="sharedLessonBar" class="hidden surface-card rounded-2xl p-3.5 sm:px-5 mb-6 flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-3 min-w-0 flex-wrap">
-          <div class="inline-flex p-1 rounded-xl bg-slate-100 gap-1 shrink-0">
-            <button id="studyLevel3Btn" onclick="setStudyLevel('hsk3')" class="px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm">HSK 3</button>
-            <button id="studyLevel4Btn" onclick="setStudyLevel('hsk4')" class="px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted">HSK 4A</button>
+          <div class="inline-flex flex-wrap p-1 rounded-xl bg-slate-100 gap-1 shrink-0">
+            <button id="studyLevel1Btn" onclick="setStudyLevel('hsk1')" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold text-inkMuted">HSK 1</button>
+            <button id="studyLevel2Btn" onclick="setStudyLevel('hsk2')" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold text-inkMuted">HSK 2</button>
+            <button id="studyLevel3Btn" onclick="setStudyLevel('hsk3')" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm">HSK 3</button>
+            <button id="studyLevel4Btn" onclick="setStudyLevel('hsk4')" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold text-inkMuted">HSK 4A</button>
+            <button id="studyLevel4bBtn" onclick="setStudyLevel('hsk4b')" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold text-inkMuted">HSK 4B</button>
           </div>
           <button onclick="openLessonModal()"
  class="btn-press px-3.5 py-2 rounded-xl bg-panda-soft hover:bg-purple-100 text-panda-purple font-extrabold text-xs flex items-center gap-2 shrink-0">
@@ -815,40 +919,41 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           <!-- ==================== ADVENTURE MODE: 28 STORY QUESTS ==================== -->
           <section id="view-adventure" class="hidden animate-pop">
-          <div class="relative overflow-hidden rounded-[30px] panda-hero-grad p-6 sm:p-8 text-white mb-6">
-          <img src="assets/panda-happy.png" alt="Panda vui vẻ đồng hành" class="adventure-hero-art panda-float" />
-          <div class="relative z-10 max-w-2xl">
-          <span class="inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1 text-[11px] font-extrabold">BAOBEI PANDA · ADVENTURE MODE</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold mt-3">Bản đồ phiêu lưu HSK 3.0 · HSK 4A</h2>
-          <p class="text-sm text-white/90 mt-2 leading-relaxed">Mỗi bài học là một vùng đất mới. Học từ, giải mã ngữ pháp, nghe hội thoại, luyện viết chữ Hán và vượt qua thử thách cuối chặng để giúp Panda hoàn thành hành trình.</p>
-          <div class="flex flex-wrap gap-2 mt-5">
-          <span class="rounded-full bg-white/15 px-3 py-1.5 text-xs font-bold"> 28 vùng đất</span>
-          <span class="rounded-full bg-white/15 px-3 py-1.5 text-xs font-bold">⭐ Nhiệm vụ & phần thưởng</span>
-          <span class="rounded-full bg-white/15 px-3 py-1.5 text-xs font-bold"> Luyện viết 米字格</span>
+          <div class="relative overflow-hidden rounded-[30px] border-2 border-white shadow-[0_20px_48px_-20px_rgba(24,91,157,0.34)] bg-[#144B8C] text-white mb-6 sm:min-h-[250px] flex flex-col sm:flex-row sm:items-center">
+          <img src="assets/adventure-duo-banner.png" alt="Bản đồ phiêu lưu Baobei Panda" class="w-full h-44 sm:h-full object-cover object-right sm:absolute sm:inset-0" />
+          <div class="hidden sm:block absolute inset-0" style="background: linear-gradient(96deg, rgba(11,42,88,0.92) 0%, rgba(18,64,126,0.72) 52%, rgba(18,64,126,0.12) 78%, rgba(18,64,126,0) 100%);"></div>
+          <div class="relative z-10 w-full sm:w-[62%] p-5 sm:p-8 bg-gradient-to-b from-[#134A8E] to-[#1A5FB3] sm:bg-none">
+          <span class="inline-flex items-center gap-2 rounded-full bg-amber-400/95 text-[#2D1E00] px-3 py-1 text-[11px] font-black shadow-sm">🗺️ BAOBEI PANDA · ADVENTURE MODE</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold mt-3 drop-shadow-sm">Bản đồ phiêu lưu HSK 3.0 · HSK 4A</h2>
+          <p class="text-xs sm:text-sm text-sky-50/95 mt-2 leading-relaxed">Mỗi bài học là một vùng đất mới. Học từ, giải mã ngữ pháp, nghe hội thoại, luyện viết chữ Hán và vượt qua thử thách cuối chặng để giúp Panda hoàn thành hành trình.</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+          <span class="rounded-full bg-white/20 backdrop-blur-md border border-white/25 px-3 py-1.5 text-xs font-extrabold">🗺️ 28 vùng đất</span>
+          <span class="rounded-full bg-white/20 backdrop-blur-md border border-white/25 px-3 py-1.5 text-xs font-extrabold">⭐ Nhiệm vụ &amp; huy hiệu</span>
+          <span class="rounded-full bg-white/20 backdrop-blur-md border border-white/25 px-3 py-1.5 text-xs font-extrabold">✍️ Luyện viết 米字格</span>
           </div>
           </div>
           </div>
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
           <div class="lg:col-span-4 surface-card rounded-[26px] p-5 lg:sticky lg:top-36">
           <div class="flex items-center gap-3">
-          <img src="assets/panda-coach.png" alt="Panda hướng dẫn" class="adventure-panda-card panda-wave" />
+          <img src="assets/panda-celebrate.png" alt="Panda Nhà Thám Hiểm" class="w-20 h-20 rounded-2xl object-contain bg-white p-1 border-2 border-sky-100 shadow-xs panda-float shrink-0" />
           <div>
-          <p class="text-[11px] uppercase tracking-wider font-extrabold text-panda-purple">Người đồng hành</p>
+          <p class="text-[11px] uppercase tracking-wider font-extrabold text-[#1D6FD8]">Người đồng hành</p>
           <h3 class="font-extrabold text-ink">Panda Nhà Thám Hiểm</h3>
           <p class="text-xs text-inkMuted">Sẵn sàng lên đường cùng bạn!</p>
           </div>
           </div>
-          <div class="mt-5 p-4 rounded-2xl bg-[#F7F5FF] border border-panda-softBorder">
-          <p class="text-xs font-extrabold text-panda-purple">NHIỆM VỤ HIỆN TẠI</p>
+          <div class="mt-5 p-4 rounded-2xl bg-[#F2F8FF] border border-sky-100">
+          <p class="text-xs font-extrabold text-[#1D6FD8]">NHIỆM VỤ HIỆN TẠI</p>
           <h4 id="adventureCurrentTitle" class="font-zh text-xl font-bold mt-1 text-ink">我们去机场接你们</h4>
           <p id="adventureCurrentStory" class="text-xs text-inkMuted mt-1 leading-relaxed">Giúp Panda tìm lại chiếc vali thất lạc ở sân bay.</p>
           <div class="flex justify-between text-[11px] font-extrabold mt-4 mb-1"><span>Tiến độ phiêu lưu</span><span id="adventureCurrentPct">0%</span></div>
-          <div class="h-2 rounded-full bg-white overflow-hidden"><div id="adventureCurrentBar" class="h-full rounded-full bg-panda-purple transition-all" style="width:0%"></div></div>
-          <button onclick="startAdventureLesson(state.currentLessonId)" class="btn-press mt-4 w-full rounded-full bg-panda-purple text-white py-3 text-xs font-extrabold shadow-md shadow-purple-500/20">Tiếp tục nhiệm vụ →</button>
+          <div class="h-2.5 rounded-full bg-white overflow-hidden"><div id="adventureCurrentBar" class="h-full rounded-full bg-gradient-to-r from-[#2482F5] to-[#22C55E] transition-all" style="width:0%"></div></div>
+          <button onclick="startAdventureLesson(state.currentLessonId)" class="duo-btn duo-btn-sky mt-4 w-full rounded-2xl py-3 text-xs font-extrabold">Tiếp tục nhiệm vụ →</button>
           </div>
-          <div class="grid grid-cols-2 gap-2 mt-3">
-          <div class="rounded-2xl bg-amber-50 p-3"><p class="text-lg"></p><p id="adventureBadgeCount" class="text-lg font-extrabold text-amber-700">0</p><p class="text-[10px] font-bold text-amber-800">Chặng hoàn thành</p></div>
-          <div class="rounded-2xl bg-emerald-50 p-3"><p class="text-lg"></p><p id="adventureXpEarned" class="text-lg font-extrabold text-emerald-700">0</p><p class="text-[10px] font-bold text-emerald-800">XP phiêu lưu</p></div>
+          <div class="grid grid-cols-2 gap-2.5 mt-3">
+          <div class="rounded-2xl bg-amber-50 border border-amber-100 p-3"><p class="text-base">🏆</p><p id="adventureBadgeCount" class="text-lg font-extrabold text-amber-700">0</p><p class="text-[10px] font-bold text-amber-800">Chặng hoàn thành</p></div>
+          <div class="rounded-2xl bg-emerald-50 border border-emerald-100 p-3"><p class="text-base">⚡</p><p id="adventureXpEarned" class="text-lg font-extrabold text-emerald-700">0</p><p class="text-[10px] font-bold text-emerald-800">XP phiêu lưu</p></div>
           </div>
           </div>
           <div class="lg:col-span-8">
@@ -1442,35 +1547,55 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           </div>
           </section>
-          <!-- ==================== HSK 4A COURSE LIBRARY ==================== -->
+          <!-- ==================== MULTI-LEVEL HSK COURSE LIBRARY (HSK 1 / 2 / 4A / 4B) ==================== -->
           <section id="view-hsk4" class="hidden animate-pop">
-            <div class="rounded-[28px] overflow-hidden bg-gradient-to-br from-[#e9f2ff] via-[#f5f0ff] to-[#fff8ef] border border-blue-100 p-5 sm:p-7 mb-6">
-              <div class="flex flex-wrap items-start justify-between gap-4">
-                <div class="max-w-2xl">
-                  <span class="inline-flex px-3 py-1 rounded-full bg-white/85 text-panda-purple text-[11px] font-extrabold">BAOBEI PANDA · NEW HSK COURSE 4A</span>
-                  <h2 class="font-zh text-3xl sm:text-4xl font-black text-[#182747] mt-3">HSK 4A · 新HSK教程 4上</h2>
-                  <p class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">Mở rộng vốn từ và khả năng giao tiếp qua 10 bài học theo giáo trình HSK 4A. Nội dung gồm chủ đề, mục tiêu, từ vựng trọng tâm và điểm ngữ pháp của từng bài.</p>
+            <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-lg bg-[#144B8C] text-white mb-6 min-h-[210px] flex items-end">
+              <img id="hskCourseBannerImg" src="assets/level-hsk4a.jpg" alt="Giáo trình HSK Baobei Panda" class="absolute inset-0 w-full h-full object-cover" />
+              <div class="absolute inset-0" style="background: linear-gradient(12deg, rgba(11,42,88,0.90) 0%, rgba(16,61,122,0.55) 55%, rgba(16,61,122,0.10) 100%);"></div>
+              <div class="relative z-10 w-full p-5 sm:p-7 flex flex-wrap items-end justify-between gap-4">
+                <div>
+                  <span id="hskCourseBadge" class="inline-flex px-3 py-1 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-[11px] font-extrabold">BAOBEI PANDA · NEW HSK 3.0</span>
+                  <h2 id="hskCourseTitle" class="font-zh text-3xl sm:text-4xl font-black mt-2.5 drop-shadow-sm">HSK 4A · 新HSK教程 4上</h2>
                 </div>
-                <div class="rounded-2xl bg-white/80 border border-white p-4 min-w-[125px] text-center">
-                  <div class="text-3xl font-black text-panda-purple">10</div><div class="text-xs font-extrabold text-slate-600">BÀI HỌC</div>
-                  <div class="text-[10px] text-slate-500 mt-1">Quyển 4A · 上</div>
+                <div class="rounded-2xl bg-white/95 text-[#185B9D] px-4 py-2.5 text-center shadow-md">
+                  <div id="hskCourseBigCount" class="text-2xl font-black">10</div>
+                  <div class="text-[10px] font-extrabold uppercase">BÀI HỌC</div>
                 </div>
-              </div>
-              <div class="flex flex-wrap gap-2 mt-5 text-[11px] font-bold text-slate-600">
-                <span class="px-3 py-1.5 rounded-full bg-white/85">Từ vựng theo bài</span><span class="px-3 py-1.5 rounded-full bg-white/85">Ngữ pháp trọng tâm</span><span class="px-3 py-1.5 rounded-full bg-white/85">Hội thoại & bài đọc</span><span class="px-3 py-1.5 rounded-full bg-white/85">Bám sát PDF HSK4A</span>
               </div>
             </div>
             <div class="grid lg:grid-cols-[minmax(0,1fr)_minmax(320px,.85fr)] gap-5 items-start">
               <div class="surface-card rounded-3xl p-4 sm:p-5">
-                <div class="flex items-center justify-between gap-3 mb-4"><div><h3 class="font-extrabold text-ink text-lg">Lộ trình HSK 4A</h3><p class="text-xs text-inkMuted">Chọn một bài để xem nội dung chi tiết</p></div><span id="hsk4LessonCount" class="text-xs font-extrabold text-panda-purple">10 bài</span></div>
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <h3 id="hskCourseListHeading" class="font-extrabold text-ink text-lg">Lộ trình học</h3>
+                  <span id="hsk4LessonCount" class="text-xs font-extrabold text-panda-purple">10 bài</span>
+                </div>
                 <div id="hsk4LessonGrid" class="grid sm:grid-cols-2 gap-3"></div>
               </div>
               <div id="hsk4LessonDetail" class="surface-card rounded-3xl p-4 sm:p-5 lg:sticky lg:top-28">
-                <div class="text-center py-8 text-inkMuted"><div class="text-4xl mb-3">🐼</div><p class="font-bold text-sm">Chọn một bài HSK 4A</p><p class="text-xs mt-1">Baobei Panda sẽ mở nội dung học ở đây.</p></div>
+                <div class="text-center py-8 text-inkMuted"><div class="text-4xl mb-3">🐼</div><p class="font-bold text-sm">Chọn một bài học</p></div>
               </div>
             </div>
           </section>
           </main>
+          <!-- ==================== FOOTER ==================== -->
+          <footer class="relative z-10 mt-8 border-t-2 border-sky-100 bg-white/90 backdrop-blur-md">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <img src="assets/baobei-mascot-orig.jpg" alt="Baobei Panda" class="w-10 h-10 rounded-xl object-cover border border-sky-100" />
+                <div>
+                  <p class="font-extrabold text-sm text-[#185B9D]">Baobei Panda · 宝贝熊猫</p>
+                  <p class="text-[11px] text-inkMuted">Học tiếng Trung HSK 1 · 2 · 3 · 4A · 4B trực quan cùng Baobei Panda.</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 text-xs font-bold text-inkMuted">
+                <button onclick="switchTab('home')" class="hover:text-[#1D6FD8]">Trang Chủ</button>
+                <span>•</span>
+                <button onclick="switchTab('adventure')" class="hover:text-[#1D6FD8]">28 Vùng Đất</button>
+                <span>•</span>
+                <button onclick="openLessonModal()" class="hover:text-[#1D6FD8]">Chọn Bài Học</button>
+              </div>
+            </div>
+          </footer>
           <!-- ==================== LESSON REVIEW MODAL (HSK 3 + HSK 4A) ==================== -->
           <div id="lessonReviewModal" class="hidden fixed inset-0 z-[90] bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
             <div class="review-scene relative w-full max-w-6xl shadow-2xl" role="dialog" aria-modal="true" aria-label="Ôn tập từ vựng">
@@ -1506,10 +1631,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <div class="bg-white rounded-[30px] max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-purple-100 animate-pop">
           <div class="p-5 sm:p-6 border-b border-gray-100 flex items-center justify-between">
           <div>
-          <h3 class="text-lg font-extrabold text-ink">Chọn Bài Học 《新HSK教程3》</h3>
-          <p class="text-xs font-medium text-inkMuted">Trọn bộ 18 bài chuẩn HSK 3.0 — Tự động đồng bộ tiến độ</p>
+          <h3 id="lessonModalTitle" class="text-lg font-extrabold text-ink">Chọn Bài Học 《新HSK教程3》</h3>
+          <p id="lessonModalSub" class="text-xs font-medium text-inkMuted">Trọn bộ 18 bài chuẩn HSK 3.0 — Tự động đồng bộ tiến độ</p>
           </div>
-          <button onclick="closeLessonModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-sm font-bold"></button>
+          <button onclick="closeLessonModal()" aria-label="Đóng cửa sổ chọn bài học" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-ink flex items-center justify-center text-sm font-extrabold transition">✕</button>
           </div>
           <div id="lessonModalGrid" class="p-5 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-3">
           <!-- 18 Lessons rendered here -->
@@ -1534,6 +1659,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <span id="toastMsg">Đã lưu tiến độ!</span>
           </div>
           </div>
+          <script src="hsk-extra-lessons.js"></script>
           <script>
  // =========================================================================
  // 1. COMPLETE CURRICULUM DATA — ALL 18 LESSONS OF 《新HSK教程3》 (HSK 3.0)
@@ -2079,7 +2205,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // Chỉ cần thay ảnh trong thư mục assets, không cần sửa lại JavaScript.
  const ADVENTURE_SCENE_IMAGES = Array.from(
    { length: 28 },
-   (_, index) => `assets/${index + 1}.png`
+   (_, index) => index < 18 ? `assets/${index + 1}.png` : `assets/adventure-duo-banner.png`
  );
  const ADVENTURE_STORIES = [
  ["","The Airport Rescue","Giúp Panda tìm lại chiếc vali thất lạc và đón những người bạn vừa hạ cánh."],
@@ -2112,11 +2238,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  ["","The North-South Climate Quest","Tìm hiểu khác biệt khí hậu Nam – Bắc và hoàn thành thử thách bảo vệ môi trường."]
  ];
  const ADVENTURE_MISSIONS = [
- {id:"vocab",icon:"",name:"Thám hiểm từ vựng",desc:"Thu thập từ khóa của vùng đất.",tab:"flashcard",xp:15},
- {id:"grammar",icon:"",name:"Giải mã ngữ pháp",desc:"Mở khóa bí mật cấu trúc câu.",tab:"vocab",xp:15},
- {id:"listen",icon:"",name:"Nghe tín hiệu",desc:"Lắng nghe hội thoại và tìm manh mối.",tab:"dialogue",xp:15},
- {id:"write",icon:"",name:"Xưởng luyện chữ",desc:"Quan sát thứ tự nét và tự viết trên ô 米字格.",tab:"writer",xp:25},
- {id:"boss",icon:"",name:"Thử thách cuối chặng",desc:"Vượt qua mini-game để hoàn tất chương.",tab:"games",xp:30}
+ {id:"vocab",icon:"🃏",name:"Thám hiểm từ vựng",desc:"Thu thập từ khóa của vùng đất.",tab:"flashcard",xp:15},
+ {id:"grammar",icon:"📖",name:"Giải mã ngữ pháp",desc:"Mở khóa bí mật cấu trúc câu.",tab:"vocab",xp:15},
+ {id:"listen",icon:"🎧",name:"Nghe tín hiệu",desc:"Lắng nghe hội thoại và tìm manh mối.",tab:"dialogue",xp:15},
+ {id:"write",icon:"✍️",name:"Xưởng luyện chữ",desc:"Quan sát thứ tự nét và tự viết trên ô 米字格.",tab:"writer",xp:25},
+ {id:"boss",icon:"🏆",name:"Thử thách cuối chặng",desc:"Vượt qua mini-game để hoàn tất chương.",tab:"games",xp:30}
  ];
  function getAdventureProgress(lessonId) {
  const saved = (state.adventureProgress || {})[lessonId] || {};
@@ -2563,13 +2689,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const msg=document.getElementById('authModalMessage'); if(msg){msg.classList.add('hidden');msg.textContent='';}
  }
  function closeBaobeiAuthModal() {
- // Keep the login gate locked until Firebase confirms an authenticated learner.
- if (!baobeiUser) {
-   const modal=document.getElementById('baobeiAuthModal');
-   if(modal){modal.classList.remove('hidden');modal.classList.add('flex');}
-   showAuthModalMessage('Bạn cần đăng nhập hoặc tạo tài khoản để vào khu vực học viên.');
-   return;
- }
+ pendingProtectedAction = null;
  const modal=document.getElementById('baobeiAuthModal');
  if(modal){modal.classList.add('hidden');modal.classList.remove('flex');}
  }
@@ -2757,49 +2877,110 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  }
 
- let activeStudyLevel = (()=>{ try{return localStorage.getItem('baobeiStudyLevel')==='hsk4'?'hsk4':'hsk3';}catch(e){return 'hsk3';} })();
- function normalizeHSK4Word(w, lessonId) {
-   return { zh:w[0], py:w[1], pos:'', vi:w[2], exZh:'', exVi:'', lessonId, level:'hsk4' };
+ const VALID_STUDY_LEVELS = ['hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk4b'];
+ let activeStudyLevel = (()=>{ try{ const v = localStorage.getItem('baobeiStudyLevel'); return VALID_STUDY_LEVELS.includes(v) ? v : 'hsk3'; }catch(e){return 'hsk3';} })();
+ const levelActiveLessons = { hsk1: 1, hsk2: 1, hsk3: 1, hsk4: 1, hsk4b: 11 };
+ function getLevelMeta(level = activeStudyLevel) {
+   const key = VALID_STUDY_LEVELS.includes(level) ? level : 'hsk3';
+   const h1 = typeof HSK1_LESSONS !== 'undefined' ? HSK1_LESSONS : [];
+   const h2 = typeof HSK2_LESSONS !== 'undefined' ? HSK2_LESSONS : [];
+   const h4b = typeof HSK4B_LESSONS !== 'undefined' ? HSK4B_LESSONS : [];
+   const map = {
+     hsk1:  { key:'hsk1',  label:'HSK 1',  book:'《新HSK教程1》',  cover:'assets/level-hsk1.jpg',  lessons:h1,             isTuple:true },
+     hsk2:  { key:'hsk2',  label:'HSK 2',  book:'《新HSK教程2》',  cover:'assets/level-hsk2.jpg',  lessons:h2,             isTuple:true },
+     hsk3:  { key:'hsk3',  label:'HSK 3',  book:'《新HSK教程3》',  cover:'assets/level-hsk3.jpg',  lessons:LESSONS,        isTuple:false },
+     hsk4:  { key:'hsk4',  label:'HSK 4A', book:'《新HSK教程4上》', cover:'assets/level-hsk4a.jpg', lessons:HSK4A_LESSONS,  isTuple:true },
+     hsk4b: { key:'hsk4b', label:'HSK 4B', book:'《新HSK教程4下》', cover:'assets/level-hsk4b.jpg', lessons:h4b,            isTuple:true }
+   };
+   return map[key] || map.hsk3;
  }
- function getAllWords() {
-   if (activeStudyLevel === 'hsk4') return HSK4A_LESSONS.flatMap(l => l.words.map(w => normalizeHSK4Word(w,l.id)));
-   return LESSONS.flatMap(l => l.words.map(w => ({ ...w, lessonId: l.id, level:'hsk3' })));
+ function getActiveLessonIdForLevel(level = activeStudyLevel) {
+   if (level === 'hsk3') return state.currentLessonId;
+   if (level === 'hsk4') return hsk4ActiveLesson;
+   return levelActiveLessons[level] || (getLevelMeta(level).lessons[0]?.id || 1);
+ }
+ function setActiveLessonIdForLevel(level, id) {
+   if (level === 'hsk3') { state.currentLessonId = id; levelActiveLessons.hsk3 = id; }
+   else if (level === 'hsk4') { hsk4ActiveLesson = id; state.hsk4ActiveLesson = id === 'all' ? 1 : id; levelActiveLessons.hsk4 = id; }
+   else { levelActiveLessons[level] = id; }
+ }
+ function getLessonThumb(level, lesson, idx = 0) {
+   if (level === 'hsk3' && lesson.id >= 1 && lesson.id <= 18) return `assets/${lesson.id}.png`;
+   const pool = [getLevelMeta(level).cover, 'assets/hero-study-hub.jpg', 'assets/mode-flashcard.jpg', 'assets/mode-dialogue.jpg', 'assets/mode-vocab.jpg', 'assets/mode-review.jpg'];
+   return pool[idx % pool.length];
+ }
+ function normalizeHSK4Word(w, lessonId, level = activeStudyLevel) {
+   if (!Array.isArray(w)) return { ...w, lessonId, level };
+   return { zh:w[0], py:w[1], pos:'', vi:w[2], exZh:'', exVi:'', lessonId, level };
+ }
+ function getAllWords(level = activeStudyLevel) {
+   const meta = getLevelMeta(level);
+   return meta.lessons.flatMap(l => l.words.map(w => normalizeHSK4Word(w, l.id, meta.key)));
  }
  function getActiveWords() {
-   if (activeStudyLevel === 'hsk4') {
-     if (hsk4ActiveLesson === 'all') return getAllWords();
-     const lesson = HSK4A_LESSONS.find(l => l.id === hsk4ActiveLesson) || HSK4A_LESSONS[0];
-     return lesson.words.map(w => normalizeHSK4Word(w,lesson.id));
-   }
-   if (state.currentLessonId === 'all') return getAllWords();
-   const lesson = LESSONS.find(l => l.id === state.currentLessonId) || LESSONS[0];
-   return lesson.words.map(w => ({ ...w, lessonId: lesson.id, level:'hsk3' }));
+   const meta = getLevelMeta(activeStudyLevel);
+   const activeId = getActiveLessonIdForLevel(activeStudyLevel);
+   if (activeId === 'all') return getAllWords(activeStudyLevel);
+   const lesson = meta.lessons.find(l => l.id === activeId) || meta.lessons[0];
+   if (!lesson) return [];
+   return lesson.words.map(w => normalizeHSK4Word(w, lesson.id, meta.key));
  }
  function getActiveLessonObj() {
-   if (activeStudyLevel === 'hsk4') {
-     const l = hsk4ActiveLesson === 'all' ? HSK4A_LESSONS[0] : (HSK4A_LESSONS.find(x => x.id === hsk4ActiveLesson) || HSK4A_LESSONS[0]);
-     return { ...l, words:l.words.map(w => normalizeHSK4Word(w,l.id)), grammar:l.grammar.map((g,i)=>({title:`${i+1}. ${g}`,desc:'Điểm ngữ pháp trọng tâm của bài theo giáo trình HSK 4A.',ex:''})), dialogue:null };
-   }
-   if (state.currentLessonId === 'all') return LESSONS[0];
-   return LESSONS.find(l => l.id === state.currentLessonId) || LESSONS[0];
+   const meta = getLevelMeta(activeStudyLevel);
+   const activeId = getActiveLessonIdForLevel(activeStudyLevel);
+   const l = activeId === 'all' ? meta.lessons[0] : (meta.lessons.find(x => x.id === activeId) || meta.lessons[0]);
+   if (!l) return LESSONS[0];
+   if (!meta.isTuple) return l;
+   return {
+     ...l,
+     words: l.words.map(w => normalizeHSK4Word(w, l.id, meta.key)),
+     grammar: (l.grammar || []).map((g, i) => ({ title: `${i + 1}. ${g}`, desc: `Điểm ngữ pháp trọng tâm của bài theo giáo trình ${meta.label}.`, ex: '' })),
+     dialogue: null
+   };
  }
- function setStudyLevel(level) {
-   const targetLevel = level === 'hsk4' ? 'hsk4' : 'hsk3';
-   if (!baobeiUser) return requireLearnerLogin(() => setStudyLevel(targetLevel), 'Đăng nhập để chọn trình độ HSK 3 hoặc HSK 4A và lưu lộ trình học.');
+ function syncLevelButtonsUI() {
+   const btnMap = { hsk1:'studyLevel1Btn', hsk2:'studyLevel2Btn', hsk3:'studyLevel3Btn', hsk4:'studyLevel4Btn', hsk4b:'studyLevel4bBtn' };
+   Object.entries(btnMap).forEach(([lvl, id]) => {
+     const el = document.getElementById(id);
+     if (!el) return;
+     el.className = activeStudyLevel === lvl
+       ? 'px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm'
+       : 'px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold text-inkMuted hover:text-ink';
+   });
+   document.querySelectorAll('[data-level-card]').forEach(card => {
+     const isAct = card.getAttribute('data-level-card') === activeStudyLevel;
+     card.classList.toggle('border-[#2482F5]', isAct);
+     card.classList.toggle('ring-2', isAct);
+     card.classList.toggle('ring-sky-200', isAct);
+     card.classList.toggle('border-white', !isAct);
+   });
+ }
+ function selectHomeLevel(level) {
+   const targetLevel = VALID_STUDY_LEVELS.includes(level) ? level : 'hsk3';
    activeStudyLevel = targetLevel;
    state.studyLevel = activeStudyLevel;
    try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {}
-   if (activeStudyLevel === 'hsk4') { hsk4ActiveLesson = hsk4ActiveLesson || 1; }
-   const b3=document.getElementById('studyLevel3Btn'), b4=document.getElementById('studyLevel4Btn');
-   if (b3) b3.className = activeStudyLevel==='hsk3' ? 'px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm' : 'px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted';
-   if (b4) b4.className = activeStudyLevel==='hsk4' ? 'px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm' : 'px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted';
+   syncLevelButtonsUI();
    rebuildFlashcardDeck(); renderVocabList(); renderGrammarList(); initWriterTab();
-   if (activeStudyLevel==='hsk4') renderHSK4Library();
+   if (activeStudyLevel !== 'hsk3') renderHSK4Library();
+   renderLessonControls(); updateHeaderStats(); renderHomeDashboard();
+   if (baobeiUser) persistLearnerProfile();
+   showToast(`Đã chọn ${getLevelMeta(activeStudyLevel).label} · ${getLevelMeta(activeStudyLevel).book}`);
+ }
+ function setStudyLevel(level) {
+   const targetLevel = VALID_STUDY_LEVELS.includes(level) ? level : 'hsk3';
+   if (!baobeiUser) return requireLearnerLogin(() => setStudyLevel(targetLevel), 'Đăng nhập để chọn trình độ HSK và lưu lộ trình học.');
+   activeStudyLevel = targetLevel;
+   state.studyLevel = activeStudyLevel;
+   try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {}
+   syncLevelButtonsUI();
+   rebuildFlashcardDeck(); renderVocabList(); renderGrammarList(); initWriterTab();
+   if (activeStudyLevel !== 'hsk3') renderHSK4Library();
    if (currentTab==='dialogue') initDialogueTab();
    if (currentTab==='games') selectGameMode(activeGameMode);
-   renderLessonControls(); updateHeaderStats();
+   renderLessonControls(); updateHeaderStats(); renderHomeDashboard();
    persistLearnerProfile();
-   showToast(activeStudyLevel==='hsk4' ? 'Đã chuyển sang HSK 4A' : 'Đã chuyển sang HSK 3');
+   showToast(`Đã chuyển sang ${getLevelMeta(activeStudyLevel).label}`);
  }
 
  function showToast(msg) {
@@ -2865,43 +3046,54 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 
  const pill = document.getElementById('headerLessonPill');
  if (pill) {
- pill.textContent = activeStudyLevel === 'hsk4' ? (hsk4ActiveLesson === 'all' ? 'HSK 4A · 10 bài' : `HSK 4A · Bài ${hsk4ActiveLesson}/10`) : (state.currentLessonId === 'all' ? 'Tất cả 18 bài' : `Bài ${state.currentLessonId} / 18`);
+ const meta = getLevelMeta(activeStudyLevel);
+ const activeId = getActiveLessonIdForLevel(activeStudyLevel);
+ pill.textContent = activeId === 'all' ? `${meta.label} · ${meta.lessons.length} bài` : `${meta.label} · Bài ${activeId}`;
  }
  }
 
  function renderLessonControls() {
+ const meta = getLevelMeta(activeStudyLevel);
+ const activeId = getActiveLessonIdForLevel(activeStudyLevel);
  const words = getActiveWords();
  const done = words.filter(w => state.mastered[w.zh]).length;
  const pct = words.length ? Math.round((done / words.length) * 100) : 0;
 
  const titleEl = document.getElementById('bannerLessonTitle');
  const descEl = document.getElementById('bannerLessonDesc');
- if (activeStudyLevel === 'hsk4') {
- const l=getActiveLessonObj(); titleEl.textContent = hsk4ActiveLesson === 'all' ? 'Tổng hợp HSK 4A · 新HSK教程4上' : `Bài ${l.id}: ${l.titleZh}`; descEl.textContent = hsk4ActiveLesson === 'all' ? `${words.length} từ trọng tâm · HSK 4A` : l.titleVi;
- } else if (state.currentLessonId === 'all') {
- titleEl.textContent = "Tổng Hợp Toàn Bộ 18 Bài 《新HSK教程3》";
- descEl.textContent = `${words.length} từ vựng trọng tâm chuẩn HSK 3.0`;
+ if (activeId === 'all') {
+ titleEl.textContent = `Tổng Hợp ${meta.lessons.length} Bài ${meta.book}`;
+ descEl.textContent = `${words.length} từ vựng trọng tâm · ${meta.label}`;
  } else {
  const l = getActiveLessonObj();
- titleEl.textContent = `Bài ${l.id}: ${l.titleZh}`;
+ titleEl.textContent = `${meta.label} · Bài ${l.id}: ${l.titleZh}`;
  descEl.textContent = l.titleVi;
  }
+ syncLevelButtonsUI();
 
  document.getElementById('lessonProgressBar').style.width = `${pct}%`;
  document.getElementById('lessonProgressText').textContent = `${done}/${words.length} (${pct}%)`;
  }
 
  function renderHomeDashboard() {
+ const meta = getLevelMeta(activeStudyLevel);
  const l = getActiveLessonObj();
- const lessonWords = activeStudyLevel === 'hsk4' ? getActiveWords() : l.words;
+ const lessonWords = l.words || [];
  const doneInLesson = lessonWords.filter(w => state.mastered[w.zh]).length;
- const pct = Math.round((doneInLesson / lessonWords.length) * 100);
+ const pct = lessonWords.length ? Math.round((doneInLesson / lessonWords.length) * 100) : 0;
 
- document.getElementById('homeHeroBadge').textContent = activeStudyLevel === 'hsk4' ? `HSK 4A · Bài ${l.id} / 10` : `Bài ${l.id} / 18`;
+ const heroArt = document.getElementById('homeActiveLevelArt');
+ if (heroArt) heroArt.src = meta.cover;
+ document.getElementById('homeHeroBadge').textContent = `${meta.label} · Bài ${l.id} (${meta.lessons.length} bài)`;
  document.getElementById('homeHeroLessonTitle').textContent = l.titleZh;
  document.getElementById('homeHeroLessonSub').textContent = l.titleVi;
  document.getElementById('homeHeroBar').style.width = `${pct}%`;
  document.getElementById('homeHeroPct').textContent = `${pct}%`;
+
+ const headingEl = document.getElementById('homeCoursesHeading');
+ if (headingEl) headingEl.innerHTML = `<span>📚</span> Bài Học ${meta.label} · ${meta.book}`;
+ const allBtn = document.getElementById('homeCoursesAllBtn');
+ if (allBtn) allBtn.textContent = `Xem tất cả ${meta.lessons.length} bài →`;
 
  // Daily Goal & Rank
  const allMastered = Object.keys(state.mastered).filter(k => state.mastered[k]).length;
@@ -2910,80 +3102,93 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  document.getElementById('goalCurrentText').textContent = allMastered;
  document.getElementById('goalProgressBar').style.width = `${Math.round((goalCurrent / goalTarget) * 100)}%`;
 
- let rank = " Tân Binh";
- if (state.xp >= 800) rank = " Bậc Thầy HSK 3";
- else if (state.xp >= 350) rank = " Cao Thủ";
- else if (state.xp >= 120) rank = " Học Giả";
+ let rank = "🌱 Tân Binh";
+ if (state.xp >= 800) rank = "👑 Bậc Thầy HSK";
+ else if (state.xp >= 350) rank = "🔥 Cao Thủ";
+ else if (state.xp >= 120) rank = "⭐ Học Giả";
  document.getElementById('rankLabel').textContent = rank;
 
- // Featured 3 Courses (Current + next 2 lessons)
- const courseLessons = activeStudyLevel === 'hsk4' ? HSK4A_LESSONS : LESSONS;
- const startIdx = Math.max(0, Math.min(courseLessons.length - 3, l.id - 1));
+ syncLevelButtonsUI();
+
+ // Featured 3 Illustrated Courses (Current + next 2 lessons)
+ const courseLessons = meta.lessons;
+ const curIndex = Math.max(0, courseLessons.findIndex(x => x.id === l.id));
+ const startIdx = Math.max(0, Math.min(courseLessons.length - 3, curIndex));
  const featured = courseLessons.slice(startIdx, startIdx + 3);
  const container = document.getElementById('homeFeaturedCourses');
- const badges = ['', '', ''];
 
  container.innerHTML = featured.map((item, idx) => {
- const itemWords = activeStudyLevel === 'hsk4' ? item.words.map(w=>normalizeHSK4Word(w,item.id)) : item.words;
+ const itemWords = meta.isTuple ? item.words.map(w => normalizeHSK4Word(w, item.id, meta.key)) : item.words;
  const mCount = itemWords.filter(w => state.mastered[w.zh]).length;
- const p = Math.round((mCount / itemWords.length) * 100);
+ const p = itemWords.length ? Math.round((mCount / itemWords.length) * 100) : 0;
  const isCurrent = item.id === l.id;
+ const thumb = getLessonThumb(meta.key, item, idx);
  return `
- <div onclick="${activeStudyLevel === 'hsk4' ? `selectHSK4Lesson(${item.id});` : `selectLesson(${item.id});`} switchTab('flashcard')"
- class="surface-card surface-card-hover cursor-pointer rounded-2xl p-4 ${isCurrent ? 'border-panda-purple bg-panda-soft/30' : ''}">
-          <div class="flex items-center justify-between mb-2">
-          <div class="w-9 h-9 rounded-xl bg-panda-soft text-panda-purple flex items-center justify-center text-base">
- ${badges[idx % badges.length]}
+ <div onclick="selectLesson(${item.id}); switchTab('flashcard')"
+ class="group surface-card surface-card-hover cursor-pointer rounded-[24px] overflow-hidden border-2 ${isCurrent ? 'border-[#2482F5] ring-2 ring-sky-100' : 'border-white'} bg-white">
+          <div class="relative aspect-[16/10] w-full overflow-hidden bg-sky-50">
+            <img src="${thumb}" alt="Bài ${item.id}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-white/95 text-[#1868C7] text-[10px] font-black shadow-xs">${meta.label} · Bài ${item.id}</span>
+            <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-black/55 backdrop-blur-xs text-white text-[10px] font-extrabold">${itemWords.length} từ</span>
+          </div>
+          <div class="p-3.5">
+            <h4 class="font-zh text-base font-bold text-ink truncate">${item.titleZh}</h4>
+            <p class="text-[11px] font-medium text-inkMuted truncate mt-0.5">${item.titleVi}</p>
+            <div class="mt-2.5 flex items-center gap-2">
+              <div class="flex-1 h-1.5 rounded-full bg-sky-100 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-[#2482F5] to-[#22C55E] rounded-full" style="width: ${p}%"></div>
+              </div>
+              <span class="text-[10px] font-extrabold text-[#1D6FD8]">${p}%</span>
+            </div>
+          </div>
  </div>
-          <span class="text-[11px] font-extrabold text-panda-purple">Bài ${item.id}</span>
-          </div>
-          <h4 class="font-zh text-base font-bold text-ink truncate">${item.titleZh}</h4>
-          <p class="text-[11px] font-medium text-inkMuted truncate mt-0.5">${item.titleVi}</p>
-          <div class="mt-3">
-          <div class="flex items-center justify-between text-[10px] font-extrabold text-inkMuted mb-1">
-          <span>${p}% hoàn thành</span>
-          <span>${mCount}/${itemWords.length}</span>
-          </div>
-          <div class="w-full h-1.5 rounded-full bg-gray-100 overflow-hidden">
-          <div class="h-full bg-panda-purple rounded-full" style="width: ${p}%"></div>
-          </div>
-          </div>
-          </div>
  `;
  }).join('');
  }
 
  function openLessonModal() {
- if (activeStudyLevel === 'hsk4') { switchTab('hsk4'); return; }
+ const meta = getLevelMeta(activeStudyLevel);
+ const activeId = getActiveLessonIdForLevel(activeStudyLevel);
+ const mTitle = document.getElementById('lessonModalTitle');
+ const mSub = document.getElementById('lessonModalSub');
+ if (mTitle) mTitle.textContent = `Chọn Bài Học ${meta.label} · ${meta.book}`;
+ if (mSub) mSub.textContent = `Trọn bộ ${meta.lessons.length} bài chuẩn HSK 3.0 — Tự động đồng bộ tiến độ`;
  const grid = document.getElementById('lessonModalGrid');
- const allWords = getAllWords();
+ const allWords = getAllWords(activeStudyLevel);
  const allDone = allWords.filter(w => state.mastered[w.zh]).length;
 
  let html = `
  <div onclick="selectLesson('all'); closeLessonModal()"
- class="sm:col-span-2 cursor-pointer p-4 rounded-2xl border-2 ${state.currentLessonId === 'all' ? 'border-panda-purple bg-panda-soft/60' : 'border-gray-200 hover:border-panda-softBorder'} flex items-center justify-between">
-          <div>
-          <span class="px-2.5 py-0.5 rounded-full bg-panda-purple text-white text-[10px] font-extrabold">TỔNG HỢP</span>
-          <h4 class="text-sm font-extrabold text-ink mt-1">Tất Cả 18 Bài 《新HSK教程3》</h4>
-          <p class="text-xs font-medium text-inkMuted">Ôn luyện toàn bộ ${allWords.length} từ vựng chuẩn HSK 3.0</p>
+ class="sm:col-span-2 cursor-pointer p-4 rounded-2xl border-2 ${activeId === 'all' ? 'border-[#2482F5] bg-sky-50/70' : 'border-gray-200 hover:border-sky-300'} flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="${meta.cover}" alt="${meta.label}" class="w-16 h-12 rounded-xl object-cover shrink-0 border border-sky-100" />
+            <div class="min-w-0">
+              <span class="px-2.5 py-0.5 rounded-full bg-[#2482F5] text-white text-[10px] font-extrabold">${meta.label} · TỔNG HỢP</span>
+              <h4 class="text-sm font-extrabold text-ink mt-1 truncate">Tất Cả ${meta.lessons.length} Bài ${meta.book}</h4>
+            </div>
           </div>
-          <span class="text-xs font-extrabold text-panda-purple">${allDone}/${allWords.length}</span>
-          </div>
+          <span class="text-xs font-extrabold text-[#1D6FD8] shrink-0">${allDone}/${allWords.length}</span>
+ </div>
  `;
 
- html += LESSONS.map(l => {
- const done = l.words.filter(w => state.mastered[w.zh]).length;
- const active = state.currentLessonId === l.id;
+ html += meta.lessons.map((l, idx) => {
+ const lWords = meta.isTuple ? l.words.map(w => normalizeHSK4Word(w, l.id, meta.key)) : l.words;
+ const done = lWords.filter(w => state.mastered[w.zh]).length;
+ const active = activeId === l.id;
+ const thumb = getLessonThumb(meta.key, l, idx);
  return `
  <div onclick="selectLesson(${l.id}); closeLessonModal()"
- class="cursor-pointer p-3.5 rounded-2xl border-2 ${active ? 'border-panda-purple bg-panda-soft/50' : 'border-gray-100 hover:border-panda-softBorder'} transition">
-          <div class="flex items-center justify-between text-[11px] font-extrabold text-panda-purple mb-1">
-          <span>Bài ${l.id}</span>
-          <span>${done}/${l.words.length} từ</span>
+ class="cursor-pointer rounded-2xl overflow-hidden border-2 ${active ? 'border-[#2482F5] bg-sky-50/60' : 'border-gray-100 hover:border-sky-300'} transition flex items-center gap-3 p-2.5 bg-white">
+          <img src="${thumb}" alt="Bài ${l.id}" class="w-14 h-14 rounded-xl object-cover shrink-0 bg-sky-50" />
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center justify-between text-[10px] font-extrabold text-[#1D6FD8]">
+              <span>Bài ${l.id}</span>
+              <span>${done}/${lWords.length} từ</span>
+            </div>
+            <h4 class="font-zh text-sm font-bold text-ink truncate mt-0.5">${l.titleZh}</h4>
+            <p class="text-[11px] font-medium text-inkMuted truncate">${l.titleVi}</p>
           </div>
-          <h4 class="font-zh text-base font-bold text-ink truncate">${l.titleZh}</h4>
-          <p class="text-[11px] font-medium text-inkMuted truncate">${l.titleVi}</p>
-          </div>
+ </div>
  `;
  }).join('');
 
@@ -2997,15 +3202,17 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 
  function selectLesson(lessonId) {
  if (!baobeiUser) return requireLearnerLogin(() => selectLesson(lessonId), 'Đăng nhập để mở bài học và lưu bài đang học.');
- if (activeStudyLevel === 'hsk4') { hsk4ActiveLesson = lessonId === 'all' ? 'all' : Number(lessonId); state.hsk4ActiveLesson = hsk4ActiveLesson === 'all' ? 1 : hsk4ActiveLesson; state.studyLevel = 'hsk4'; if (lessonId !== 'all') state.currentAdventureId = 18 + Number(lessonId); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); rebuildFlashcardDeck(); renderVocabList(); renderGrammarList(); initWriterTab(); persistLearnerProfile(); return; }
- state.currentLessonId = lessonId;
- state.studyLevel = 'hsk3'; activeStudyLevel='hsk3';
- if (lessonId !== 'all') state.currentAdventureId = Number(lessonId);
+ const idVal = lessonId === 'all' ? 'all' : Number(lessonId);
+ setActiveLessonIdForLevel(activeStudyLevel, idVal);
+ state.studyLevel = activeStudyLevel;
+ if (activeStudyLevel === 'hsk3' && idVal !== 'all') state.currentAdventureId = idVal;
+ if (activeStudyLevel === 'hsk4' && idVal !== 'all') state.currentAdventureId = 18 + idVal;
  persistLearnerProfile();
  updateHeaderStats();
  renderLessonControls();
  renderHomeDashboard();
- renderAdventure();
+ if (activeStudyLevel === 'hsk3') renderAdventure();
+ else renderHSK4Library();
  rebuildFlashcardDeck();
  renderVocabList();
  renderGrammarList();
@@ -3014,7 +3221,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (activeGameMode === 'match') initMatchGame();
  if (activeGameMode === 'quiz') initQuizGame();
  if (activeGameMode === 'build') initBuildGame();
- showToast(lessonId === 'all' ? 'Đã chọn: Tất cả 18 bài' : `Đã chuyển sang Bài ${lessonId}`);
+ const meta = getLevelMeta(activeStudyLevel);
+ showToast(idVal === 'all' ? `Đã chọn: Tất cả ${meta.lessons.length} bài ${meta.label}` : `Đã chuyển sang ${meta.label} · Bài ${idVal}`);
  }
 
  function openResetModal() {
@@ -3056,32 +3264,44 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function renderHSK4Library() {
   const grid = document.getElementById('hsk4LessonGrid');
   if (!grid) return;
-  grid.innerHTML = HSK4A_LESSONS.map(l => `<button onclick="selectHSK4Lesson(${l.id})" class="text-left p-3.5 rounded-2xl border-2 transition ${hsk4ActiveLesson===l.id?'border-panda-purple bg-panda-soft/45':'border-gray-100 bg-white hover:border-purple-200'}"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-panda-purple tracking-wider">LESSON ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">tr. ${l.pages}</span></div><h4 class="font-zh font-bold text-ink mt-2">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-1">${l.titleVi}</p><p class="text-[11px] text-slate-500 mt-2 line-clamp-2">${l.topic}</p><div class="mt-3 flex items-center justify-between text-[10px] font-bold text-panda-purple"><span>${l.words.length} từ trọng tâm</span><span>Xem bài →</span></div></button>`).join('');
-  const count=document.getElementById('hsk4LessonCount'); if(count) count.textContent=`${HSK4A_LESSONS.length} bài · 4A`;
+  const lvl = activeStudyLevel === 'hsk3' ? 'hsk4' : activeStudyLevel;
+  const meta = getLevelMeta(lvl);
+  const activeId = getActiveLessonIdForLevel(lvl);
+  const bImg = document.getElementById('hskCourseBannerImg'); if (bImg) bImg.src = meta.cover;
+  const bTitle = document.getElementById('hskCourseTitle'); if (bTitle) bTitle.textContent = `${meta.label} · ${meta.book}`;
+  const bCnt = document.getElementById('hskCourseBigCount'); if (bCnt) bCnt.textContent = meta.lessons.length;
+  const bHead = document.getElementById('hskCourseListHeading'); if (bHead) bHead.textContent = `Lộ trình ${meta.label}`;
+  grid.innerHTML = meta.lessons.map(l => `<button onclick="selectHSK4Lesson(${l.id})" class="text-left p-3.5 rounded-2xl border-2 transition ${activeId===l.id?'border-[#2482F5] bg-sky-50/60':'border-gray-100 bg-white hover:border-sky-200'}"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-[#1D6FD8] tracking-wider">BÀI ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">tr. ${l.pages || ''}</span></div><h4 class="font-zh font-bold text-ink mt-1.5">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-0.5">${l.titleVi}</p><div class="mt-2.5 flex items-center justify-between text-[10px] font-bold text-[#1D6FD8]"><span>${l.words.length} từ</span><span>Xem →</span></div></button>`).join('');
+  const count=document.getElementById('hsk4LessonCount'); if(count) count.textContent=`${meta.lessons.length} bài · ${meta.label}`;
   renderHSK4LessonDetail();
  }
  function selectHSK4Lesson(id) {
-   if (!baobeiUser) return requireLearnerLogin(() => selectHSK4Lesson(id), 'Đăng nhập để mở bài HSK 4A và lưu tiến độ học.');
-   hsk4ActiveLesson=Number(id)||1; state.hsk4ActiveLesson=hsk4ActiveLesson; state.studyLevel='hsk4';
-   setStudyLevel('hsk4'); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile();
+   if (!baobeiUser) return requireLearnerLogin(() => selectHSK4Lesson(id), 'Đăng nhập để mở bài học và lưu tiến độ.');
+   const lvl = activeStudyLevel === 'hsk3' ? 'hsk4' : activeStudyLevel;
+   setActiveLessonIdForLevel(lvl, Number(id) || 1);
+   setStudyLevel(lvl); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile();
  }
  function renderHSK4LessonDetail() {
   const box=document.getElementById('hsk4LessonDetail'); if(!box) return;
-  const l=HSK4A_LESSONS.find(x=>x.id===hsk4ActiveLesson)||HSK4A_LESSONS[0];
-  box.innerHTML=`<div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-panda-soft text-panda-purple text-[10px] font-extrabold">HSK 4A · BÀI ${l.id}</span><span class="text-[10px] text-inkMuted">Trang ${l.pages}</span></div><h3 class="font-zh text-2xl font-black text-ink mt-3">${l.titleZh}</h3><p class="font-bold text-panda-purple text-sm mt-1">${l.titleVi}</p><p class="text-sm text-inkMuted mt-3 leading-relaxed">${l.topic}</p><div class="mt-5"><h4 class="font-extrabold text-sm text-ink mb-2">Mục tiêu bài học</h4><ul class="space-y-2">${l.objectives.map(x=>`<li class="flex gap-2 text-xs text-slate-600"><span class="text-emerald-500">✓</span><span>${x}</span></li>`).join('')}</ul></div><div class="mt-5"><h4 class="font-extrabold text-sm text-ink mb-2">Từ vựng trọng tâm</h4><div class="grid grid-cols-2 gap-2">${l.words.map(w=>`<div class="rounded-xl bg-slate-50 border border-slate-100 p-2.5"><div class="font-zh text-lg font-bold text-ink">${w[0]}</div><div class="text-[10px] font-bold text-panda-purple">${w[1]}</div><div class="text-[11px] text-slate-600 mt-0.5">${w[2]}</div></div>`).join('')}</div></div><div class="mt-5"><h4 class="font-extrabold text-sm text-ink mb-2">Ngữ pháp · 小语讲堂</h4><div class="space-y-2">${l.grammar.map((g,i)=>`<div class="flex gap-2 p-3 rounded-xl bg-[#F7F5FF]"><span class="text-xs font-black text-panda-purple">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${g}</span></div>`).join('')}</div></div><div class="mt-5 p-3 rounded-xl bg-blue-50 border border-blue-100"><p class="text-[11px] font-bold text-blue-800">Nguồn nội dung</p><p class="text-[11px] text-blue-700 mt-1">New HSK Course 4A · Bài ${l.id}, trang ${l.pages} trong sách. Từ vựng và điểm ngữ pháp được tóm lược từ nội dung giáo trình đã tải lên.</p></div><div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-2"><button onclick="setStudyLevel('hsk4'); switchTab('flashcard')" class="rounded-xl bg-panda-purple text-white p-3 text-xs font-extrabold">Học Flashcard</button><button onclick="setStudyLevel('hsk4'); switchTab('writer')" class="rounded-xl bg-amber-50 text-amber-800 p-3 text-xs font-extrabold">Luyện viết</button><button onclick="setStudyLevel('hsk4'); switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 p-3 text-xs font-extrabold">Mini-game</button><button onclick="setStudyLevel('hsk4'); switchTab('vocab')" class="rounded-xl bg-emerald-50 text-emerald-700 p-3 text-xs font-extrabold">Từ vựng & ngữ pháp</button><button onclick="setStudyLevel('hsk4'); openLessonReview(${l.id})" class="rounded-xl bg-amber-100 text-amber-800 p-3 text-xs font-extrabold col-span-2 sm:col-span-4">🎓 Ôn tập cuối bài ${l.id}</button></div>`;
+  const lvl = activeStudyLevel === 'hsk3' ? 'hsk4' : activeStudyLevel;
+  const meta = getLevelMeta(lvl);
+  const activeId = getActiveLessonIdForLevel(lvl);
+  const l = meta.lessons.find(x => x.id === activeId) || meta.lessons[0];
+  if (!l) return;
+  box.innerHTML=`<div class="rounded-2xl overflow-hidden mb-4 aspect-[16/9] bg-sky-50"><img src="${meta.cover}" alt="${meta.label}" class="w-full h-full object-cover" /></div><div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-sky-100 text-[#1868C7] text-[10px] font-extrabold">${meta.label} · BÀI ${l.id}</span><span class="text-[10px] text-inkMuted">Trang ${l.pages || ''}</span></div><h3 class="font-zh text-2xl font-black text-ink mt-2.5">${l.titleZh}</h3><p class="font-bold text-[#1D6FD8] text-sm mt-1">${l.titleVi}</p><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Từ vựng trọng tâm</h4><div class="grid grid-cols-2 gap-2">${l.words.map(w=>`<div class="rounded-xl bg-slate-50 border border-slate-100 p-2.5"><div class="font-zh text-lg font-bold text-ink">${w[0]}</div><div class="text-[10px] font-bold text-[#1D6FD8]">${w[1]}</div><div class="text-[11px] text-slate-600 mt-0.5">${w[2]}</div></div>`).join('')}</div></div><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Ngữ pháp · 小语讲堂</h4><div class="space-y-2">${(l.grammar||[]).map((g,i)=>`<div class="flex gap-2 p-2.5 rounded-xl bg-[#F2F8FF]"><span class="text-xs font-black text-[#1D6FD8]">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${g}</span></div>`).join('')}</div></div><div class="mt-4 grid grid-cols-2 gap-2"><button onclick="switchTab('flashcard')" class="duo-btn duo-btn-sky rounded-xl p-2.5 text-xs font-extrabold">🃏 Flashcard</button><button onclick="switchTab('writer')" class="rounded-xl bg-amber-50 text-amber-800 border border-amber-200 p-2.5 text-xs font-extrabold">✍️ Luyện viết</button><button onclick="switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 border border-blue-200 p-2.5 text-xs font-extrabold">🎮 Mini-game</button><button onclick="openLessonReview(${l.id})" class="rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 p-2.5 text-xs font-extrabold">🎓 Ôn tập</button></div>`;
  }
 
  // =========================================================================
- // LESSON REVIEW ENGINE — shared by HSK 3 and HSK 4A
+ // LESSON REVIEW ENGINE — shared across ALL 5 HSK LEVELS
  // =========================================================================
  let lessonReviewSession = null;
  function getReviewLesson(level, lessonNo) {
-   if (level === 'hsk4') {
-     const l = HSK4A_LESSONS.find(x => x.id === lessonNo) || HSK4A_LESSONS[0];
-     return { level:'hsk4', lessonNo:l.id, titleZh:l.titleZh, titleVi:l.titleVi, words:l.words.map(w => ({zh:w[0],py:w[1],vi:w[2]})), grammar:l.grammar || [] };
+   const meta = getLevelMeta(level);
+   const l = meta.lessons.find(x => x.id === lessonNo) || meta.lessons[0];
+   if (!meta.isTuple) {
+     return { level:meta.key, lessonNo:l.id, titleZh:l.titleZh, titleVi:l.titleVi, words:l.words.map(w => ({zh:w.zh,py:w.py,vi:w.vi})), grammar:(l.grammar||[]).map(g=>g.title || g) };
    }
-   const l = LESSONS.find(x => x.id === lessonNo) || LESSONS[0];
-   return { level:'hsk3', lessonNo:l.id, titleZh:l.titleZh, titleVi:l.titleVi, words:l.words.map(w => ({zh:w.zh,py:w.py,vi:w.vi})), grammar:(l.grammar||[]).map(g=>g.title || g) };
+   return { level:meta.key, lessonNo:l.id, titleZh:l.titleZh, titleVi:l.titleVi, words:l.words.map(w => ({zh:w[0],py:w[1],vi:w[2]})), grammar:l.grammar || [] };
  }
  function shuffleReviewItems(items) {
    const a = [...items];
@@ -3101,13 +3321,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (!baobeiUser) return requireLearnerLogin(() => openLessonReview(lessonNo, fromAdventure), 'Đăng nhập để làm bài ôn tập và lưu kết quả.');
    let level=activeStudyLevel, no=Number(lessonNo);
    if (fromAdventure) { level=no>18?'hsk4':'hsk3'; no=no>18?no-18:no; }
-   else if (!no) no = level==='hsk4' ? (hsk4ActiveLesson==='all'?1:Number(hsk4ActiveLesson)||1) : (Number(state.currentLessonId)||1);
+   else if (!no) { const curId = getActiveLessonIdForLevel(level); no = curId === 'all' ? (getLevelMeta(level).lessons[0]?.id || 1) : (Number(curId) || 1); }
    if (level==='hsk4' && no>18) no-=18;
    const lesson=getReviewLesson(level,no);
    const questions=buildLessonReviewQuestions(lesson);
    if (!questions.length) { showToast('Bài học chưa có đủ dữ liệu để tạo phần ôn tập.'); return; }
    lessonReviewSession={...lesson,questions,index:0,correct:0,answered:false,fromAdventure};
-   document.getElementById('reviewLevelTag').textContent=`${level==='hsk4'?'HSK 4A':'HSK 3'} · ÔN TẬP CUỐI BÀI`;
+   document.getElementById('reviewLevelTag').textContent=`${getLevelMeta(level).label} · ÔN TẬP CUỐI BÀI`;
    document.getElementById('reviewTitle').textContent=`Ôn tập Bài ${no}`;
    document.getElementById('reviewSubtitle').textContent=`${lesson.titleZh} · ${lesson.titleVi} · ${questions.length} câu hỏi`;
    document.getElementById('lessonReviewModal').classList.remove('hidden');
@@ -3194,9 +3414,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (view) view.classList.toggle('hidden', t !== tabName);
  if (btn) {
  if (t === tabName) {
- btn.className = "tab-btn active-tab btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold flex items-center gap-2 bg-panda-purple text-white shadow-sm shadow-purple-500/20";
+ btn.className = "tab-btn active-tab btn-press shrink-0 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold flex items-center gap-1.5 bg-[#2482F5] text-white shadow-sm shadow-sky-500/25";
  } else {
- btn.className = "tab-btn btn-press shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center text-inkMuted hover:text-ink hover:bg-panda-soft/60";
+ btn.className = "tab-btn btn-press shrink-0 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 text-inkMuted hover:text-[#185B9D] hover:bg-sky-50";
  }
  }
  });
@@ -3218,6 +3438,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  if (tabName === 'hsk4') { activeStudyLevel='hsk4'; state.studyLevel='hsk4'; try { localStorage.setItem('baobeiStudyLevel','hsk4'); } catch(e) {} const b3=document.getElementById('studyLevel3Btn'), b4=document.getElementById('studyLevel4Btn'); if(b3)b3.className='px-3 py-2 rounded-lg text-[11px] font-extrabold text-inkMuted'; if(b4)b4.className='px-3 py-2 rounded-lg text-[11px] font-extrabold bg-white text-panda-purple shadow-sm'; renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile(); }
  if (protectedTabs.includes(tabName)) persistLearnerProfile();
+ window.scrollTo({ top: 0, behavior: 'smooth' });
  }
 
  // =========================================================================
@@ -4449,7 +4670,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  });
 
- document.addEventListener('keydown', event => { if(event.key==='Escape' && baobeiUser) closeBaobeiAuthModal(); });
+ document.addEventListener('keydown', event => { if(event.key==='Escape') closeBaobeiAuthModal(); });
  window.addEventListener('load', function () {
  // Start Firebase independently so a UI/rendering error in initApp cannot block authentication.
  try {
@@ -4478,7 +4699,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   <div class="auth-shell w-full max-w-4xl relative">
     <button type="button" onclick="closeBaobeiAuthModal()" aria-label="Đóng" class="auth-close">✕</button>
     <section class="auth-brand-side">
-      <div class="auth-brand-mark"><img src="assets/panda-logo.png" alt="Baobei Panda"/></div>
+      <div class="auth-brand-mark"><img src="assets/baobei-mascot-orig.jpg" alt="Baobei Panda" style="border-radius:16px;object-fit:cover;"/></div>
       <p class="auth-eyebrow">BAOBEI PANDA · 宝贝</p>
       <h2 class="auth-brand-title">Học tiếng Trung<br/><span>mỗi ngày một chút.</span></h2>
       <p class="auth-brand-copy">Lưu hành trình học tập của bạn, tiếp tục đúng bài đang học trên mọi lần đăng nhập.</p>
@@ -4490,7 +4711,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
       <div class="auth-brand-footer">一起学习 · Cùng nhau tiến bộ</div>
     </section>
     <section class="auth-form-side">
-      <div class="auth-mobile-logo"><img src="assets/panda-logo.png" alt="Baobei Panda"/> <span>BAOBEI PANDA</span></div>
+      <div class="auth-mobile-logo"><img src="assets/baobei-mascot-orig.jpg" alt="Baobei Panda" style="border-radius:10px;object-fit:cover;"/> <span>BAOBEI PANDA</span></div>
       <span class="auth-kicker">KHU VỰC HỌC VIÊN</span>
       <h2 id="authModalTitle" class="auth-form-title">Chào mừng bạn trở lại!</h2>
       <p id="authModalSubtitle" class="auth-form-subtitle">Đăng nhập để tiếp tục hành trình học tiếng Trung.</p>
