@@ -305,7 +305,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  .panda-sticker { filter: drop-shadow(0 12px 14px rgba(44,72,130,.14)); object-fit: contain; }
  .panda-banner { display:block; width:100%; height:auto; border-radius:28px; box-shadow:0 16px 38px -18px rgba(50,93,160,.28); }
  .panda-banner-video { display:block; width:100%; aspect-ratio:16 / 9; height:auto; object-fit:cover; background:#EAF4FF; }
- @media (max-width:640px) { .panda-banner-video { aspect-ratio:4 / 3; object-fit:cover; } }
+ #baobeiIntroVideo::-webkit-media-controls,
+ #baobeiIntroVideo::-webkit-media-controls-start-playback-button,
+ #baobeiIntroVideo::-webkit-media-controls-panel { display:none !important; -webkit-appearance:none !important; opacity:0 !important; }
+ @media (max-width:640px) { .panda-banner-video { aspect-ratio:16 / 9; object-fit:cover; } }
 
  .adventure-hero-art { position:absolute; right:2%; bottom:-28px; width:clamp(150px,22vw,260px); max-height:108%; object-fit:contain; opacity:.98; pointer-events:none; }
  .adventure-panda-card { width:88px; height:88px; object-fit:contain; flex-shrink:0; }
@@ -671,16 +674,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-7">
           <!-- ==================== TAB 0: HOME DASHBOARD (VIDEO HERO + IMAGE-FIRST 5-LEVEL HUB) ==================== -->
           <section id="view-home" class="animate-pop space-y-6">
-          <!-- 1. ORIGINAL MOVING BEAR INTRO VIDEO (KEPT UNCHANGED AT TOP) -->
+          <!-- 1. ORIGINAL MOVING BEAR INTRO CLIP (100% AUTOPLAY EVEN ON IPHONE LOW POWER MODE) -->
           <div class="relative group overflow-hidden rounded-[28px] border-2 border-white bg-[#EAF4FF] shadow-[0_18px_42px_-18px_rgba(24,91,157,0.32)]">
-            <video id="baobeiIntroVideo" class="panda-banner-video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/baobei-panda-banner.png" aria-label="Video giới thiệu Baobei Panda">
+            <img id="baobeiIntroAnim" src="assets/baobei-intro.gif" alt="Baobei Panda chào mừng bạn học tiếng Trung" class="panda-banner-video" />
+            <video id="baobeiIntroVideo" class="panda-banner-video absolute inset-0 w-full h-full object-cover opacity-0 pointer-events-none transition-opacity duration-300" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="Video giới thiệu Baobei Panda">
               <source src="assets/baobei-intro.mp4" type="video/mp4" />
             </video>
-            <button onclick="switchTab('adventure')" class="absolute bottom-3.5 left-3.5 sm:bottom-6 sm:left-7 rounded-full bg-white/95 hover:bg-white text-[#1765B8] px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-extrabold shadow-lg btn-press border border-blue-100 flex items-center gap-1.5">
+            <button onclick="switchTab('adventure')" class="absolute bottom-3 left-3 sm:bottom-6 sm:left-7 z-10 rounded-full bg-white/95 hover:bg-white text-[#1765B8] px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-extrabold shadow-lg btn-press border border-blue-100 flex items-center gap-1.5">
               <span>🗺️</span> Khám phá thế giới Panda
-            </button>
-            <button onclick="switchTab('flashcard')" class="absolute bottom-3.5 right-3.5 sm:bottom-6 sm:right-7 duo-btn duo-btn-emerald rounded-full px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-extrabold shadow-lg flex items-center gap-1.5">
-              <span>▶</span> Học ngay
             </button>
           </div>
 
@@ -2348,11 +2349,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    const h2 = typeof HSK2_LESSONS !== 'undefined' ? HSK2_LESSONS : [];
    const h4b = typeof HSK4B_LESSONS !== 'undefined' ? HSK4B_LESSONS : [];
    return [
-     ...h1.map((l, i) => ({ ...l, adventureId: 29 + i, level: 'hsk1', lessonNo: l.id, levelLabel: 'HSK 1', sceneImg: 'assets/level-hsk1.jpg', storyTitle: l.titleVi, storyDesc: l.topic || 'Khám phá từ vựng và giao tiếp cơ bản HSK 1 cùng Baobei Panda.' })),
-     ...h2.map((l, i) => ({ ...l, adventureId: 44 + i, level: 'hsk2', lessonNo: l.id, levelLabel: 'HSK 2', sceneImg: 'assets/level-hsk2.jpg', storyTitle: l.titleVi, storyDesc: l.topic || 'Mở rộng giao tiếp đời sống HSK 2 cùng Baobei Panda.' })),
+     ...h1.map((l, i) => ({ ...l, adventureId: 29 + i, level: 'hsk1', lessonNo: l.id, levelLabel: 'HSK 1', sceneImg: `assets/lessons/hsk1-${l.id}.jpg`, storyTitle: l.titleVi, storyDesc: l.topic || 'Khám phá từ vựng và giao tiếp cơ bản HSK 1 cùng Baobei Panda.' })),
+     ...h2.map((l, i) => ({ ...l, adventureId: 44 + i, level: 'hsk2', lessonNo: l.id, levelLabel: 'HSK 2', sceneImg: `assets/lessons/hsk2-${l.id}.jpg`, storyTitle: l.titleVi, storyDesc: l.topic || 'Mở rộng giao tiếp đời sống HSK 2 cùng Baobei Panda.' })),
      ...LESSONS.map((l, i) => ({ ...l, adventureId: l.id, level: 'hsk3', lessonNo: l.id, levelLabel: 'HSK 3', sceneImg: `assets/${l.id}.png`, storyTitle: (ADVENTURE_STORIES[i] && ADVENTURE_STORIES[i][1]) || l.titleVi, storyDesc: (ADVENTURE_STORIES[i] && ADVENTURE_STORIES[i][2]) || l.titleVi })),
-     ...HSK4A_LESSONS.map((l, i) => ({ ...l, adventureId: 19 + i, level: 'hsk4', lessonNo: l.id, levelLabel: 'HSK 4A', sceneImg: 'assets/level-hsk4a.jpg', storyTitle: (ADVENTURE_STORIES[18 + i] && ADVENTURE_STORIES[18 + i][1]) || l.titleVi, storyDesc: (ADVENTURE_STORIES[18 + i] && ADVENTURE_STORIES[18 + i][2]) || l.topic || l.titleVi })),
-     ...h4b.map((l, i) => ({ ...l, adventureId: 59 + i, level: 'hsk4b', lessonNo: l.id, levelLabel: 'HSK 4B', sceneImg: 'assets/level-hsk4b.jpg', storyTitle: l.titleVi, storyDesc: l.topic || 'Chinh phục chủ đề nâng cao HSK 4B cùng Baobei Panda.' }))
+     ...HSK4A_LESSONS.map((l, i) => ({ ...l, adventureId: 19 + i, level: 'hsk4', lessonNo: l.id, levelLabel: 'HSK 4A', sceneImg: `assets/lessons/hsk4a-${l.id}.jpg`, storyTitle: (ADVENTURE_STORIES[18 + i] && ADVENTURE_STORIES[18 + i][1]) || l.titleVi, storyDesc: (ADVENTURE_STORIES[18 + i] && ADVENTURE_STORIES[18 + i][2]) || l.topic || l.titleVi })),
+     ...h4b.map((l, i) => ({ ...l, adventureId: 59 + i, level: 'hsk4b', lessonNo: l.id, levelLabel: 'HSK 4B', sceneImg: `assets/lessons/hsk4b-${l.id}.jpg`, storyTitle: l.titleVi, storyDesc: l.topic || 'Chinh phục chủ đề nâng cao HSK 4B cùng Baobei Panda.' }))
    ];
  }
  function getAdventureLesson(adventureId) {
@@ -2992,9 +2993,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    else { levelActiveLessons[level] = id; }
  }
  function getLessonThumb(level, lesson, idx = 0) {
-   if (level === 'hsk3' && lesson.id >= 1 && lesson.id <= 18) return `assets/${lesson.id}.png`;
-   const pool = [getLevelMeta(level).cover, 'assets/hero-study-hub.jpg', 'assets/mode-flashcard.jpg', 'assets/mode-dialogue.jpg', 'assets/mode-vocab.jpg', 'assets/mode-review.jpg'];
-   return pool[idx % pool.length];
+   const id = lesson && lesson.id ? lesson.id : (idx + 1);
+   if (level === 'hsk1') return `assets/lessons/hsk1-${id}.jpg`;
+   if (level === 'hsk2') return `assets/lessons/hsk2-${id}.jpg`;
+   if (level === 'hsk3' && id >= 1 && id <= 18) return `assets/${id}.png`;
+   if (level === 'hsk4') return `assets/lessons/hsk4a-${id}.jpg`;
+   if (level === 'hsk4b') return `assets/lessons/hsk4b-${id}.jpg`;
+   return getLevelMeta(level).cover;
  }
  function normalizeHSK4Word(w, lessonId, level = activeStudyLevel) {
    if (!Array.isArray(w)) return { ...w, lessonId, level };
@@ -3170,7 +3175,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const pct = lessonWords.length ? Math.round((doneInLesson / lessonWords.length) * 100) : 0;
 
  const heroArt = document.getElementById('homeActiveLevelArt');
- if (heroArt) heroArt.src = meta.cover;
+ if (heroArt) heroArt.src = getLessonThumb(meta.key, l, 0);
  document.getElementById('homeHeroBadge').textContent = `${meta.label} · Bài ${l.id} (${meta.lessons.length} bài)`;
  document.getElementById('homeHeroLessonTitle').textContent = l.titleZh;
  document.getElementById('homeHeroLessonSub').textContent = l.titleVi;
@@ -3358,7 +3363,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   const bTitle = document.getElementById('hskCourseTitle'); if (bTitle) bTitle.textContent = `${meta.label} · ${meta.book}`;
   const bCnt = document.getElementById('hskCourseBigCount'); if (bCnt) bCnt.textContent = meta.lessons.length;
   const bHead = document.getElementById('hskCourseListHeading'); if (bHead) bHead.textContent = `Lộ trình ${meta.label}`;
-  grid.innerHTML = meta.lessons.map(l => `<button onclick="selectHSK4Lesson(${l.id})" class="text-left p-3.5 rounded-2xl border-2 transition ${activeId===l.id?'border-[#2482F5] bg-sky-50/60':'border-gray-100 bg-white hover:border-sky-200'}"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-[#1D6FD8] tracking-wider">BÀI ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">tr. ${l.pages || ''}</span></div><h4 class="font-zh font-bold text-ink mt-1.5">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-0.5">${l.titleVi}</p><div class="mt-2.5 flex items-center justify-between text-[10px] font-bold text-[#1D6FD8]"><span>${l.words.length} từ</span><span>Xem →</span></div></button>`).join('');
+  grid.innerHTML = meta.lessons.map((l, idx) => `<button onclick="selectHSK4Lesson(${l.id})" class="group text-left overflow-hidden rounded-2xl border-2 transition bg-white ${activeId===l.id?'border-[#2482F5] ring-2 ring-sky-100':'border-gray-100 hover:border-sky-200'}"><div class="aspect-[16/10] w-full overflow-hidden bg-sky-50"><img src="${getLessonThumb(lvl, l, idx)}" alt="Bài ${l.id}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" /></div><div class="p-3"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-[#1D6FD8] tracking-wider">BÀI ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">${l.words.length} từ</span></div><h4 class="font-zh font-bold text-ink mt-1 truncate">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-0.5 truncate">${l.titleVi}</p></div></button>`).join('');
   const count=document.getElementById('hsk4LessonCount'); if(count) count.textContent=`${meta.lessons.length} bài · ${meta.label}`;
   renderHSK4LessonDetail();
  }
@@ -3375,7 +3380,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   const activeId = getActiveLessonIdForLevel(lvl);
   const l = meta.lessons.find(x => x.id === activeId) || meta.lessons[0];
   if (!l) return;
-  box.innerHTML=`<div class="rounded-2xl overflow-hidden mb-4 aspect-[16/9] bg-sky-50"><img src="${meta.cover}" alt="${meta.label}" class="w-full h-full object-cover" /></div><div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-sky-100 text-[#1868C7] text-[10px] font-extrabold">${meta.label} · BÀI ${l.id}</span><span class="text-[10px] text-inkMuted">Trang ${l.pages || ''}</span></div><h3 class="font-zh text-2xl font-black text-ink mt-2.5">${l.titleZh}</h3><p class="font-bold text-[#1D6FD8] text-sm mt-1">${l.titleVi}</p><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Từ vựng trọng tâm</h4><div class="grid grid-cols-2 gap-2">${l.words.map(w=>`<div class="rounded-xl bg-slate-50 border border-slate-100 p-2.5"><div class="font-zh text-lg font-bold text-ink">${w[0]}</div><div class="text-[10px] font-bold text-[#1D6FD8]">${w[1]}</div><div class="text-[11px] text-slate-600 mt-0.5">${w[2]}</div></div>`).join('')}</div></div><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Ngữ pháp · 小语讲堂</h4><div class="space-y-2">${(l.grammar||[]).map((g,i)=>`<div class="flex gap-2 p-2.5 rounded-xl bg-[#F2F8FF]"><span class="text-xs font-black text-[#1D6FD8]">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${g}</span></div>`).join('')}</div></div><div class="mt-4 grid grid-cols-2 gap-2"><button onclick="switchTab('flashcard')" class="duo-btn duo-btn-sky rounded-xl p-2.5 text-xs font-extrabold">🃏 Flashcard</button><button onclick="switchTab('writer')" class="rounded-xl bg-amber-50 text-amber-800 border border-amber-200 p-2.5 text-xs font-extrabold">✍️ Luyện viết</button><button onclick="switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 border border-blue-200 p-2.5 text-xs font-extrabold">🎮 Mini-game</button><button onclick="openLessonReview(${l.id})" class="rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 p-2.5 text-xs font-extrabold">🎓 Ôn tập</button></div>`;
+  box.innerHTML=`<div class="rounded-2xl overflow-hidden mb-4 aspect-[16/10] bg-sky-50"><img src="${getLessonThumb(lvl, l, 0)}" alt="${l.titleVi}" class="w-full h-full object-cover" /></div><div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-sky-100 text-[#1868C7] text-[10px] font-extrabold">${meta.label} · BÀI ${l.id}</span><span class="text-[10px] text-inkMuted">Trang ${l.pages || ''}</span></div><h3 class="font-zh text-2xl font-black text-ink mt-2.5">${l.titleZh}</h3><p class="font-bold text-[#1D6FD8] text-sm mt-1">${l.titleVi}</p><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Từ vựng trọng tâm</h4><div class="grid grid-cols-2 gap-2">${l.words.map(w=>`<div class="rounded-xl bg-slate-50 border border-slate-100 p-2.5"><div class="font-zh text-lg font-bold text-ink">${w[0]}</div><div class="text-[10px] font-bold text-[#1D6FD8]">${w[1]}</div><div class="text-[11px] text-slate-600 mt-0.5">${w[2]}</div></div>`).join('')}</div></div><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">Ngữ pháp · 小语讲堂</h4><div class="space-y-2">${(l.grammar||[]).map((g,i)=>`<div class="flex gap-2 p-2.5 rounded-xl bg-[#F2F8FF]"><span class="text-xs font-black text-[#1D6FD8]">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${g}</span></div>`).join('')}</div></div><div class="mt-4 grid grid-cols-2 gap-2"><button onclick="switchTab('flashcard')" class="duo-btn duo-btn-sky rounded-xl p-2.5 text-xs font-extrabold">🃏 Flashcard</button><button onclick="switchTab('writer')" class="rounded-xl bg-amber-50 text-amber-800 border border-amber-200 p-2.5 text-xs font-extrabold">✍️ Luyện viết</button><button onclick="switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 border border-blue-200 p-2.5 text-xs font-extrabold">🎮 Mini-game</button><button onclick="openLessonReview(${l.id})" class="rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 p-2.5 text-xs font-extrabold">🎓 Ôn tập</button></div>`;
  }
 
  // =========================================================================
@@ -4798,20 +4803,31 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    introVideo.playsInline = true;
    introVideo.loop = true;
    introVideo.autoplay = true;
+   introVideo.controls = false;
    introVideo.setAttribute('muted', '');
    introVideo.setAttribute('playsinline', '');
+   const showNativeVideo = () => {
+     if (!introVideo.paused && introVideo.readyState >= 2) {
+       introVideo.classList.remove('opacity-0');
+       introVideo.classList.add('opacity-100');
+     }
+   };
+   const fallbackToGif = () => {
+     introVideo.classList.remove('opacity-100');
+     introVideo.classList.add('opacity-0');
+   };
    const tryPlayIntro = () => {
      introVideo.muted = true;
      const p = introVideo.play();
-     if (p && typeof p.catch === 'function') p.catch(() => {});
+     if (p && typeof p.then === 'function') {
+       p.then(showNativeVideo).catch(fallbackToGif);
+     }
    };
-   tryPlayIntro();
-   introVideo.addEventListener('loadedmetadata', tryPlayIntro);
+   introVideo.addEventListener('playing', showNativeVideo);
+   introVideo.addEventListener('pause', fallbackToGif);
    introVideo.addEventListener('loadeddata', tryPlayIntro);
    introVideo.addEventListener('canplay', tryPlayIntro);
-   ['pointerdown', 'touchstart', 'keydown'].forEach(evt => {
-     window.addEventListener(evt, () => { if (introVideo.paused) tryPlayIntro(); }, { once: true, passive: true });
-   });
+   tryPlayIntro();
    document.addEventListener('visibilitychange', () => {
      if (!document.hidden && introVideo.paused) tryPlayIntro();
    });
