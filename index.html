@@ -1774,7 +1774,109 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           </div>
           <script src="hsk-extra-lessons.js"></script>
+          <script src="assets/audio/baobei-audio.js"></script>
           <script>
+ // =========================================================================
+ // 0. BAOBEI PANDA AUDIO ENGINE (ALWAYS-ON BGM + 12 SFX + VOICE DUCKING)
+ // =========================================================================
+ const BGM_PREF_KEY = 'baobeiBgmDisabled';
+ let baobeiSound = null;
+ let bgmDisabled = (()=>{ try { return localStorage.getItem(BGM_PREF_KEY) === '1'; } catch(e) { return false; } })();
+ let bgmDesiredTrack = 'bamboo-sunshine';
+ let bgmPreloaded = false;
+
+ function getTrackForTab(tabName) {
+   return ['flashcard', 'writer', 'dialogue', 'vocab', 'hsk4'].includes(tabName) ? 'study-grove' : 'bamboo-sunshine';
+ }
+ function initBaobeiSoundInstance() {
+   if (!baobeiSound && typeof BaobeiAudio === 'function') {
+     baobeiSound = new BaobeiAudio({ base: './assets/audio/', music: 0.24, effects: 0.72 });
+   }
+   return baobeiSound;
+ }
+ function updateBgmToggleUI() {
+   const btn = document.getElementById('bgmToggleBtn');
+   const iconOn = document.getElementById('bgmIconOn');
+   const iconOff = document.getElementById('bgmIconOff');
+   const label = document.getElementById('bgmToggleText');
+   if (!btn) return;
+   if (bgmDisabled) {
+     btn.className = "fixed left-4 z-[85] btn-press inline-flex items-center gap-2 rounded-full bg-slate-100/95 hover:bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 px-3.5 py-2 text-xs font-extrabold text-slate-600 shadow-md backdrop-blur-md transition-all";
+     if (iconOn) iconOn.classList.add('hidden');
+     if (iconOff) iconOff.classList.remove('hidden');
+     if (label) label.textContent = 'Bật nhạc nền';
+   } else {
+     btn.className = "fixed left-4 z-[85] btn-press inline-flex items-center gap-2 rounded-full bg-white/95 hover:bg-white border-2 border-sky-200 border-b-[3px] border-b-sky-300 px-3.5 py-2 text-xs font-extrabold text-[#155494] shadow-[0_10px_24px_-8px_rgba(24,91,157,0.38)] backdrop-blur-md transition-all";
+     if (iconOn) iconOn.classList.remove('hidden');
+     if (iconOff) iconOff.classList.add('hidden');
+     if (label) label.textContent = 'Tắt nhạc nền';
+   }
+ }
+ async function ensureBgmPlaying(track) {
+   if (track) bgmDesiredTrack = track;
+   updateBgmToggleUI();
+   if (bgmDisabled) return false;
+   const snd = initBaobeiSoundInstance();
+   if (!snd) return false;
+   try {
+     if (snd.playing && snd.song === bgmDesiredTrack && snd.ctx && snd.ctx.state === 'running') return true;
+     await snd.playMusic(bgmDesiredTrack);
+     if (!bgmPreloaded) {
+       bgmPreloaded = true;
+       snd.preload(['tap', 'select', 'flip', 'correct', 'retry', 'next', 'hint', 'bamboo', 'streak', 'complete', 'level-up']).catch(() => {});
+     }
+     return !!(snd.ctx && snd.ctx.state === 'running');
+   } catch (e) {
+     return false;
+   }
+ }
+ function syncBgmForTab(tabName) {
+   const track = getTrackForTab(tabName);
+   bgmDesiredTrack = track;
+   if (!bgmDisabled) ensureBgmPlaying(track);
+ }
+ async function toggleBaobeiBgm() {
+   const snd = initBaobeiSoundInstance();
+   bgmDisabled = !bgmDisabled;
+   try {
+     if (bgmDisabled) localStorage.setItem(BGM_PREF_KEY, '1');
+     else localStorage.removeItem(BGM_PREF_KEY);
+   } catch (e) {}
+   updateBgmToggleUI();
+   if (bgmDisabled) {
+     if (snd) snd.pauseMusic();
+     showToast('🔇 Đã tắt nhạc nền');
+   } else {
+     await ensureBgmPlaying(bgmDesiredTrack);
+     playSfx('tap');
+     showToast('🎵 Đã bật nhạc nền Baobei Panda');
+   }
+ }
+ function playSfx(name) {
+   const snd = initBaobeiSoundInstance();
+   if (!snd) return;
+   snd.play(name).catch(() => {});
+ }
+ function setAudioVoiceDuck(active) {
+   if (baobeiSound) {
+     try { baobeiSound.setVoiceActive(!!active); } catch (e) {}
+   }
+ }
+ (function setupAlwaysOnBgmUnlock() {
+   const tryUnlock = (ev) => {
+     if (bgmDisabled) return;
+     if (ev && ev.target && ev.target.closest && ev.target.closest('#bgmToggleBtn')) return;
+     ensureBgmPlaying(bgmDesiredTrack).then(running => {
+       if (running) {
+         ['pointerdown', 'touchstart', 'click', 'keydown'].forEach(e => window.removeEventListener(e, tryUnlock, true));
+       }
+     });
+   };
+   ['pointerdown', 'touchstart', 'click', 'keydown'].forEach(e => window.addEventListener(e, tryUnlock, { capture: true, passive: true }));
+   document.addEventListener('visibilitychange', () => {
+     if (!document.hidden && !bgmDisabled) ensureBgmPlaying(bgmDesiredTrack);
+   });
+ })();
  // =========================================================================
  // 1. COMPLETE CURRICULUM DATA — ALL 18 LESSONS OF 《新HSK教程3》 (HSK 3.0)
  // =========================================================================
@@ -2491,8 +2593,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   state.adventureProgress[lessonId][missionId] = true;
   addXp(mission.xp, `Hoàn thành: ${mission.name}`);
   if (getAdventureProgress(lessonId) === 5) {
+  playSfx('level-up');
   addXp(100, 'Hoàn thành cuộc phiêu lưu!');
   showToast(' Bạn đã chinh phục vùng đất này!');
+  } else {
+  playSfx('bamboo');
   }
   saveState();
   renderAdventure();
@@ -3086,6 +3191,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (activeStudyLevel !== 'hsk3') renderHSK4Library();
    renderLessonControls(); updateHeaderStats(); renderHomeDashboard();
    if (baobeiUser) persistLearnerProfile();
+   playSfx('select');
    showToast(`Đã chọn ${getLevelMeta(activeStudyLevel).label} · ${getLevelMeta(activeStudyLevel).book}`);
  }
  function setStudyLevel(level) {
@@ -3101,6 +3207,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (currentTab==='games') selectGameMode(activeGameMode);
    renderLessonControls(); updateHeaderStats(); renderHomeDashboard();
    persistLearnerProfile();
+   playSfx('select');
    showToast(`Đã chuyển sang ${getLevelMeta(activeStudyLevel).label}`);
  }
 
@@ -3151,6 +3258,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const voices = window.speechSynthesis.getVoices();
  const zhVoice = voices.find(v => v.lang.includes('zh-CN') || v.lang.includes('zh'));
  if (zhVoice) utter.voice = zhVoice;
+ utter.onstart = () => setAudioVoiceDuck(true);
+ utter.onend = () => setAudioVoiceDuck(false);
+ utter.onerror = () => setAudioVoiceDuck(false);
  window.speechSynthesis.speak(utter);
  }
 
@@ -3480,7 +3590,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (!lessonReviewSession || lessonReviewSession.answered) return;
    const q=lessonReviewSession.questions[lessonReviewSession.index], chosen=q.options[optionIndex];
    const correct=chosen===q.answer; lessonReviewSession.answered=true;
-   if (correct) lessonReviewSession.correct++;
+   if (correct) { lessonReviewSession.correct++; playSfx('correct'); }
+   else { playSfx('retry'); }
    document.querySelectorAll('#reviewAnswerOptions .review-option').forEach((b,i)=>{
      b.disabled=true;
      if (q.options[i]===q.answer) b.className='review-option correct';
@@ -3493,11 +3604,12 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
  function nextLessonReviewQuestion() {
    if (!lessonReviewSession || !lessonReviewSession.answered) return;
-   if (lessonReviewSession.index < lessonReviewSession.questions.length-1) { lessonReviewSession.index++; lessonReviewSession.answered=false; renderLessonReviewQuestion(); return; }
+   if (lessonReviewSession.index < lessonReviewSession.questions.length-1) { playSfx('next'); lessonReviewSession.index++; lessonReviewSession.answered=false; renderLessonReviewQuestion(); return; }
    finishLessonReview();
  }
  function finishLessonReview() {
    const r=lessonReviewSession; if(!r) return;
+   playSfx('complete');
    const total=r.questions.length, score=r.correct, pct=Math.round(score/total*100), key=`${r.level}_${r.lessonNo}`;
    state.reviewProgress=state.reviewProgress||{};
    const firstTry=!state.reviewProgress[key];
@@ -3529,6 +3641,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    return requireLearnerLogin(() => switchTab(tabName), 'Đăng nhập để truy cập nội dung học, trò chơi và lưu tiến độ của bạn.');
  }
  currentTab = tabName;
+ playSfx('tap');
+ syncBgmForTab(tabName);
  const petals=document.getElementById('sakuraPetals');
  if(petals) petals.classList.toggle('hidden',tabName!=='home');
  stopRainGame();
@@ -3618,10 +3732,12 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 
  function flipCard() {
  isCardFlipped = !isCardFlipped;
+ playSfx('flip');
  document.getElementById('flashcardInner').classList.toggle('rotate-y-180', isCardFlipped);
  }
 
  function nextCard() {
+ playSfx('next');
  isCardFlipped = false;
  fcIndex = (fcIndex + 1) % currentDeck.length;
  renderFlashcard();
@@ -3629,6 +3745,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
 
  function prevCard() {
+ playSfx('next');
  isCardFlipped = false;
  fcIndex = (fcIndex - 1 + currentDeck.length) % currentDeck.length;
  renderFlashcard();
@@ -3674,6 +3791,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const w = currentDeck[fcIndex];
  if (!w) return;
  if (isMastered) {
+ playSfx('correct');
  if (!state.mastered[w.zh]) {
  state.mastered[w.zh] = true;
  addXp(5, `Đã thuộc "${w.zh}"`);
@@ -3681,6 +3799,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  showToast(` Đã thuộc "${w.zh}"`);
  }
  } else {
+ playSfx('retry');
  delete state.mastered[w.zh];
  saveState();
  showToast(` Đã đánh dấu ôn lại "${w.zh}"`);
@@ -3953,6 +4072,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (!card || !btn || btn.dataset.matched === '1' || matchSelected.includes(idx) || matchSelected.length >= 2) return;
 
  if (card.type === 'zh') speakChinese(card.text);
+ playSfx('select');
 
  // Reveal if memory variant
  if (matchVariant === 'memory') {
@@ -3988,10 +4108,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const finalSec = document.getElementById('matchTimer').textContent;
  document.getElementById('matchFinalTime').textContent = finalSec;
  document.getElementById('matchWinBanner').classList.remove('hidden');
+ playSfx('complete');
  addXp(25, "Hoàn thành Nối Thẻ Siêu Tốc");
+ } else {
+ playSfx(matchCombo >= 3 ? 'streak' : 'correct');
  }
  } else {
  // Mismatch
+ playSfx('retry');
  matchCombo = 1;
  document.getElementById('matchCombo').textContent = 'x1';
  b1.classList.add('animate-shake', 'border-rose-400', 'bg-rose-50');
@@ -4012,6 +4136,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function useMatchHint() {
  const unm = matchCardsData.map((c, i) => ({ c, i })).filter(x => document.getElementById(`mcard-${x.i}`)?.dataset.matched !== '1');
  if (unm.length < 2) return;
+ playSfx('hint');
  const targetPair = unm[0].c.pairId;
  unm.filter(x => x.c.pairId === targetPair).forEach(x => {
  const el = document.getElementById(`mcard-${x.i}`);
@@ -4066,6 +4191,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  mBox.classList.add('hidden');
  }
  addXp(quizScore * 3, "Hoàn thành Đấu Trường Phản Xạ");
+ playSfx('complete');
  return;
  }
 
@@ -4131,10 +4257,12 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  video.load();
  modal.classList.remove('hidden');
  modal.classList.add('flex');
+ setAudioVoiceDuck(true);
  let advanced = false;
  const finish = () => {
    if (advanced) return;
    advanced = true;
+   setAudioVoiceDuck(false);
    video.pause();
    video.onended = null;
    video.onerror = null;
@@ -4157,11 +4285,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  document.querySelectorAll('#quizOptions button').forEach(option => { option.disabled = true; });
 
  if (isCorrect) {
+ playSfx('correct');
  quizScore++;
  document.getElementById('quizScore').textContent = quizScore;
  btn.className = "p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 text-center";
  markWordMasteredAuto(target.zh);
  } else {
+ playSfx('retry');
  btn.className = "animate-shake p-4 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-800 text-center";
  if (!quizMistakes.some(m => m.zh === target.zh)) quizMistakes.push(target);
  }
@@ -4395,6 +4525,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  fb.classList.remove('hidden');
 
  if (userStr === targetClean) {
+ playSfx('correct');
  fb.className = "p-3.5 rounded-2xl text-xs font-extrabold text-center mb-4 bg-emerald-50 text-emerald-700 border border-emerald-200";
  fb.innerHTML = ` Chính xác! <span class="font-zh text-base ml-1">${item.exZh || item.zh}</span>`;
  speakChinese(item.exZh || item.zh);
@@ -4403,12 +4534,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  document.getElementById('buildCheckBtn').classList.add('hidden');
  document.getElementById('buildNextBtn').classList.remove('hidden');
  } else {
+ playSfx('retry');
  fb.className = "animate-shake p-3.5 rounded-2xl text-xs font-extrabold text-center mb-4 bg-rose-50 text-rose-700 border border-rose-200";
  fb.textContent = "Chưa khớp trật tự rồi, bạn thử sắp xếp lại nhé!";
  }
  }
 
  function nextBuildSentence() {
+ playSfx('next');
  buildIdx = (buildIdx + 1) % buildSentences.length;
  renderBuildQuestion();
  }
@@ -4867,6 +5000,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
      if (!document.hidden && introVideo.paused) tryPlayIntro();
    });
  }
+ updateBgmToggleUI();
+ ensureBgmPlaying(getTrackForTab(currentTab));
  });
  </script>
 
@@ -4936,6 +5071,18 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
     </section>
   </div>
 </div>
+
+<!-- Floating Bottom-Left Background Music Toggle -->
+<button id="bgmToggleBtn" onclick="toggleBaobeiBgm()" type="button" aria-label="Tắt hoặc bật nhạc nền" style="bottom: max(1rem, env(safe-area-inset-bottom));"
+  class="fixed left-4 z-[85] btn-press inline-flex items-center gap-2 rounded-full bg-white/95 hover:bg-white border-2 border-sky-200 border-b-[3px] border-b-sky-300 px-3.5 py-2 text-xs font-extrabold text-[#155494] shadow-[0_10px_24px_-8px_rgba(24,91,157,0.38)] backdrop-blur-md transition-all">
+  <span id="bgmIconOn" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-br from-[#3B9EFF] to-[#2482F5] text-white shadow-2xs shrink-0">
+    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+  </span>
+  <span id="bgmIconOff" class="hidden inline-flex items-center justify-center w-6 h-6 rounded-full bg-slate-200 text-slate-500 shrink-0">
+    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+  </span>
+  <span id="bgmToggleText">Tắt nhạc nền</span>
+</button>
 
 </body>
 </html>
