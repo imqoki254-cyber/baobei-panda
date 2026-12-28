@@ -203,6 +203,11 @@
         id: 'roots',
         label: isEnMode() ? 'Roots · HSK 5–6' : 'Từ Gốc · HSK 5–6',
         badge: `${(typeof getWordFamiliesForLesson === 'function' ? getWordFamiliesForLesson(lesson).length : 0)} gốc`
+      },
+      {
+        id: 'writing',
+        label: isEnMode() ? 'Write · AI Grade' : 'Viết · AI Chấm',
+        badge: 'HSK 5–6'
       }
     ];
 
@@ -224,6 +229,7 @@
     if (sub === 'takeaway') renderTakeawayList();
     if (sub === 'exam') renderExamBlueprintPanel();
     if (sub === 'roots' && typeof renderLessonRootsPanel === 'function') renderLessonRootsPanel();
+    if (sub === 'writing' && typeof renderWritingLabPanel === 'function') renderWritingLabPanel();
   };
 
   // Rich Vocab List (Full Textbook Words + Level-Up Advanced Words)

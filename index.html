@@ -1641,22 +1641,25 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
               <div class="px-3 py-2 flex items-center justify-between"><span class="text-xs font-extrabold text-ink">HSK 4B</span><span class="text-[10px] font-bold text-rose-700">10 <span data-i18n="lessonsUnit">bài</span></span></div>
             </button>
           </div>
-          <!-- 5-IN-1 LESSON MASTERY HUB SUB-TABS -->
-          <div class="grid grid-cols-2 lg:grid-cols-5 gap-2.5">
-            <button id="libSubBtn-vocab" onclick="setLibrarySubTab('vocab')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-md transition-all">
+          <!-- 6-IN-1 LESSON MASTERY HUB SUB-TABS -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            <button id="libSubBtn-vocab" onclick="setLibrarySubTab('vocab')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-md transition-all">
               <span>Từ Vựng Sách &amp; Level-Up</span>
             </button>
-            <button id="libSubBtn-grammar" onclick="setLibrarySubTab('grammar')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+            <button id="libSubBtn-grammar" onclick="setLibrarySubTab('grammar')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
               <span>Ngữ Pháp &amp; Bài Tập</span>
             </button>
-            <button id="libSubBtn-takeaway" onclick="setLibrarySubTab('takeaway')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+            <button id="libSubBtn-takeaway" onclick="setLibrarySubTab('takeaway')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
               <span>Câu Đúc Kết Đời Sống</span>
             </button>
-            <button id="libSubBtn-exam" onclick="setLibrarySubTab('exam')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+            <button id="libSubBtn-exam" onclick="setLibrarySubTab('exam')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
               <span>Bài Test 50 Câu</span>
             </button>
-            <button id="libSubBtn-roots" onclick="setLibrarySubTab('roots')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-rose-100 hover:border-rose-300 text-rose-700 transition-all">
+            <button id="libSubBtn-roots" onclick="setLibrarySubTab('roots')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-white border-2 border-rose-100 hover:border-rose-300 text-rose-700 transition-all">
               <span>Từ Gốc · HSK 5–6</span>
+            </button>
+            <button id="libSubBtn-writing" onclick="setLibrarySubTab('writing')" type="button" class="btn-press flex items-center justify-between gap-2 px-3.5 py-3 rounded-2xl text-xs font-extrabold bg-white border-2 border-teal-100 hover:border-teal-300 text-teal-800 transition-all">
+              <span>Viết · AI Chấm</span>
             </button>
           </div>
 
@@ -1724,6 +1727,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
               <button onclick="switchTab('roots')" type="button" class="btn-press px-4 py-2 rounded-full bg-rose-500 hover:bg-rose-600 text-white text-xs font-extrabold shadow-xs">Xem tất cả 24 gốc chữ →</button>
             </div>
             <div id="lessonRootsContainer" class="space-y-5"></div>
+          </div>
+
+          <!-- PANEL 6: HSK 5-6 WRITING LAB (DỊCH CÂU + VIẾT ĐOẠN + AI CHẤM CHỮA) -->
+          <div id="libPanel-writing" class="hidden space-y-4">
+            <div id="writingLabContainer"></div>
           </div>
           </section>
           <!-- ==================== TAB 6: WORD-FAMILY MINDMAP STUDIO (HSK 1 -> HSK 5 & 6) ==================== -->
@@ -1853,6 +1861,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <script src="curriculum/baobei-studio-ui.js"></script>
           <script src="curriculum/word-families.js"></script>
           <script src="curriculum/baobei-word-families-ui.js"></script>
+          <script src="curriculum/baobei-writing-lab.js"></script>
           <script src="assets/audio/baobei-audio.js"></script>
           <script>
  // =========================================================================
