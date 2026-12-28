@@ -1376,9 +1376,17 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <button onclick="setQuizSubMode('vi2zh')" id="qsub-vi2zh" data-i18n="quizVi2Zh" class="qsub-btn px-3 py-1.5 rounded-full text-xs font-bold text-inkMuted">Việt → Hán</button>
           <button onclick="setQuizSubMode('listen')" id="qsub-listen" data-i18n="quizListen" class="qsub-btn px-3 py-1.5 rounded-full text-xs font-bold text-inkMuted">Nghe đoán</button>
           </div>
-          <div class="flex items-center gap-3 text-xs font-extrabold">
+          <div class="flex items-center gap-2 flex-wrap text-xs font-extrabold">
+          <div class="inline-flex items-center gap-1 bg-white/70 px-1.5 py-0.5 rounded-full border border-sky-100">
+            <button type="button" data-qcnt="10" onclick="setQuizStudyCount(10)" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/80 text-slate-600 hover:text-[#1562C7] transition">10</button>
+            <button type="button" data-qcnt="20" onclick="setQuizStudyCount(20)" class="px-2.5 py-1 rounded-full text-[11px] font-black bg-[#2482F5] text-white shadow-2xs transition">20</button>
+            <button type="button" data-qcnt="30" onclick="setQuizStudyCount(30)" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/80 text-slate-600 hover:text-[#1562C7] transition">30</button>
+            <button type="button" data-qcnt="50" onclick="setQuizStudyCount(50)" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/80 text-slate-600 hover:text-[#1562C7] transition">50</button>
+            <button type="button" data-qcnt="all" onclick="setQuizStudyCount('all')" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/80 text-slate-600 hover:text-[#1562C7] transition">Tất cả</button>
+          </div>
+          <button type="button" id="quizAutoCardBtn" onclick="toggleQuizAutoFlashcard()" class="px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-amber-100 text-amber-900 border border-amber-300 transition">Thẻ từ mới: BẬT</button>
           <span class="text-emerald-600"><span data-i18n="quizCorrectLabel">Đúng:</span> <span id="quizScore">0</span></span>
-          <span class="text-inkMuted"><span data-i18n="quizQuestionLabel">Câu:</span> <span id="quizQNum">1</span>/10</span>
+          <span class="text-inkMuted"><span data-i18n="quizQuestionLabel">Câu:</span> <span id="quizQNum">1</span>/<span id="quizQTotal">20</span></span>
           </div>
           </div>
           <div id="quizActiveArea" class="quiz-active-layout">
@@ -1386,10 +1394,16 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <p id="quizPromptLabel" class="text-xs font-bold text-panda-purple uppercase tracking-wider mb-2">Chọn nghĩa đúng của từ sau</p>
           <div id="quizPromptMain" class="font-zh text-5xl sm:text-6xl font-bold text-ink my-2">机场</div>
           <p id="quizPromptSub" class="text-sm font-bold text-panda-purple mt-1">jīchǎng</p>
+          <div class="flex items-center justify-center gap-2 mt-2">
           <button onclick="replayQuizAudio()" id="quizAudioBtn" data-i18n="quizListenBtn"
- class="btn-press mt-3 inline-flex items-center px-4 py-1.5 rounded-full bg-white border border-panda-softBorder text-xs font-extrabold text-panda-purple shadow-2xs">
+ class="btn-press inline-flex items-center px-4 py-1.5 rounded-full bg-white border border-panda-softBorder text-xs font-extrabold text-panda-purple shadow-2xs">
  Nghe phát âm
  </button>
+          <button type="button" onclick="if(quizCurrentQuestion && typeof showQuizWordFlashcard==='function') showQuizWordFlashcard(quizCurrentQuestion, false)"
+ class="btn-press inline-flex items-center px-3.5 py-1.5 rounded-full bg-amber-50 hover:bg-amber-100 border border-amber-300 text-xs font-extrabold text-amber-900 shadow-2xs">
+ Flashcard &amp; 3 ví dụ
+ </button>
+          </div>
           </div>
           <div id="quizOptions" class="quiz-answer-grid grid grid-cols-2 gap-3">
           <!-- Options injected here -->
@@ -1397,7 +1411,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           <div id="quizResultArea" class="hidden quiz-result-panel text-center animate-pop">
           <h3 data-i18n="quizDoneTitle" class="text-2xl font-extrabold text-ink">Hoàn thành vòng thử thách!</h3>
-          <p class="text-sm font-semibold text-inkMuted mt-1"><span id="quizFinalScore" class="text-panda-purple font-extrabold">8</span>/10</p>
+          <p class="text-sm font-semibold text-inkMuted mt-1"><span id="quizFinalScore" class="text-panda-purple font-extrabold">8</span>/<span id="quizFinalTotal">20</span></p>
           <div id="quizMistakesBox" class="hidden mt-4 text-left p-4 rounded-2xl bg-rose-50 border border-rose-200">
           <div id="quizMistakesList" class="flex flex-wrap gap-2"></div>
           </div>
@@ -1405,6 +1419,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  Chơi lại vòng mới
  </button>
           </div>
+          </div>
+          <!-- NEW WORD FLASHCARD POPUP (2-3 REAL-LIFE EXAMPLES) -->
+          <div id="quizNewWordCardModal" class="hidden fixed inset-0 z-[105] bg-slate-950/70 backdrop-blur-md items-center justify-center p-3 sm:p-5" role="dialog" aria-modal="true" aria-label="Thẻ từ mới">
+            <div id="quizNewWordCardMount" class="w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-[30px] bg-white border-2 border-white shadow-2xl animate-pop"></div>
           </div>
           <!-- VIDEO FEEDBACK: đúng / sai -->
           <div id="quizFeedbackModal" class="hidden fixed inset-0 z-[100] bg-slate-950/85 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Phản hồi câu trả lời">
@@ -1894,6 +1912,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <script src="curriculum/vault/vault_5_culture.js"></script>
           <script src="curriculum/vault/vault_6_idioms.js"></script>
           <script src="curriculum/baobei-vault-ui.js"></script>
+          <script src="curriculum/baobei-quiz-study.js"></script>
           <script src="assets/audio/baobei-audio.js"></script>
           <script>
  // =========================================================================
@@ -4397,15 +4416,24 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
 
  function initQuizGame() {
- const pool = [...getActiveWords()].sort(() => Math.random() - 0.5);
+ const rawWords = [...getActiveWords()];
+ // Prioritize unmastered words first so this mode works as a main study session
+ const unmastered = rawWords.filter(w => !state.mastered[w.zh]).sort(() => Math.random() - 0.5);
+ const mastered = rawWords.filter(w => state.mastered[w.zh]).sort(() => Math.random() - 0.5);
+ const ordered = [...unmastered, ...mastered];
+ const desired = window.quizStudyConfig?.questionCount || 20;
+ const targetCount = desired === 'all' ? ordered.length : Math.min(Number(desired) || 20, Math.max(ordered.length, 10));
  quizQueue = [];
- for (let i = 0; i < 10; i++) {
- quizQueue.push(pool[i % pool.length]);
+ for (let i = 0; i < targetCount; i++) {
+ quizQueue.push(ordered[i % ordered.length]);
  }
+ if (window.quizStudyConfig) window.quizStudyConfig.seenInSession = new Set();
  quizIndex = 0;
  quizScore = 0;
  quizMistakes = [];
  document.getElementById('quizScore').textContent = '0';
+ const qTot = document.getElementById('quizQTotal'); if (qTot) qTot.textContent = quizQueue.length;
+ const fTot = document.getElementById('quizFinalTotal'); if (fTot) fTot.textContent = quizQueue.length;
  document.getElementById('quizActiveArea').classList.remove('hidden');
  document.getElementById('quizResultArea').classList.add('hidden');
  renderQuizQuestion();
@@ -4435,6 +4463,16 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const target = quizQueue[quizIndex];
  quizCurrentQuestion = target;
  document.getElementById('quizQNum').textContent = quizIndex + 1;
+ const qTot = document.getElementById('quizQTotal'); if (qTot) qTot.textContent = quizQueue.length;
+ // Auto-popup Flashcard with 3 examples whenever encountering a new (unmastered) word
+ const shouldShowNewCard = window.quizStudyConfig?.autoShowFlashcard &&
+   target &&
+   !state.mastered[target.zh] &&
+   !window.quizStudyConfig.seenInSession.has(target.zh) &&
+   typeof showQuizWordFlashcard === 'function';
+ if (shouldShowNewCard) {
+   setTimeout(() => showQuizWordFlashcard(target, true), 120);
+ }
 
  const allPool = getAllWords().filter(w => w.zh !== target.zh).sort(() => Math.random() - 0.5).slice(0, 3);
  const choices = [target, ...allPool].sort(() => Math.random() - 0.5);
