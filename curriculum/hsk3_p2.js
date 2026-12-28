@@ -1279,5 +1279,1049 @@ window.BAOBEI_SHARDS['hsk3_p2'] = [
         exp: 'Cụm chuẩn là “受到了很大的影响” (chịu ảnh hưởng rất lớn). Không dùng “得到影响”, và “受到” không phải từ ly hợp nên “了” đặt sau “受到” chứ không tách “受了到”!'
       }
     ]
+  },
+  {
+    id: 10,
+    level: 'hsk3',
+    titleZh: '你明天再把书还给我',
+    titleVi: 'Ngày mai em hãy trả sách lại cho cô',
+    titleEn: 'Return the book to me tomorrow',
+    pages: '97–106',
+    topic: 'Phương pháp học tập, ghi chép bài, ôn thi, hỏi bài giáo viên và câu chữ 把 trong lớp học',
+    objectives: [
+      'Nắm vững 28 từ vựng trọng tâm về môn học, ghi chép, ôn tập, làm bài tập và giao tiếp với thầy cô',
+      'Làm chủ câu chữ “把” (1) biểu thị sự thay đổi vị trí: S + 把 + O + V + 在/到 + Nơi chốn',
+      'Sử dụng thành thạo cấu trúc phạm vi/điều kiện “在……上 / 中 / 下” (在学习上、在老师的帮助下)',
+      'Vận dụng câu chữ “把” (2) biểu thị sự chuyển giao: S + 把 + O1 + V + 给 + O2 và phó từ “再”'
+    ],
+    words: [
+      ['数学', 'shùxué', 'n.', 'Toán học', 'mathematics', '我妹妹最喜欢的科目是数学，每次都能考九十五分以上。', 'Wǒ mèimei zuì xǐhuan de kēmù shì shùxué, měi cì dōu néng kǎo jiǔshíwǔ fēn yǐshàng.', 'Môn học em gái tôi thích nhất là toán, lần nào cũng thi trên 95 điểm.'],
+      ['认真', 'rènzhēn', 'adj.', 'Chăm chỉ, nghiêm túc, cẩn thận', 'serious, earnest, careful', '上课认真听课、下课认真记笔记是最好的学习方法。', 'Shàngkè rènzhēn tīngkè, xiàkè rènzhēn jì bǐjì shì zuì hǎo de xuéxí fāngfǎ.', 'Trong giờ chăm chú nghe giảng, tan học nghiêm túc ghi chép là cách học tốt nhất.'],
+      ['笔记', 'bǐjì', 'n.', 'Bản ghi chép, vở ghi', 'notes', '我看过你的数学笔记，记得又整齐又清楚。', 'Wǒ kànguo nǐ de shùxué bǐjì, jì de yòu zhěngqí yòu qīngchu.', 'Mình xem vở ghi toán của cậu rồi, ghi chép vừa gọn gàng vừa rõ ràng.'],
+      ['清楚', 'qīngchu', 'adj./v.', 'Rõ ràng; hiểu rõ', 'clear; to be clear about', '这次考试我没看清楚要求，不小心做错了几道题。', 'Zhè cì kǎoshì wǒ méi kàn qīngchu yāoqiú, bù xiǎoxīn zuòcuò le jǐ dào tí.', 'Kỳ thi này mình nhìn không rõ yêu cầu, vô tình làm sai mấy câu.'],
+      ['黑板', 'hēibǎn', 'n.', 'Bảng đen', 'blackboard', '老师已经把今天的重点都写在黑板上了。', 'Lǎoshī yǐjīng bǎ jīntiān de zhòngdiǎn dōu xiě zài hēibǎn shàng le.', 'Cô giáo đã viết hết trọng tâm hôm nay lên trên bảng đen rồi.'],
+      ['把', 'bǎ', 'prep.', 'Đem, lấy (giới từ trong câu xử trí)', 'disposal preposition (ba)', '请你把桌上的作业本放到我的办公室里。', 'Qǐng nǐ bǎ zhuō shàng de zuòyèběn fàng dào wǒ de bàngōngshì lǐ.', 'Em hãy đem chồng vở bài tập trên bàn đặt vào trong văn phòng của cô nhé.'],
+      ['作业', 'zuòyè', 'n.', 'Bài tập về nhà', 'homework, assignment', '今天的汉语作业比较多，我得写到晚上九点。', 'Jīntiān de Hànyǔ zuòyè bǐjiào duō, wǒ děi xiě dào wǎnshang jiǔ diǎn.', 'Bài tập tiếng Trung hôm nay khá nhiều, mình phải làm đến 9 giờ tối.'],
+      ['遍', 'biàn', 'm.', 'Lần, lượt (từ đầu đến cuối)', 'time, occasion (all the way through)', '这段对话比较难，请大家跟着录音再读一遍。', 'Zhè duàn duìhuà bǐjiào nán, qǐng dàjiā gēnzhe lùyīn zài dú yí biàn.', 'Đoạn hội thoại này hơi khó, mời mọi người đọc theo băng ghi âm thêm một lượt nữa.'],
+      ['提高', 'tígāo', 'v.', 'Nâng cao, cải thiện', 'to improve, to raise', '在王老师的帮助下，我的口语水平提高得很快。', 'Zài Wáng lǎoshī de bāngzhù xià, wǒ de kǒuyǔ shuǐpíng tígāo de hěn kuài.', 'Dưới sự giúp đỡ của cô Vương, trình độ khẩu ngữ của tôi tiến bộ rất nhanh.'],
+      ['历史', 'lìshǐ', 'n.', 'Lịch sử', 'history', '我哥哥对世界历史特别感兴趣，经常买历史书看。', 'Wǒ gēge duì shìjiè lìshǐ tèbié gǎn xìngqù, jīngcháng mǎi lìshǐ shū kàn.', 'Anh trai tôi đặc biệt hứng thú với lịch sử thế giới, thường mua sách lịch sử đọc.'],
+      ['难', 'nán', 'adj.', 'Khó', 'difficult, hard', '这道题其实不难，只要认真想一下就能做出来。', 'Zhè dào tí qíshí bù nán, zhǐyào rènzhēn xiǎng yíxià jiù néng zuò chūlái.', 'Câu này thật ra không khó, chỉ cần suy nghĩ kỹ một chút là làm ra được.'],
+      ['要求', 'yāoqiú', 'n./v.', 'Yêu cầu', 'requirement; to require', '李老师对学生们的要求很严格，但大家都喜欢她。', 'Lǐ lǎoshī duì xuéshengmen de yāoqiú hěn yángé, dàn dàjiā dōu xǐhuan tā.', 'Cô Lý yêu cầu học sinh rất nghiêm khắc, nhưng mọi người đều quý cô.'],
+      ['差', 'chà', 'adj./v.', 'Kém, tệ; thiếu (thời gian)', 'poor, bad; to lack, to be short of', '我以前听力比较差，后来每天练习，现在好多了。', 'Wǒ yǐqián tīnglì bǐjiào chà, hòulái měitiān liànxí, xiànzài hǎo duō le.', 'Trước đây kỹ năng nghe của tôi khá kém, sau đó ngày nào cũng luyện nên giờ tốt hơn nhiều rồi.'],
+      ['复习', 'fùxí', 'v.', 'Ôn tập', 'to review, to revise', '下周一有期中考试，咱们这个周末一起复习吧。', 'Xià zhōuyī yǒu qīzhōng kǎoshì, zánmen zhège zhōumò yìqǐ fùxí ba.', 'Thứ hai tuần sau có thi giữa kỳ, cuối tuần này chúng mình cùng ôn tập nhé.'],
+      ['外语', 'wàiyǔ', 'n.', 'Ngoại ngữ', 'foreign language', '现在学好一门外语对找工作非常有帮助。', 'Xiànzài xuéhǎo yì mén wàiyǔ duì zhǎo gōngzuò fēicháng yǒu bāngzhù.', 'Bây giờ học tốt một ngoại ngữ rất có ích cho việc tìm việc làm.'],
+      ['当然', 'dāngrán', 'adv.', 'Đương nhiên, tất nhiên', 'of course, naturally', '你遇到不懂的问题当然可以随时来问我。', 'Nǐ yùdào bù dǒng de wèntí dāngrán kěyǐ suíshí lái wèn wǒ.', 'Em gặp câu hỏi chưa hiểu đương nhiên có thể đến hỏi cô bất cứ lúc nào.'],
+      ['遇到', 'yùdào', 'v.', 'Gặp phải (vấn đề, khó khăn, người)', 'to encounter, to meet with', '在学习上遇到困难的时候，千万不要害怕。', 'Zài xuéxí shàng yùdào kùnnan de shíhou, qiānwàn bú yào hàipà.', 'Khi gặp khó khăn trong học tập, tuyệt đối đừng sợ hãi.'],
+      ['办公室', 'bàngōngshì', 'n.', 'Văn phòng, phòng làm việc', 'office', '下了课以后，你可以去三楼办公室找陈老师。', 'Xià le kè yǐhòu, nǐ kěyǐ qù sān lóu bàngōngshì zhǎo Chén lǎoshī.', 'Sau khi tan học, cậu có thể lên văn phòng tầng ba tìm thầy Trần.'],
+      ['页', 'yè', 'm.', 'Trang (sách, vở)', 'page', '请大家把书翻到第五十八页，我们看课文。', 'Qǐng dàjiā bǎ shū fān dào dì-wǔshíbā yè, wǒmen kàn kèwén.', 'Mời cả lớp lật sách đến trang 58, chúng ta xem bài khóa.'],
+      ['对话', 'duìhuà', 'n./v.', 'Hội thoại; đối thoại', 'dialogue, conversation', '练习对话的时候，声音大一点儿会更有信心。', 'Liànxí duìhuà de shíhou, shēngyīn dà yìdiǎnr huì gèng yǒu xìnxīn.', 'Khi luyện hội thoại, nói to hơn một chút sẽ tự tin hơn.'],
+      ['明白', 'míngbai', 'v./adj.', 'Hiểu, rõ ràng', 'to understand; clear', '你讲得非常清楚，我现在完全明白了。', 'Nǐ jiǎng de fēicháng qīngchu, wǒ xiànzài wánquán míngbai le.', 'Cậu giảng rất rõ ràng, bây giờ mình hiểu hoàn toàn rồi.'],
+      ['讲', 'jiǎng', 'v.', 'Giảng, giải thích, kể', 'to explain, to lecture, to tell', '老师刚才讲的语法点你记在笔记本上了吗？', 'Lǎoshī gāngcái jiǎng de yǔfǎdiǎn nǐ jì zài bǐjìběn shàng le ma?', 'Điểm ngữ pháp cô vừa giảng cậu ghi vào sổ tay chưa?'],
+      ['句', 'jù', 'm.', 'Câu (lượng từ cho câu nói, câu văn)', 'measure word for sentences', '这一句的意思我不太明白，你能再解释一下吗？', 'Zhè yí jù de yìsi wǒ bú tài míngbai, nǐ néng zài jiěshì yíxià ma?', 'Nghĩa của câu này mình không hiểu lắm, cậu giải thích lại được không?'],
+      ['句子', 'jùzi', 'n.', 'Câu văn, câu nói', 'sentence', '请用今天学的新词造两个句子。', 'Qǐng yòng jīntiān xué de xīncí zào liǎng gè jùzi.', 'Hãy dùng từ mới học hôm nay đặt hai câu văn nhé.'],
+      ['年级', 'niánjí', 'n.', 'Khối, năm học', 'grade, year in school', '我是大学二年级的学生，明年就开始实习了。', 'Wǒ shì dàxué èr niánjí de xuésheng, míngnián jiù kāishǐ shíxí le.', 'Mình là sinh viên năm hai đại học, năm sau sẽ bắt đầu thực tập rồi.'],
+      ['后年', 'hòunián', 'n.', 'Năm kia (hai năm sau)', 'the year after next', '我姐姐明年毕业，我后年才上高中。', 'Wǒ jiějie míngnián bìyè, wǒ hòunián cái shàng gāozhōng.', 'Chị gái mình năm sau tốt nghiệp, năm kia mình mới lên cấp ba.'],
+      ['一般', 'yìbān', 'adj./adv.', 'Bình thường; thông thường', 'ordinary, average; generally', '我晚上一般复习一个小时，十一点以前睡觉。', 'Wǒ wǎnshang yìbān fùxí yí gè xiǎoshí, shíyī diǎn yǐqián shuìjiào.', 'Buổi tối mình thường ôn bài một tiếng, ngủ trước 11 giờ.'],
+      ['努力', 'nǔlì', 'adj./v.', 'Nỗ lực, cố gắng', 'hard-working; to strive', '只要你足够努力，梦想就一定会实现。', 'Zhǐyào nǐ zúgòu nǔlì, mèngxiǎng jiù yídìng huì shíxiàn.', 'Chỉ cần cậu đủ nỗ lực, ước mơ nhất định sẽ thành hiện thực.']
+    ],
+    levelUpWords: [
+      ['学霸', 'xuébà', 'n.', 'Học bá (người học cực giỏi)', 'straight-A student, academic ace', '她是班里的学霸，每次考试都是第一名。', 'Tā shì bān lǐ de xuébà, měi cì kǎoshì dōu shì dì-yī míng.', 'Cô ấy là học bá của lớp, lần thi nào cũng đứng nhất.', 'Từ mạng siêu phổ biến trong giới trẻ Trung Quốc, trái nghĩa với 学渣 (học kém).'],
+      ['错题本', 'cuòtíběn', 'n.', 'Sổ ghi câu sai', 'error log notebook', '把考试做错的题整理到错题本里，复习特别方便。', 'Bǎ kǎoshì zuòcuò de tí zhěnglǐ dào cuòtíběn lǐ, fùxí tèbié fāngbiàn.', 'Tổng hợp các câu làm sai trong kỳ thi vào sổ ghi câu sai, ôn tập cực tiện.', 'Bí quyết ôn thi HSK/cao khảo kinh điển của học sinh Trung Quốc.'],
+      ['重点', 'zhòngdiǎn', 'n./adj.', 'Trọng điểm, điểm chính', 'key point, emphasis', '考试前老师会帮大家把重点都划出来。', 'Kǎoshì qián lǎoshī huì bāng dàjiā bǎ zhòngdiǎn dōu huà chūlái.', 'Trước kỳ thi cô giáo sẽ giúp cả lớp gạch chân hết các trọng điểm.', 'Rất hay đi với “划重点” (gạch chân trọng tâm) hoặc “抓重点” (nắm ý chính).'],
+      ['预习', 'yùxí', 'v.', 'Xem trước bài mới', 'to preview a lesson', '上课前先预习一下生词，听课会轻松很多。', 'Shàngkè qián xiān yùxí yíxià shēngcí, tīngkè huì qīngsōng hěn duō.', 'Trước giờ học xem trước từ mới một chút, nghe giảng sẽ nhẹ nhàng hơn nhiều.', 'Cặp từ đi liền với “复习” (ôn tập bài cũ) — 学好汉语靠预习和复习!'],
+      ['背诵', 'bèisòng', 'v.', 'Học thuộc lòng', 'to recite from memory', '这篇课文不长，但是要把生词全部背诵下来也不容易。', 'Zhè piān kèwén bù cháng, dànshì yào bǎ shēngcí quánbù bèisòng xiàlái yě bù róngyì.', 'Bài khóa này không dài nhưng học thuộc toàn bộ từ mới cũng chẳng dễ.', 'Nâng cấp từ “记” (nhớ) khi nói về học thuộc bài, học thuộc thơ hoặc từ vựng.'],
+      ['搞定', 'gǎodìng', 'v.', 'Làm xong, xử lý gọn ghẽ', 'to nail it, to get something done', '别担心，明天上午我一定把复习资料搞定！', 'Bié dānxīn, míngtiān shàngwǔ wǒ yídìng bǎ fùxí zīliào gǎodìng!', 'Đừng lo, sáng mai mình nhất định lo gọn tài liệu ôn tập!', 'Khẩu ngữ cực tự nhiên thay cho “完成/做好” khi nói chuyện với bạn bè, đồng nghiệp.'],
+      ['刷题', 'shuātí', 'v.o.', 'Cày đề (làm thật nhiều bài tập/đề thi)', 'to grind practice questions', '考前两周光刷题不够，还得把错题弄明白。', 'Kǎo qián liǎng zhōu guāng shuātí bú gòu, hái děi bǎ cuòtí nòng míngbai.', 'Hai tuần trước thi chỉ cày đề thôi chưa đủ, còn phải hiểu rõ câu sai.', 'Từ nóng của học sinh/sinh viên Trung Quốc khi ôn thi HSK, IELTS, thi đại học.'],
+      ['划水', 'huáshuǐ', 'v.o.', 'Làm qua loa, lười biếng (chèo thuyền thả trôi)', 'to slack off, to coast along', '小组复习的时候千万别划水，大家要一起努力。', 'Xiǎozǔ fùxí de shíhou qiānwàn bié huáshuǐ, dàjiā yào yìqǐ nǔlì.', 'Khi ôn nhóm tuyệt đối đừng lười biếng qua loa, mọi người phải cùng cố gắng.', 'Tiếng lóng văn phòng/học đường cực hay gặp trên WeChat, đối lập với “认真努力”.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu chữ “把” (1) — Thay đổi vị trí sự vật',
+        titleEn: '1. The “把” Sentence (1) — Changing Location',
+        formula: 'S + 把 + O (xác định) + V + 在 / 到 + Địa điểm',
+        desc: 'Dùng khi chủ ngữ thực hiện hành động làm thay đổi vị trí của một tân ngữ xác định. Trong câu chữ “把”, tân ngữ phải là sự vật đã biết (đã xác định) và động từ thường không đứng trơ trọi mà phải có bổ ngữ kết quả/vị trí phía sau (như 在、到、上、下). Phó từ phủ định (没、不、别) và động từ năng nguyện (想、要、可以) luôn đặt TRƯỚC “把”.',
+        descEn: 'Used when the subject moves a specific object to a new location. Negatives and modal verbs must precede “把”.',
+        tip: '❌ Sai: 我把书没放在桌子上。 / 我放把书在桌子上。\n✅ Đúng: 我没把书放在桌子上。 / 我把书放在桌子上。\nNhớ quy tắc: “否定词和能愿动词永远站在把的前面” (Từ phủ định & động từ năng nguyện luôn đứng trước 把!).',
+        examples: [
+          ['老师把作业本放到桌子上了。', 'Lǎoshī bǎ zuòyèběn fàng dào zhuōzi shàng le.', 'Cô giáo đã đặt chồng vở bài tập lên trên bàn rồi.'],
+          ['请你把黑板上的重点记在笔记本里。', 'Qǐng nǐ bǎ hēibǎn shàng de zhòngdiǎn jì zài bǐjìběn lǐ.', 'Cậu hãy chép trọng tâm trên bảng vào trong sổ tay nhé.'],
+          ['别把手机放在床上，这样对眼睛不好。', 'Bié bǎ shǒujī fàng zài chuáng shàng, zhèyàng duì yǎnjing bù hǎo.', 'Đừng để điện thoại trên giường, thế không tốt cho mắt đâu.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu đúng ngữ pháp với cấu trúc chữ “把”:',
+            opts: [
+              '你把钥匙放没在包里？',
+              '你没把钥匙放在包里吗？',
+              '你把没钥匙放在包里吗？',
+              '你把钥匙在包里没放吗？'
+            ],
+            ans: 1,
+            exp: 'Phó từ phủ định “没” bắt buộc phải đứng TRƯỚC “把”: “你没把钥匙放在包里吗？” (Cậu không để chìa khóa trong túi à?).'
+          },
+          {
+            q: 'Sắp xếp thành câu hoàn chỉnh: [ 放在 / 我 / 把 / 手机 / 了 / 桌子上 ]',
+            opts: [
+              '我放在把手机桌子上。',
+              '我把手机桌子上了放在。',
+              '我把手机放在桌子上了。',
+              '把手机我放在桌子上了。'
+            ],
+            ans: 2,
+            exp: 'Theo công thức S + 把 + O + V + 在 + Địa điểm + 了 → “我把手机放在桌子上了。” (Tôi đã để điện thoại lên trên bàn rồi).'
+          },
+          {
+            q: 'Điền vào chỗ trống: “请大家把课本翻______第五十页。”',
+            opts: ['在', '到', '给', '着'],
+            ans: 1,
+            exp: 'Động tác “翻” (lật sách) biểu thị hướng tới một trang cụ thể là điểm đích, nên dùng “翻到第50页” (lật đến trang 50).'
+          }
+        ]
+      },
+      {
+        title: '2. Câu chữ “把” (2) — Chuyển giao đối tượng & phó từ “再”',
+        titleEn: '2. The “把” Sentence (2) — Transferring Objects & “再”',
+        formula: 'S + (再) + 把 + O1 + V + 给 + O2',
+        desc: 'Dùng để nhấn mạnh hành động chuyển giao một vật (O1) từ chủ ngữ sang một người nhận khác (O2), thường đi với các động từ như 还 (trả), 借 (mượn/cho mượn), 送 (tặng), 交给 (nộp/giao), 发 (gửi). Khi kết hợp với “再”, nó biểu thị hành động nên được thực hiện sau một mốc thời gian hoặc sau khi hoàn thành việc khác.',
+        descEn: 'Used to emphasize transferring an item (O1) to a recipient (O2) with verbs like 还, 送, 借, 交, 发. “再” indicates doing it after a certain time or action.',
+        tip: '❌ Sai: 你明天把书还再给我。\n✅ Đúng: 你明天再把书还给我。\nPhó từ “再” luôn đứng TRƯỚC giới từ “把” để bổ nghĩa cho cả hành động “把书还给我”.',
+        examples: [
+          ['不着急，你明天再把书还给我吧。', 'Bù zháojí, nǐ míngtiān zài bǎ shū huán gěi wǒ ba.', 'Không vội đâu, ngày mai em hãy trả sách lại cho cô nhé.'],
+          ['请把这份笔记发给我，我也想复习一下。', 'Qǐng bǎ zhè fèn bǐjì fā gěi wǒ, wǒ yě xiǎng fùxí yíxià.', 'Cậu gửi bản ghi chép này cho mình với, mình cũng muốn ôn lại một chút.'],
+          ['下课以后，我把作业本交给班长。', 'Xiàkè yǐhòu, wǒ bǎ zuòyèběn jiāo gěi bānzhǎng.', 'Sau khi tan học, mình nộp vở bài tập cho lớp trưởng.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt tự nhiên nhất: “Anh ấy đã gửi bài tập cho cô giáo rồi.”',
+            opts: [
+              '他已经把作业发给老师了。',
+              '他已经把老师发给作业了。',
+              '他把已经作业发老师给了。',
+              '他发给老师把作业已经了。'
+            ],
+            ans: 0,
+            exp: 'Vật được chuyển giao (作业) đứng ngay sau “把”, người nhận (老师) đứng sau “给”: “他已经把作业发给老师了。”'
+          },
+          {
+            q: 'Điền “再” vào vị trí đúng trong câu: “你 (A) 看完 (B) 这本书，(C) 把它 (D) 还给我。”',
+            opts: ['A', 'B', 'C', 'D'],
+            ans: 2,
+            exp: 'Hành động thứ nhất là “看完这本书”, hành động thứ hai là “把它还给我”, nên “再” đặt ở vị trí C: “你看完这本书，再把它还给我。”'
+          },
+          {
+            q: 'Câu nào dùng chữ “把” SAI?',
+            opts: [
+              '请你把那个句子再读一遍。',
+              '我已经把数学笔记借给同学了。',
+              '我把你非常明白。',
+              '他把黑板上的字擦干净了。'
+            ],
+            ans: 2,
+            exp: 'Động từ tâm lý/tri giác thuần túy không tạo tác động xử trí lên tân ngữ như “明白、知道、喜欢、是、有” KHÔNG thể dùng trong câu chữ “把”!'
+          }
+        ]
+      },
+      {
+        title: '3. Cấu trúc “在……上 / 中 / 下”',
+        titleEn: '3. Prepositional Frames “在……上 / 中 / 下”',
+        formula: '在 + Danh từ/Cụm từ + 上 (phạm vi) / 中 (quá trình) / 下 (điều kiện)',
+        desc: 'Cấu trúc cực kỳ quan trọng trong HSK 3 giúp câu văn chặt chẽ và học thuật hơn: “在……上” chỉ phạm vi hoặc khía cạnh (在学习上, 在工作上); “在……中” chỉ hoàn cảnh/quá trình đang diễn ra (在比赛中, 在生活中); “在……下” chỉ điều kiện/sự tác động (在老师的帮助下, 在大家的努力下).',
+        descEn: 'A core HSK 3 framing pattern: 上 marks scope/aspect, 中 marks an ongoing process/context, and 下 marks a condition or support.',
+        tip: 'Mẹo nhớ cực dễ cho người Việt:\n- 上 = trên phương diện (在学习上: về mặt học tập)\n- 中 = trong lúc/trong quá trình (在比赛中: trong cuộc thi)\n- 下 = dưới sự (在老师的帮助下: dưới sự giúp đỡ của thầy cô).',
+        examples: [
+          ['在学习上遇到什么问题，都可以随时问我。', 'Zài xuéxí shàng yùdào shénme wèntí, dōu kěyǐ suíshí wèn wǒ.', 'Trong học tập gặp vấn đề gì đều có thể hỏi mình bất cứ lúc nào.'],
+          ['在大家的努力下，我们的活动非常成功。', 'Zài dàjiā de nǔlì xià, wǒmen de huódòng fēicháng chénggōng.', 'Dưới sự nỗ lực của mọi người, hoạt động của chúng ta rất thành công.'],
+          ['在复习中，一定要注意把不懂的句子记下来。', 'Zài fùxí zhōng, yídìng yào zhùyì bǎ bù dǒng de jùzi jì xiàlái.', 'Trong quá trình ôn tập, nhất định phải chú ý ghi lại những câu chưa hiểu.']
+        ],
+        drills: [
+          {
+            q: 'Điền vào chỗ trống: “______王老师的帮助______，他的成绩提高得很快。”',
+            opts: ['在……上', '在……中', '在……下', '对……下'],
+            ans: 2,
+            exp: 'Biểu thị điều kiện “dưới sự giúp đỡ của cô Vương” phải dùng cấu trúc “在……的帮助下”.'
+          },
+          {
+            q: 'Điền vào chỗ trống: “我觉得我们俩______学习方法______差不多。”',
+            opts: ['在……上', '在……下', '在……里', '在……前'],
+            ans: 0,
+            exp: 'Nói về phương diện/phạm vi (“về mặt phương pháp học tập”) dùng “在……上”.'
+          },
+          {
+            q: 'Chọn câu đúng ngữ pháp:',
+            opts: [
+              '他在上工作很认真。',
+              '他在工作上很认真。',
+              '他工作在很认真上。',
+              '在工作他上很认真。'
+            ],
+            ans: 1,
+            exp: 'Giới từ “在” mở đầu khung và phương vị từ “上” khép lại sau danh từ: “他在工作上很认真。”'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['你明天再把笔记还给我吧，我今天晚上不用。', 'Nǐ míngtiān zài bǎ bǐjì huán gěi wǒ ba, wǒ jīntiān wǎnshang bú yòng.', 'Ngày mai cậu trả vở ghi lại cho mình nhé, tối nay mình không dùng đâu.', 'Just return the notes to me tomorrow; I do not need them tonight.', 'Cho bạn mượn vở ghi trước kỳ thi', ['笔记', '把'], '再 + 把 + O + 还给'],
+      ['上课认真听讲，把老师写在黑板上的重点都记下来。', 'Shàngkè rènzhēn tīngjiǎng, bǎ lǎoshī xiě zài hēibǎn shàng de zhòngdiǎn dōu jì xiàlái.', 'Trong giờ chăm chú nghe giảng, ghi lại hết trọng tâm cô viết trên bảng nhé.', 'Listen carefully in class and write down all the key points the teacher writes on the blackboard.', 'Chia sẻ bí quyết học giỏi', ['认真', '黑板', '把', '重点'], '把 + O + 记下来'],
+      ['在老师的帮助下，我终于把这篇课文看明白了。', 'Zài lǎoshī de bāngzhù xià, wǒ zhōngyú bǎ zhè piān kèwén kàn míngbai le.', 'Dưới sự giúp đỡ của cô giáo, cuối cùng mình cũng đọc hiểu bài khóa này rồi.', 'With the teacher’s help, I finally understood this text.', 'Kể với bạn sau buổi phụ đạo', ['明白', '把'], '在……的帮助下'],
+      ['在学习上遇到难题的时候，别忘了及时问同学或者老师。', 'Zài xuéxí shàng yùdào nántí de shíhou, bié wàng le jíshí wèn tóngxué huòzhě lǎoshī.', 'Khi gặp bài khó trong học tập, đừng quên hỏi bạn học hoặc thầy cô kịp thời.', 'When you run into hard problems in your studies, remember to ask classmates or teachers in time.', 'Khuyên em trai cách học', ['遇到', '努力'], '在学习上'],
+      ['这一句我刚才没听清楚，老师能再讲一遍吗？', 'Zhè yí jù wǒ gāngcái méi tīng qīngchu, lǎoshī néng zài jiǎng yí biàn ma?', 'Câu này vừa nãy em nghe chưa rõ, cô giảng lại một lượt nữa được không ạ?', 'I did not hear this sentence clearly just now; could you explain it one more time?', 'Giơ tay hỏi bài trong lớp', ['清楚', '讲', '遍', '句'], '再 + V + 一遍'],
+      ['别光顾着刷题，先把错题本里的句子好好复习一遍！', 'Bié guānggùzhe shuātí, xiān bǎ cuòtíběn lǐ de jùzi hǎohāo fùxí yí biàn!', 'Đừng chỉ mải cày đề, ôn kỹ một lượt các câu trong sổ ghi câu sai trước đi!', 'Do not just grind practice questions—first review the sentences in your error log thoroughly!', 'Nhắc bạn trước tuần thi', ['刷题', '错题本', '句子', '复习'], '先 + 把……复习一遍'],
+      ['虽然我以前数学比较差，但是每天努力练习以后提高得很快。', 'Suīrán wǒ yǐqián shùxué bǐjiào chà, dànshì měitiān nǔlì liànxí yǐhòu tígāo de hěn kuài.', 'Tuy trước đây môn toán mình khá kém nhưng sau khi ngày nào cũng chăm chỉ luyện thì tiến bộ rất nhanh.', 'Although I used to be weak at math, I improved quickly after practicing hard every day.', 'Chia sẻ trải nghiệm học tập', ['数学', '差', '努力', '提高'], '虽然……，但是……'],
+      ['请大家把作业本放到我办公室的桌子上，明天上课发下来。', 'Qǐng dàjiā bǎ zuòyèběn fàng dào wǒ bàngōngshì de zhuōzi shàng, míngtiān shàngkè fā xiàlái.', 'Mời cả lớp đặt vở bài tập lên bàn trong văn phòng của cô, ngày mai lên lớp cô phát lại.', 'Please put your homework notebooks on the desk in my office; I will hand them back in class tomorrow.', 'Thông báo của giáo viên cuối buổi', ['作业', '办公室', '把'], '把 + O + 放到……']
+    ],
+    dialogue: {
+      scene: 'Trao đổi phương pháp học tập và mượn vở ghi trước kỳ thi',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '刘小雪，你的数学成绩提高得这么快，有什么好方法吗？', py: 'Liú Xiǎoxuě, nǐ de shùxué chéngjì tígāo de zhème kuài, yǒu shénme hǎo fāngfǎ ma?', vi: 'Lưu Tiểu Tuyết, điểm toán của cậu tiến bộ nhanh thế, có phương pháp gì hay không?' },
+        { spk: 'B', name: '刘小雪', zh: '其实很简单，就是上课认真听课，把黑板上的重点都记在笔记上。', py: 'Qíshí hěn jiǎndān, jiùshì shàngkè rènzhēn tīngkè, bǎ hēibǎn shàng de zhòngdiǎn dōu jì zài bǐjì shàng.', vi: 'Thật ra đơn giản lắm, chỉ là trong giờ chăm chú nghe giảng, ghi hết trọng tâm trên bảng vào vở ghi.' },
+        { spk: 'A', name: '白家月', zh: '我上次考试没看清楚要求，做错了好几道题，心里特别着急。', py: 'Wǒ shàng cì kǎoshì méi kàn qīngchu yāoqiú, zuòcuò le hǎo jǐ dào tí, xīnli tèbié zháojí.', vi: 'Kỳ thi trước mình nhìn không rõ yêu cầu, làm sai mấy câu liền, trong lòng lo lắm.' },
+        { spk: 'B', name: '刘小雪', zh: '别担心，在学习上遇到问题当然要多问！我把笔记借给你看看吧。', py: 'Bié dānxīn, zài xuéxí shàng yùdào wèntí dāngrán yào duō wèn! Wǒ bǎ bǐjì jiè gěi nǐ kànkan ba.', vi: 'Đừng lo, trong học tập gặp vấn đề đương nhiên phải hỏi nhiều! Mình cho cậu mượn vở ghi xem thử nhé.' },
+        { spk: 'A', name: '白家月', zh: '太谢谢你了！你今晚需要用吗？', py: 'Tài xièxie nǐ le! Nǐ jīnwǎn xūyào yòng ma?', vi: 'Cảm ơn cậu nhiều lắm! Tối nay cậu có cần dùng không?' },
+        { spk: 'B', name: '刘小雪', zh: '不着急，你明天复习完了再把笔记还给我！', py: 'Bù zháojí, nǐ míngtiān fùxí wán le zài bǎ bǐjì huán gěi wǒ!', vi: 'Không vội đâu, ngày mai cậu ôn xong rồi hãy trả vở ghi lại cho mình!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A nói: “不好意思，我忘了把你的词典带来了。” — B đáp lại câu nào tự nhiên nhất?',
+        opts: [
+          '没关系，你明天再还给我吧。',
+          '别客气，你应该现在还给我。',
+          '对不起，我的词典不在你家。',
+          '当然，你把词典放在哪里了？'
+        ],
+        ans: 0,
+        exp: 'Khi bạn xin lỗi quên mang từ điển, đáp lịch sự và tự nhiên nhất là “没关系，你明天再还给我吧。” (Không sao đâu, ngày mai cậu trả mình cũng được).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu chữ “把” đúng ngữ pháp:',
+        opts: [
+          '请你把这本书明天再还给我。',
+          '请你明天再把这本书还给我。',
+          '请你明天把这本书再还给我。',
+          '请把明天你这本书再还给我。'
+        ],
+        ans: 1,
+        exp: 'Trạng ngữ thời gian “明天” và phó từ “再” đều đặt TRƯỚC giới từ “把”: “请你明天再把这本书还给我。”'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt lượng từ “遍” và “次” trong câu: “这篇课文我读了三______，还是没背下来。”',
+        opts: ['次', '遍', '个', '页'],
+        ans: 1,
+        exp: '“遍” nhấn mạnh quá trình đọc từ đầu đến cuối trọn vẹn một bài khóa; “次” chỉ số lần chung chung. Đọc bài khóa/nghe ghi âm từ đầu đến cuối thường ưu tiên “遍”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn WeChat của giáo viên: “各位同学，明天上午八点交历史作业，请大家把作业本直接放到我办公室的桌上。如果遇到不会的题，可以在群里问我。” — Học sinh cần nộp bài ở đâu?',
+        opts: [
+          'Gửi trực tiếp vào nhóm WeChat của lớp.',
+          'Đưa cho lớp trưởng vào tối nay.',
+          'Đặt trên bàn trong văn phòng của giáo viên vào 8 giờ sáng mai.',
+          'Chờ đến tiết học chiều mai mới nộp.'
+        ],
+        ans: 2,
+        exp: 'Tin nhắn nêu rõ: “明天上午八点交历史作业，请大家把作业本直接放到我办公室的桌上。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trong nhóm bạn ôn thi HSK, một bạn hỏi bí quyết nhớ câu sai. Bạn khuyên nên ghi vào đâu?',
+        opts: ['错题本', '银行卡', '行李箱', '菜单'],
+        ans: 0,
+        exp: '“错题本” (sổ ghi câu sai) là công cụ cực hiệu quả để hệ thống lại các lỗi sai thường gặp khi ôn thi.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền vào chỗ trống: “______大家的共同努力______，这次比赛非常成功。”',
+        opts: ['在……上', '在……中', '在……下', '对……上'],
+        ans: 2,
+        exp: 'Cấu trúc “在……的努力下” biểu thị “dưới sự nỗ lực của...” (điều kiện để đạt kết quả).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn lượng từ đúng: “请把课本翻到第32______，再读一遍第2______。”',
+        opts: ['句、页', '页、句', '遍、句', '次、页'],
+        ans: 1,
+        exp: 'Trang sách dùng “页” (第32页), câu văn/câu nói dùng “句” (第2句).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “这一句我不太明白，你能再讲一遍吗？” — B đáp câu nào hợp lý nhất?',
+        opts: [
+          '不行，你已经问过别人了。',
+          '当然可以，我用更简单的方法给你解释一下。',
+          '对不起，我刚才把黑板擦干净了。',
+          '没关系，我的数学也比你好。'
+        ],
+        ans: 1,
+        exp: 'Khi bạn nhờ giảng lại một câu chưa hiểu, “当然可以，我用更简单的方法给你解释一下。” (Đương nhiên được, để mình dùng cách đơn giản hơn giải thích cho cậu) là tự nhiên và nhiệt tình nhất.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào KHÔNG thể chuyển sang câu chữ “把”?',
+        opts: [
+          '他放手机在桌子上了。',
+          '我借了他的笔记本。',
+          '我很喜欢这位历史老师。',
+          '老师写了重点在黑板上。'
+        ],
+        ans: 2,
+        exp: '“喜欢” là động từ tâm lý, không tác động làm thay đổi vị trí hay trạng thái của tân ngữ nên KHÔNG thể dùng câu chữ “把”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn nhật ký: “为了提高外语水平，小王每天晚上都先预习生词，再认真听录音。两个月以后，他的成绩提高了二十分！” — Nhờ đâu Tiểu Vương tiến bộ nhanh?',
+        opts: [
+          'Nhờ đổi sang lớp học khác dễ hơn.',
+          'Nhờ mỗi tối đều xem trước từ mới và chăm chú nghe băng ghi âm.',
+          'Nhờ nhờ bạn làm hộ bài tập về nhà.',
+          'Nhờ chỉ làm đề thi môn toán.'
+        ],
+        ans: 1,
+        exp: 'Nhật ký ghi rõ: “每天晚上都先预习生词，再认真听录音。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Câu nào dùng từ “搞定” đúng ngữ cảnh?',
+        opts: [
+          '太好了，明天的复习资料我终于搞定了！',
+          '昨天天气非常搞定，适合去公园。',
+          '请你把这本搞定还给老师。',
+          '我在学校搞定了一个新年级。'
+        ],
+        ans: 0,
+        exp: '“搞定” là động từ khẩu ngữ có nghĩa “làm xong, xử lý gọn ghẽ”. Dùng “把复习资料搞定了” là chuẩn nhất.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ thích hợp nhất: “我今年大二，明年大三，______就毕业了。”',
+        opts: ['去年', '今年', '后年', '前天'],
+        ans: 2,
+        exp: 'Năm nay (今年) năm 2, năm sau (明年) năm 3, nên năm kia (后年) mới tốt nghiệp.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sửa lỗi sai trong câu: “你把书没放在包里吗？”',
+        opts: [
+          'Đổi “把” thành “被”',
+          'Đổi “没” lên trước “把” → “你没把书放在包里吗？”',
+          'Đổi “在” thành “给”',
+          'Câu này không có lỗi sai.'
+        ],
+        ans: 1,
+        exp: 'Trong câu chữ “把”, phó từ phủ định “不 / 没 / 别” luôn phải đặt TRƯỚC “把”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Giáo viên nhắc trước khi thi: “发下卷子以后，先别急着写，一定要先把要求看______！” — Điền từ gì?',
+        opts: ['努力', '清楚', '一般', '当然'],
+        ans: 1,
+        exp: '“把要求看清楚” nghĩa là đọc/xem thật rõ yêu cầu đề bài để tránh làm sai đáng tiếc.'
+      }
+    ]
+  },
+  {
+    id: 11,
+    level: 'hsk3',
+    titleZh: '看来我没办法解决这个问题',
+    titleVi: 'Xem ra tôi không có cách nào giải quyết vấn đề này',
+    titleEn: 'Looks like I cannot solve this problem',
+    pages: '107–116',
+    topic: 'Công việc văn phòng, họp hành, xử lý sự cố kỹ thuật, lựa chọn cơ hội nghề nghiệp và cân bằng gia đình',
+    objectives: [
+      'Nắm vững 24 từ vựng trọng tâm về hội họp, đồng nghiệp, nghỉ phép, xử lý vấn đề và lựa chọn công việc',
+      'Phân biệt chính xác “还是” (câu hỏi lựa chọn) và “或者” (câu trần thuật đưa ra lựa chọn)',
+      'Sử dụng tự nhiên cụm cố định “看来” để đưa ra phán đoán dựa trên quan sát thực tế',
+      'Vận dụng cấu trúc quan điểm “对……来说” (Đối với... mà nói)'
+    ],
+    words: [
+      ['会议', 'huìyì', 'n.', 'Cuộc họp, hội nghị', 'meeting, conference', '今天的会议非常重要，请大家提前十分钟进会议室。', 'Jīntiān de huìyì fēicháng zhòngyào, qǐng dàjiā tíqián shí fēnzhōng jìn huìyìshì.', 'Cuộc họp hôm nay rất quan trọng, mời mọi người vào phòng họp trước 10 phút.'],
+      ['经理', 'jīnglǐ', 'n.', 'Giám đốc, quản lý', 'manager', '下午经理要去上海出差，会议改到明天上午了。', 'Xiàwǔ jīnglǐ yào qù Shànghǎi chūchāi, huìyì gǎi dào míngtiān shàngwǔ le.', 'Chiều nay giám đốc đi công tác Thượng Hải, cuộc họp dời sang sáng mai rồi.'],
+      ['开会', 'kāihuì', 'v.o.', 'Họp, mở cuộc họp', 'to hold/attend a meeting', '我们每周一上午都要开会讨论本周的工作计划。', 'Wǒmen měi zhōuyī shàngwǔ dōu yào kāihuì tǎolùn běn zhōu de gōngzuò jìhuà.', 'Sáng thứ hai nào bọn mình cũng phải họp để thảo luận kế hoạch công việc tuần này.'],
+      ['后天', 'hòutiān', 'n.', 'Ngày kia', 'the day after tomorrow', '明天我请假，后天早上九点再回公司上班。', 'Míngtiān wǒ qǐngjià, hòutiān zǎoshang jiǔ diǎn zài huí gōngsī shàngbān.', 'Ngày mai tôi xin nghỉ phép, 9 giờ sáng ngày kia mới quay lại công ty làm việc.'],
+      ['笔记本电脑', 'bǐjìběn diànnǎo', 'n.', 'Máy tính xách tay, laptop', 'laptop', '开会的时候，用会议室的电脑或者自己的笔记本电脑都可以。', 'Kāihuì de shíhou, yòng huìyìshì de diànnǎo huòzhě zìjǐ de bǐjìběn diànnǎo dōu kěyǐ.', 'Khi họp, dùng máy tính phòng họp hoặc laptop của mình đều được.'],
+      ['或者', 'huòzhě', 'conj.', 'Hoặc là (dùng trong câu trần thuật)', 'or (in statements)', '你可以今天下午发邮件给我，或者明天当面告诉我。', 'Nǐ kěyǐ jīntiān xiàwǔ fā yóujiàn gěi wǒ, huòzhě míngtiān dāngmiàn gàosu wǒ.', 'Cậu có thể chiều nay gửi email cho mình, hoặc ngày mai nói trực tiếp với mình.'],
+      ['声音', 'shēngyīn', 'n.', 'Âm thanh, giọng nói, tiếng động', 'sound, voice', '这台电脑突然没有声音了，不知道是不是哪里坏了。', 'Zhè tái diànnǎo tūrán méiyǒu shēngyīn le, bù zhīdào shì bu shì nǎlǐ huài le.', 'Chiếc máy tính này tự nhiên mất tiếng rồi, không biết có bị hỏng chỗ nào không.'],
+      ['看来', 'kànlái', 'phr.', 'Xem ra, có vẻ như', 'it seems, it appears that', '天空越来越黑了，看来马上就要下大雨了。', 'Tiānkōng yuèláiyuè hēi le, kànlái mǎshàng jiù yào xià dàyǔ le.', 'Bầu trời ngày càng tối rồi, xem ra sắp mưa to tới nơi rồi.'],
+      ['办法', 'bànfǎ', 'n.', 'Cách thức, biện pháp', 'method, way, solution', '别着急，咱们一起想想办法，一定能做好的。', 'Bié zháojí, zánmen yìqǐ xiǎngxiang bànfǎ, yídìng néng zuòhǎo de.', 'Đừng lo, chúng mình cùng nghĩ cách đi, nhất định sẽ làm tốt được.'],
+      ['解决', 'jiějué', 'v.', 'Giải quyết', 'to solve, to resolve', '看来我没办法解决这个问题，得找技术部门帮忙。', 'Kànlái wǒ méi bànfǎ jiějué zhège wèntí, děi zhǎo jìshù bùmén bāngmáng.', 'Xem ra tôi không có cách nào giải quyết vấn đề này, phải nhờ bộ phận kỹ thuật giúp.'],
+      ['电梯', 'diàntī', 'n.', 'Thang máy', 'elevator, lift', '电梯坏了正在修，咱们只能走楼梯下去了。', 'Diàntī huài le zhèngzài xiū, zánmen zhǐnéng zǒu lóutī xiàqù le.', 'Thang máy hỏng đang sửa rồi, bọn mình đành phải đi cầu thang bộ xuống thôi.'],
+      ['坏', 'huài', 'adj./v.', 'Hỏng, xấu, tệ', 'broken; bad', '我的耳机坏了，听不见声音，得买一个新的。', 'Wǒ de ěrjī huài le, tīng bú jiàn shēngyīn, děi mǎi yí gè xīn de.', 'Tai nghe của tôi hỏng rồi, không nghe thấy tiếng, phải mua cái mới.'],
+      ['只能', 'zhǐnéng', 'adv.', 'Đành phải, chỉ có thể', 'can only, have no choice but to', '今天打不到车，我只能坐地铁回公司了。', 'Jīntiān dǎ bú dào chē, wǒ zhǐnéng zuò dìtiě huí gōngsī le.', 'Hôm nay không bắt được xe, tôi đành phải đi tàu điện ngầm về công ty.'],
+      ['别人', 'biérén', 'pron.', 'Người khác', 'other people, others', '遇到困难的时候，向别人请教并不丢人。', 'Yùdào kùnnan de shíhou, xiàng biérén qǐngjiào bìng bù diūrén.', 'Khi gặp khó khăn, nhờ người khác chỉ giáo chẳng có gì đáng ngại cả.'],
+      ['请假', 'qǐngjià', 'v.o.', 'Xin nghỉ phép', 'to ask for leave', '小李明天家里有事，已经跟经理请假了。', 'Xiǎo Lǐ míngtiān jiālǐ yǒu shì, yǐjīng gēn jīnglǐ qǐngjià le.', 'Tiểu Lý ngày mai nhà có việc, đã xin phép nghỉ với giám đốc rồi.'],
+      ['休假', 'xiūjià', 'v.o.', 'Nghỉ phép (kỳ nghỉ dài)', 'to take a vacation/holiday', '好几个同事都在休假，这周的工作特别忙。', 'Hǎo jǐ gè tóngshì dōu zài xiūjià, zhè zhōu de gōngzuò tèbié máng.', 'Mấy đồng nghiệp đều đang nghỉ phép cả, công việc tuần này bận kinh khủng.'],
+      ['同事', 'tóngshì', 'n.', 'Đồng nghiệp', 'colleague, coworker', '我的新同事们都很热情，经常帮助我。', 'Wǒ de xīn tóngshìmen dōu hěn rèqíng, jīngcháng bāngzhù wǒ.', 'Các đồng nghiệp mới của tôi đều rất nhiệt tình, thường xuyên giúp đỡ tôi.'],
+      ['愿意', 'yuànyì', 'mod.', 'Bằng lòng, sẵn lòng, muốn', 'to be willing to', '你愿意为了这次机会去别的城市工作吗？', 'Nǐ yuànyì wèile zhè cì jīhuì qù bié de chéngshì gōngzuò ma?', 'Cậu có sẵn lòng vì cơ hội này mà đi thành phố khác làm việc không?'],
+      ['城市', 'chéngshì', 'n.', 'Thành phố', 'city', '北京和上海都是中国非常有名的大城市。', 'Běijīng hé Shànghǎi dōu shì Zhōngguó fēicháng yǒumíng de dà chéngshì.', 'Bắc Kinh và Thượng Hải đều là những thành phố lớn rất nổi tiếng của Trung Quốc.'],
+      ['离开', 'líkāi', 'v.', 'Rời khỏi, rời xa', 'to leave, to depart from', '我暂时还不想离开家人去那么远的地方。', 'Wǒ zànshí hái bù xiǎng líkāi jiārén qù nàme yuǎn de dìfang.', 'Tạm thời tôi vẫn chưa muốn rời xa gia đình để đi nơi xa như vậy.'],
+      ['丈夫', 'zhàngfu', 'n.', 'Chồng', 'husband', '她丈夫在一家互联网公司工作，平时也很忙。', 'Tā zhàngfu zài yì jiā hùliánwǎng gōngsī gōngzuò, píngshí yě hěn máng.', 'Chồng cô ấy làm việc ở một công ty internet, ngày thường cũng rất bận.'],
+      ['机会', 'jīhuì', 'n.', 'Cơ hội', 'opportunity, chance', '这次去国外学习是个非常难得的好机会。', 'Zhè cì qù guówài xuéxí shì gè fēicháng nándé de hǎo jīhuì.', 'Lần đi nước ngoài học tập này là một cơ hội tốt vô cùng hiếm có.'],
+      ['同样', 'tóngyàng', 'adj./adv.', 'Giống nhau, tương tự, cũng vậy', 'same, equally', '对我来说，事业和家庭同样重要。', 'Duì wǒ láishuō, shìyè hé jiātíng tóngyàng zhòngyào.', 'Đối với tôi mà nói, sự nghiệp và gia đình quan trọng như nhau.'],
+      ['重要', 'zhòngyào', 'adj.', 'Quan trọng', 'important', '保持健康的身体比什么都重要。', 'Bǎochí jiànkāng de shēntǐ bǐ shénme dōu zhòngyào.', 'Giữ gìn cơ thể khỏe mạnh quan trọng hơn bất cứ điều gì.']
+    ],
+    levelUpWords: [
+      ['加班', 'jiābān', 'v.o.', 'Tăng ca, làm thêm giờ', 'to work overtime', '因为两位同事休假了，我们最近每天都要加班。', 'Yīnwèi liǎng wèi tóngshì xiūjià le, wǒmen zuìjìn měitiān dōu yào jiābān.', 'Vì hai đồng nghiệp nghỉ phép nên dạo này ngày nào bọn mình cũng phải tăng ca.', 'Từ vựng sinh tồn chốn công sở Trung Quốc.'],
+      ['出差', 'chūchāi', 'v.o.', 'Đi công tác', 'to go on a business trip', '经理下周要去深圳出差三天。', 'Jīnglǐ xià zhōu yào qù Shēnzhèn chūchāi sān tiān.', 'Tuần sau giám đốc phải đi công tác Thâm Quyến ba ngày.', 'Cực hay dùng cùng “会议/机场/酒店”.'],
+      ['靠谱', 'kàopǔ', 'adj.', 'Đáng tin cậy, chắc chắn', 'reliable, dependable', '他做事特别靠谱，这个问题交给他肯定没问题。', 'Tā zuòshì tèbié kàopǔ, zhège wèntí jiāo gěi tā kěndìng méi wèntí.', 'Cậu ấy làm việc cực kỳ đáng tin, vấn đề này giao cho cậu ấy chắc chắn không sao.', 'Khẩu ngữ cực đắt giá để khen đồng nghiệp, bạn bè.'],
+      ['重启', 'chóngqǐ', 'v.', 'Khởi động lại (máy tính, điện thoại)', 'to restart, to reboot', '电脑卡住了或者没声音，你可以先重启一下试试。', 'Diànnǎo kǎzhù le huòzhě méi shēngyīn, nǐ kěyǐ xiān chóngqǐ yíxià shìshi.', 'Máy tính bị đơ hoặc mất tiếng, cậu thử khởi động lại trước xem sao.', 'Cứu cánh quen thuộc mỗi khi laptop văn phòng gặp lỗi.'],
+      ['效率', 'xiàolǜ', 'n.', 'Hiệu suất, hiệu quả làm việc', 'efficiency', '开会之前先发资料，能大大提高大家的沟通效率。', 'Kāihuì zhīqián xiān fā zīliào, néng dàdà tígāo dàjiā de gōutōng xiàolǜ.', 'Gửi tài liệu trước khi họp sẽ nâng cao đáng kể hiệu suất trao đổi.', 'Rất hay đi với “提高效率” (nâng cao hiệu suất).'],
+      ['背锅', 'bēiguō', 'v.o.', 'Chịu trận thay, gánh lỗi hộ', 'to take the blame, to be the scapegoat', '不是我的问题，我可不想替别人背锅。', 'Bú shì wǒ de wèntí, wǒ kě bù xiǎng tì biérén bēiguō.', 'Không phải lỗi của mình, mình không muốn gánh lỗi hộ người khác đâu.', 'Tiếng lóng công sở cực phổ biến trên WeChat/Douyin.'],
+      ['摸鱼', 'mōyú', 'v.o.', 'Làm việc riêng, lười biếng trong giờ làm', 'to slack off at work', '经理在办公室的时候，大家都不敢偷偷摸鱼。', 'Jīnglǐ zài bàngōngshì de shíhou, dàjiā dōu bù gǎn tōutōu mōyú.', 'Khi giám đốc có mặt ở văn phòng, chẳng ai dám lén làm việc riêng.', 'Khẩu ngữ vui về môi trường công sở, đối lập với 加班/努力.'],
+      ['跳槽', 'tiàocáo', 'v.o.', 'Nhảy việc, đổi công ty', 'to job-hop, to change jobs', '因为新公司给了更好的机会，他决定年底跳槽。', 'Yīnwèi xīn gōngsī gěi le gèng hǎo de jīhuì, tā juédìng niándǐ tiàocáo.', 'Vì công ty mới cho cơ hội tốt hơn nên cuối năm cậu ấy quyết định nhảy việc.', 'Từ khóa không thể thiếu khi nói về lựa chọn nghề nghiệp.']
+    ],
+    grammar: [
+      {
+        title: '1. Phân biệt “还是” và “或者”',
+        titleEn: '1. Distinguishing “还是” vs. “或者”',
+        formula: 'Câu hỏi: A 还是 B?  |  Câu trần thuật: A 或者 B',
+        desc: 'Cả hai đều có nghĩa là “hoặc là / hay là”, nhưng ngữ cảnh hoàn toàn khác nhau: “还是” dùng trong CÂU HỎI lựa chọn (có dấu ?) hoặc mệnh đề gián tiếp mang tính nghi vấn (不知道去还是不去); “或者” dùng trong CÂU TRẦN THUẬT để đưa ra các khả năng lựa chọn.',
+        descEn: '“还是” is used in alternative questions (and embedded doubts), while “或者” is used in declarative statements.',
+        tip: '❌ Sai: 今天开会我们用你的电脑或者我的电脑？\n✅ Đúng: 今天开会我们用你的电脑还是我的电脑？ — 你的或者我的都可以。\nMẹo nhớ: Thấy dấu chấm hỏi (?) chọn “还是”, thấy dấu chấm câu (.) đưa ra phương án chọn “或者”!',
+        examples: [
+          ['我们用会议室的电脑还是自己的笔记本电脑？', 'Wǒmen yòng huìyìshì de diànnǎo háishi zìjǐ de bǐjìběn diànnǎo?', 'Chúng mình dùng máy tính phòng họp hay laptop của mình?'],
+          ['星期六或者星期天去都可以，我两天都有空。', 'Xīngqīliù huòzhě xīngqītiān qù dōu kěyǐ, wǒ liǎng tiān dōu yǒu kòng.', 'Thứ bảy hoặc chủ nhật đi đều được, cả hai ngày mình đều rảnh.'],
+          ['我还没决定是留在北京还是去上海工作。', 'Wǒ hái méi juédìng shì liú zài Běijīng háishi qù Shànghǎi gōngzuò.', 'Tôi vẫn chưa quyết định nên ở lại Bắc Kinh hay vào Thượng Hải làm việc.']
+        ],
+        drills: [
+          {
+            q: 'Điền vào chỗ trống: “你打算今天晚上加班，______明天早上早点儿来？”',
+            opts: ['或者', '还是', '而且', '所以'],
+            ans: 1,
+            exp: 'Đây là câu hỏi lựa chọn (có dấu ?), bắt buộc phải dùng “还是”.'
+          },
+          {
+            q: 'Điền vào chỗ trống: “喝咖啡______喝茶都行，你别客气。”',
+            opts: ['还是', '因为', '或者', '但是'],
+            ans: 2,
+            exp: 'Đây là câu trần thuật biểu thị hai phương án đều được, nên dùng “或者”.'
+          },
+          {
+            q: 'Chọn câu ĐÚNG ngữ pháp:',
+            opts: [
+              '我不知道他今天来或者不来。',
+              '我不知道他今天来还是不来。',
+              '明天我们坐地铁还是坐公交车都行。',
+              '你喜欢去北京或者去上海？'
+            ],
+            ans: 1,
+            exp: 'Sau các động từ nghi vấn như “不知道、没决定”, dù cuối câu là dấu chấm vẫn phải dùng “还是” (“来还是不来”).'
+          }
+        ]
+      },
+      {
+        title: '2. Cụm cố định “看来” (Xem ra, có vẻ như)',
+        titleEn: '2. Fixed Expression “看来” (It seems / Looks like)',
+        formula: 'Tình huống quan sát + ，看来 + Phán đoán/Kết luận',
+        desc: '“看来” đặt ở đầu câu hoặc đầu vế sau để đưa ra một kết luận, phán đoán hợp lý dựa trên những gì người nói vừa nhìn thấy, nghe thấy hoặc trải nghiệm. Trong khẩu ngữ, “看来” nghe tự nhiên và có căn cứ hơn việc đoán mò.',
+        descEn: 'Placed before a clause to draw a logical conclusion based on observed evidence or facts.',
+        tip: 'Mẹo phân biệt: “看来” nhấn mạnh KẾT LUẬN từ bằng chứng thực tế (“elevator broken → 看来我们只能走下去了”); còn “好像” chỉ cảm giác mơ hồ “hình như”.',
+        examples: [
+          ['电梯坏了，看来我们只能走楼梯下去了。', 'Diàntī huài le, kànlái wǒmen zhǐnéng zǒu lóutī xiàqù le.', 'Thang máy hỏng rồi, xem ra bọn mình đành phải đi thang bộ xuống thôi.'],
+          ['这么晚了还没回复，看来他还在开会呢。', 'Zhème wǎn le hái méi huífù, kànlái tā hái zài kāihuì ne.', 'Muộn thế này rồi vẫn chưa trả lời, xem ra anh ấy vẫn đang họp.'],
+          ['重启以后还是没声音，看来我没办法解决这个问题。', 'Chóngqǐ yǐhòu háishi méi shēngyīn, kànlái wǒ méi bànfǎ jiějué zhège wèntí.', 'Khởi động lại rồi vẫn không có tiếng, xem ra tôi không giải quyết nổi lỗi này.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu nối tiếp hợp lý nhất: “他今天请假了，桌子上一个人都没有，______。”',
+            opts: [
+              '看来这个会议要改到明天了。',
+              '所以他昨天已经开完会了。',
+              '因为他的笔记本电脑很新。',
+              '还是你帮我拿一下吧。'
+            ],
+            ans: 0,
+            exp: 'Dựa trên quan sát (nghỉ phép, bàn trống), đưa ra phán đoán “看来这个会议要改到明天了。” (xem ra cuộc họp phải dời sang ngày mai).'
+          },
+          {
+            q: '“看来” có nghĩa tiếng Việt gần nhất với cụm nào?',
+            opts: ['Thế nhưng mà', 'Xem ra, có vẻ như', 'Tuy rằng', 'Đương nhiên'],
+            ans: 1,
+            exp: '“看来” nghĩa là “xem ra, có vẻ như”, dùng khi suy luận từ thực tế quan sát được.'
+          },
+          {
+            q: 'Vị trí nào dùng “看来” tự nhiên nhất?',
+            opts: [
+              '他昨天看来去上海了。',
+              '外面下雨了，看来今天不能去打球了。',
+              '我非常看来解决这个问题。',
+              '这台电脑看来坏很。'
+            ],
+            ans: 1,
+            exp: '“看来” thường đứng đầu mệnh đề kết luận: “外面下雨了，看来今天不能去打球了。”'
+          }
+        ]
+      },
+      {
+        title: '3. Cấu trúc “对……来说” (Đối với... mà nói)',
+        titleEn: '3. Perspective Frame “对……来说” (For... / As far as... is concerned)',
+        formula: '对 + Người / Đối tượng + 来说，S + Adj / Nhận định',
+        desc: 'Dùng để chỉ rõ quan điểm, cảm nhận hoặc đánh giá được nhìn từ góc độ của ai (hay đối tượng nào). Cấu trúc này cực kỳ hữu ích khi bạn muốn nói một cách lịch sự, khách quan rằng “với tôi thì thế này, còn người khác có thể khác”.',
+        descEn: 'Marks the viewpoint from which a judgment or feeling holds true, equivalent to “for X / to X”.',
+        tip: '❌ Sai: 对我，家庭很重要。 (thiếu 来说 thì nghe cụt!)\n✅ Đúng: 对我来说，家庭和工作同样重要。\nCũng có thể nói gọn hơn với “对……来讲” trong văn nói miền Bắc.',
+        examples: [
+          ['对我来说，生活和家人同样重要。', 'Duì wǒ láishuō, shēnghuó hé jiārén tóngyàng zhòngyào.', 'Đối với tôi mà nói, cuộc sống và gia đình quan trọng như nhau.'],
+          ['对年轻人来说，这是一个非常难得的好机会。', 'Duì niánqīngrén láishuō, zhè shì yí gè fēicháng nándé de hǎo jīhuì.', 'Đối với người trẻ mà nói, đây là một cơ hội tốt vô cùng hiếm có.'],
+          ['对刚开始学汉语的人来说，声调比较难。', 'Duì gāng kāishǐ xué Hànyǔ de rén láishuō, shēngdiào bǐjiào nán.', 'Đối với người mới bắt đầu học tiếng Trung mà nói, thanh điệu khá khó.']
+        ],
+        drills: [
+          {
+            q: 'Điền vào chỗ trống: “______我______，每天早睡早起一点儿也不难。”',
+            opts: ['对……来说', '在……来说', '从……来看', '把……来说'],
+            ans: 0,
+            exp: 'Cấu trúc chuẩn là “对 + Đối tượng + 来说” → “对我来说”.'
+          },
+          {
+            q: 'Chọn câu diễn đạt tự nhiên nhất:',
+            opts: [
+              '对我来说，这个城市很方便。',
+              '来说对我，这个城市很方便。',
+              '我来说对，这个城市很方便。',
+              '这个城市对我很方便来说。'
+            ],
+            ans: 0,
+            exp: 'Cụm “对我来说” đặt ở đầu câu (trước dấu phẩy) hoặc ngay sau chủ ngữ của mệnh đề nhận xét.'
+          },
+          {
+            q: 'Trong câu “对小李来说，去上海工作是个好机会”, tác giả muốn nhấn mạnh điều gì?',
+            opts: [
+              'Mọi người đều phải đi Thượng Hải.',
+              'Nhìn từ góc độ của Tiểu Lý thì đây là một cơ hội tốt.',
+              'Tiểu Lý đã từng ở Thượng Hải rồi.',
+              'Thượng Hải không có cơ hội việc làm.'
+            ],
+            ans: 1,
+            exp: '“对小李来说” giới hạn quan điểm/nhận định về phía Tiểu Lý.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['重启以后还是没声音，看来我没办法解决这个问题。', 'Chóngqǐ yǐhòu háishi méi shēngyīn, kànlái wǒ méi bànfǎ jiějué zhège wèntí.', 'Khởi động lại rồi vẫn không có tiếng, xem ra tôi không có cách nào giải quyết lỗi này.', 'It still has no sound after restarting; looks like I cannot solve this problem.', 'Nhờ đồng nghiệp IT xem giúp máy tính', ['重启', '声音', '看来', '解决'], '看来 + 没办法解决'],
+      ['电梯坏了，看来我们只能走楼梯下去了。', 'Diàntī huài le, kànlái wǒmen zhǐnéng zǒu lóutī xiàqù le.', 'Thang máy hỏng rồi, xem ra bọn mình đành phải đi thang bộ xuống thôi.', 'The elevator is broken; looks like we can only take the stairs down.', 'Đợi thang máy ở công ty giờ cao điểm', ['电梯', '坏', '看来', '只能'], '看来……只能……'],
+      ['今天的会议用会议室的电脑或者自己的笔记本电脑都可以。', 'Jīntiān de huìyì yòng huìyìshì de diànnǎo huòzhě zìjǐ de bǐjìběn diànnǎo dōu kěyǐ.', 'Cuộc họp hôm nay dùng máy tính phòng họp hoặc laptop cá nhân đều được.', 'For today’s meeting, either the conference room computer or your own laptop is fine.', 'Nhắn nhóm chuẩn bị họp', ['会议', '或者', '笔记本电脑'], 'A 或者 B 都……'],
+      ['对我来说，家人和工作同样重要，所以我暂时不想离开北京。', 'Duì wǒ láishuō, jiārén hé gōngzuò tóngyàng zhòngyào, suǒyǐ wǒ zànshí bù xiǎng líkāi Běijīng.', 'Đối với tôi mà nói, gia đình và công việc quan trọng như nhau nên tạm thời tôi không muốn rời Bắc Kinh.', 'To me, family and career are equally important, so I do not want to leave Beijing for now.', 'Tâm sự với đồng nghiệp về cơ hội chuyển công tác', ['同样', '重要', '离开'], '对……来说'],
+      ['两位同事都在休假，这周的工作特别多，看来又得加班了。', 'Liǎng wèi tóngshì dōu zài xiūjià, zhè zhōu de gōngzuò tèbié duō, kànlái yòu děi jiābān le.', 'Hai đồng nghiệp đều đang nghỉ phép, việc tuần này nhiều quá, xem ra lại phải tăng ca rồi.', 'Two colleagues are on leave and there is tons of work this week; looks like overtime again.', 'Than thở với bạn trên WeChat lúc 6h chiều', ['同事', '休假', '看来', '加班'], '看来 + 又得……'],
+      ['这次出差是个很难得的机会，你愿意跟我一起去上海吗？', 'Zhè cì chūchāi shì gè hěn nándé de jīhuì, nǐ yuànyì gēn wǒ yìqǐ qù Shànghǎi ma?', 'Chuyến công tác lần này là cơ hội hiếm có đấy, cậu có muốn đi Thượng Hải cùng mình không?', 'This business trip is a rare opportunity; are you willing to come to Shanghai with me?', 'Rủ đồng nghiệp đi công tác', ['出差', '机会', '愿意'], '愿意 + V + 吗'],
+      ['咱们是明天上午开会还是后天下午开会？经理还没发通知呢。', 'Zánmen shì míngtiān shàngwǔ kāihuì háishi hòutiān xiàwǔ kāihuì? Jīnglǐ hái méi fā tōngzhī ne.', 'Chúng mình họp sáng mai hay chiều ngày kia? Giám đốc vẫn chưa ra thông báo.', 'Is our meeting tomorrow morning or the day after tomorrow afternoon? The manager has not sent notice yet.', 'Hỏi đồng nghiệp lịch họp', ['开会', '后天', '经理'], 'A 还是 B?'],
+      ['他做事非常靠谱，遇到难题总能想到解决的办法。', 'Tā zuòshì fēicháng kàopǔ, yùdào nántí zǒng néng xiǎngdào jiějué de bànfǎ.', 'Cậu ấy làm việc cực kỳ đáng tin, gặp việc khó lúc nào cũng nghĩ ra cách giải quyết.', 'He is super reliable and always figures out a solution when facing tough problems.', 'Khen đồng nghiệp với sếp', ['靠谱', '解决', '办法'], '总能……']
+    ],
+    dialogue: {
+      scene: 'Xử lý sự cố trước cuộc họp và bàn về cơ hội công việc ở thành phố khác',
+      lines: [
+        { spk: 'A', name: '王一雪', zh: '同乐，下午开会我们用会议室的电脑还是自己的笔记本电脑？', py: 'Tónglè, xiàwǔ kāihuì wǒmen yòng huìyìshì de diànnǎo háishi zìjǐ de bǐjìběn diànnǎo?', vi: 'Đồng Lạc, chiều nay họp mình dùng máy tính phòng họp hay laptop của mình?' },
+        { spk: 'B', name: '杨同乐', zh: '都可以。不过我的电脑突然没声音了，重启也没用，看来我没办法解决这个问题。', py: 'Dōu kěyǐ. Búguò wǒ de diànnǎo tūrán méi shēngyīn le, chóngqǐ yě méi yòng, kànlái wǒ méi bànfǎ jiějué zhège wèntí.', vi: 'Đều được. Nhưng máy mình tự nhiên mất tiếng, khởi động lại cũng không ăn thua, xem ra mình không tự sửa được rồi.' },
+        { spk: 'A', name: '王一雪', zh: '别急，等会儿找技术部的同事帮忙看看吧，他特别靠谱。', py: 'Bié jí, děng huìr zhǎo jìshùbù de tóngshì bāngmáng kànkan ba, tā tèbié kàopǔ.', vi: 'Đừng lo, lát nữa nhờ đồng nghiệp bên kỹ thuật xem giúp, anh ấy đáng tin lắm.' },
+        { spk: 'B', name: '杨同乐', zh: '好呀！对了，听说公司想让你去上海工作，你愿意去吗？', py: 'Hǎo ya! Duìle, tīngshuō gōngsī xiǎng ràng nǐ qù Shànghǎi gōngzuò, nǐ yuànyì qù ma?', vi: 'Ừ! À đúng rồi, nghe nói công ty muốn điều cậu vào Thượng Hải làm, cậu có muốn đi không?' },
+        { spk: 'A', name: '王一雪', zh: '虽然那是个很好的机会，但对我来说，现在还不想离开丈夫和孩子。', py: 'Suīrán nà shì gè hěn hǎo de jīhuì, dàn duì wǒ láishuō, xiànzài hái bù xiǎng líkāi zhàngfu hé háizi.', vi: 'Tuy đó là cơ hội rất tốt, nhưng đối với mình mà nói, hiện tại vẫn chưa muốn rời xa chồng và con.' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'grammar',
+        q: 'Điền vào chỗ trống: “你打算今天回北京，______明天再回去？”',
+        opts: ['或者', '还是', '而且', '不过'],
+        ans: 1,
+        exp: 'Câu hỏi lựa chọn có dấu chấm hỏi (?) bắt buộc dùng “还是”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền vào chỗ trống: “我们坐地铁______骑自行车去都可以，离这儿不远。”',
+        opts: ['还是', '或者', '因为', '虽然'],
+        ans: 1,
+        exp: 'Câu trần thuật đưa ra hai khả năng lựa chọn đều được → dùng “或者”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A nói: “电梯又坏了，咱们在十二楼呢！” — B đáp câu nào hợp lý nhất?',
+        opts: [
+          '太好了，我们坐电梯上去吧。',
+          '看来我们只能走楼梯下去了。',
+          '没关系，我的笔记本电脑很便宜。',
+          '对不起，今天没有会议。'
+        ],
+        ans: 1,
+        exp: 'Thang máy hỏng ở tầng 12 nên phản hồi hợp lý nhất là “看来我们只能走楼梯下去了。” (Xem ra chúng mình đành đi cầu thang bộ xuống thôi).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc email công ty: “各位同事：因为王经理后天要去上海出差，原定周四下午的会议改为明天上午十点在三楼会议室举行。请大家提前准备材料。” — Cuộc họp được đổi sang khi nào?',
+        opts: [
+          'Chiều thứ năm.',
+          'Ngày kia tại Thượng Hải.',
+          '10 giờ sáng mai tại phòng họp tầng ba.',
+          'Bị hủy bỏ hoàn toàn.'
+        ],
+        ans: 2,
+        exp: 'Email ghi rõ: “改为明天上午十点在三楼会议室举行。”'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “请假” và “休假”: Câu nào dùng đúng?',
+        opts: [
+          '我明天肚子疼，想跟老师请一天假。',
+          '我明天肚子疼，想跟老师休一天假。',
+          '今年暑假我们全家准备请假去旅游。',
+          '他已经把电脑请假了。'
+        ],
+        ans: 0,
+        exp: '“请假” (từ ly hợp: 请一天假) là xin phép nghỉ (vì ốm, việc riêng); “休假” là nghỉ phép dài hạn/kỳ nghỉ hưởng lương (như nghỉ hè, nghỉ phép năm).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi đồng nghiệp khen bạn: “这个项目交给你太靠谱了！”, ý họ là gì?',
+        opts: [
+          'Bạn làm việc rất chậm chạp.',
+          'Giao dự án cho bạn cực kỳ đáng tin cậy và yên tâm.',
+          'Bạn hay làm việc riêng trong giờ.',
+          'Bạn sắp phải nhảy việc rồi.'
+        ],
+        ans: 1,
+        exp: '“靠谱” (reliable, dependable) là lời khen cực cao trong công việc lẫn đời sống.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu ĐÚNG cấu trúc “对……来说”:',
+        opts: [
+          '对年轻人来说，去大城市工作是很好的机会。',
+          '在年轻人来说，去大城市工作是很好的机会。',
+          '年轻人对来说，去大城市工作是很好的机会。',
+          '去大城市工作来说对年轻人是很好的机会。'
+        ],
+        ans: 0,
+        exp: 'Cấu trúc chuẩn là “对 + Đối tượng + 来说，……”'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “你的电脑没声音，试过重启了吗？” — B đáp: “试过了，还是不行！” — A nên khuyên gì tiếp?',
+        opts: [
+          '那看来得找技术部的同事帮忙解决了。',
+          '那你昨天为什么不去超市买西瓜？',
+          '太好了，我们可以一起看电影了。',
+          '你应该多喝热水，明天就不发烧了。'
+        ],
+        ans: 0,
+        exp: 'Khởi động lại vẫn không được thì lời khuyên logic nhất là “那看来得找技术部的同事帮忙解决了。”'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ nào điền phù hợp nhất: “我暂时不想______这个城市，因为我的家人都在这里。”',
+        opts: ['解决', '离开', '开会', '请假'],
+        ans: 1,
+        exp: '“离开这个城市” nghĩa là rời khỏi thành phố này.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn phỏng vấn: “对我来说，虽然大城市机会很多，但能每天陪着丈夫和孩子同样重要，所以我还是选择留在家乡工作。” — Vì sao cô ấy chọn ở lại quê hương?',
+        opts: [
+          'Vì quê hương có nhiều công ty lớn hơn.',
+          'Vì cô ấy thấy ở bên chồng con quan trọng ngang với cơ hội nghề nghiệp.',
+          'Vì cô ấy không tìm được việc ở thành phố lớn.',
+          'Vì cô ấy sắp nghỉ hưu.'
+        ],
+        ans: 1,
+        exp: 'Đoạn văn nói rõ: “能每天陪着丈夫和孩子同样重要，所以我还是选择留在家乡工作。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi đồng nghiệp bảo: “最近两个同事请假了，我这周天天都要______！”, từ nào phù hợp nhất?',
+        opts: ['摸鱼', '背锅', '加班', '划水'],
+        ans: 2,
+        exp: 'Đồng nghiệp nghỉ phép dẫn đến việc dồn lại, nên phải “加班” (tăng ca, làm thêm giờ).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sửa lỗi sai trong câu: “我不知道下午的会议用你的电脑或者用我的电脑。”',
+        opts: [
+          'Đổi “或者” thành “还是”',
+          'Đổi “用” thành “把”',
+          'Đổi “不知道” thành “不愿意”',
+          'Không có lỗi sai.'
+        ],
+        ans: 0,
+        exp: 'Sau động từ mang nghĩa nghi vấn “不知道”, phải dùng “还是” thay vì “或者”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ “声音” trong câu “声音太大了” và “电脑没声音了” có nghĩa là gì?',
+        opts: ['Ánh sáng', 'Âm thanh, tiếng động', 'Màn hình', 'Tốc độ'],
+        ans: 1,
+        exp: '“声音” có nghĩa là âm thanh, tiếng động hoặc giọng nói.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “你愿意接受这个去外地工作的机会吗？” — B đáp tự nhiên nhất:',
+        opts: [
+          '我觉得很好，但想先跟家人商量一下再决定。',
+          '我不喜欢那个会议室的电梯。',
+          '当然，明天后天都下雨。',
+          '对不起，我刚才没看到声音。'
+        ],
+        ans: 0,
+        exp: 'Trả lời cân nhắc chín chắn và tự nhiên nhất là: “我觉得很好，但想先跟家人商量一下再决定。” (Mình thấy rất tốt nhưng muốn bàn với gia đình trước rồi quyết định).'
+      }
+    ]
+  },
+  {
+    id: 12,
+    level: 'hsk3',
+    titleZh: '这个季节天气变化很快',
+    titleVi: 'Mùa này thời tiết thay đổi rất nhanh',
+    titleEn: 'The weather changes very fast this season',
+    pages: '117–126',
+    topic: 'Thời tiết thất thường, bốn mùa ở Bắc Kinh, mang ô khi ra ngoài và sự thay đổi của cảnh sắc quanh năm',
+    objectives: [
+      'Nắm vững 26 từ vựng trọng tâm về thời tiết, bốn mùa, cảnh sắc thiên nhiên và hoạt động ngoài trời',
+      'Sử dụng thành thạo cấu trúc lựa chọn song song “或者……，或者……”',
+      'Làm chủ bổ ngữ xu hướng mở rộng “……起来” biểu thị động tác bắt đầu hoặc trạng thái mới nảy sinh',
+      'Phân biệt và vận dụng phó từ phạm vi “就” nhấn mạnh số lượng ít hoặc trường hợp ngoại lệ'
+    ],
+    words: [
+      ['刚才', 'gāngcái', 'n.', 'Vừa nãy, lúc nãy', 'just now, a moment ago', '刚才还是大晴天呢，怎么突然刮风了？', 'Gāngcái háishi dà qíngtiān ne, zěnme tūrán guāfēng le?', 'Vừa nãy trời còn nắng to mà, sao tự nhiên lại nổi gió thế?'],
+      ['晴天', 'qíngtiān', 'n.', 'Trời nắng, ngày nắng ráo', 'sunny day, clear weather', '天气预报说周末两天都是晴天，适合去爬山。', 'Tiānqì yùbào shuō zhōumò liǎng tiān dōu shì qíngtiān, shìhé qù páshān.', 'Dự báo thời tiết bảo hai ngày cuối tuần đều nắng ráo, rất hợp đi leo núi.'],
+      ['刮风', 'guāfēng', 'v.o.', 'Nổi gió, có gió thổi', 'to blow (wind), to be windy', '秋天北京经常刮风，出门别忘了穿外套。', 'Qiūtiān Běijīng jīngcháng guāfēng, chūmén bié wàng le chuān wàitào.', 'Mùa thu Bắc Kinh hay nổi gió, ra ngoài đừng quên mặc áo khoác.'],
+      ['风', 'fēng', 'n.', 'Gió', 'wind', '今天的风真大，树叶被吹得到处都是。', 'Jīntiān de fēng zhēn dà, shùyè bèi chuī de dàochù dōu shì.', 'Gió hôm nay to thật, lá cây bị thổi bay khắp nơi.'],
+      ['新闻', 'xīnwén', 'n.', 'Tin tức, thời sự', 'news', '我早上看新闻说今天下午北京有雨。', 'Wǒ zǎoshang kàn xīnwén shuō jīntiān xiàwǔ Běijīng yǒu yǔ.', 'Sáng nay mình xem tin tức bảo chiều nay Bắc Kinh có mưa.'],
+      ['好像', 'hǎoxiàng', 'adv.', 'Hình như, có vẻ như', 'it seems, to look like', '外面的天越来越阴了，好像快要下雨了。', 'Wàimiàn de tiān yuèláiyuè yīn le, hǎoxiàng kuài yào xiàyǔ le.', 'Bên ngoài trời càng lúc càng âm u, hình như sắp mưa rồi.'],
+      ['雨', 'yǔ', 'n.', 'Mưa, nước mưa', 'rain', '雨已经下起来了，咱们先在这里等一会儿吧。', 'Yǔ yǐjīng xià qǐlái le, zánmen xiān zài zhèlǐ děng yíhuìr ba.', 'Mưa đã bắt đầu rơi rồi, chúng mình tạm đợi ở đây một lát nhé.'],
+      ['雨伞', 'yǔsǎn', 'n.', 'Cái ô, cây dù', 'umbrella', '我每天包里都放着雨伞，就今天没带！', 'Wǒ měitiān bāo lǐ dōu fàngzhe yǔsǎn, jiù jīntiān méi dài!', 'Ngày nào trong túi mình cũng để ô, đúng hôm nay lại không mang!'],
+      ['借', 'jiè', 'v.', 'Mượn; cho mượn', 'to borrow; to lend', '没关系，我车里有一把伞，可以借给你。', 'Méi guānxi, wǒ chē lǐ yǒu yì bǎ sǎn, kěyǐ jiè gěi nǐ.', 'Không sao đâu, trong xe cô có một chiếc ô, có thể cho em mượn.'],
+      ['伞', 'sǎn', 'n.', 'Ô, dù', 'umbrella', '下雨天出门一定要记得带一把伞。', 'Xiàyǔtiān chūmén yídìng yào jìde dài yì bǎ sǎn.', 'Ngày mưa ra ngoài nhất định phải nhớ mang theo một chiếc ô.'],
+      ['季节', 'jìjié', 'n.', 'Mùa', 'season', '这个季节天气变化很快，早晚温差特别大。', 'Zhège jìjié tiānqì biànhuà hěn kuài, zǎowǎn wēnchā tèbié dà.', 'Mùa này thời tiết thay đổi rất nhanh, chênh lệch nhiệt độ sáng tối rất lớn.'],
+      ['变化', 'biànhuà', 'v./n.', 'Thay đổi, biến hóa; sự thay đổi', 'to change; change', '这几年这座城市变化真大，我都快不认识了。', 'Zhè jǐ nián zhè zuò chéngshì biànhuà zhēn dà, wǒ dōu kuài bù rènshi le.', 'Mấy năm nay thành phố này thay đổi lớn thật, tôi suýt không nhận ra nữa.'],
+      ['变', 'biàn', 'v.', 'Thay đổi, biến đổi', 'to change, to turn', '天气变凉快了，大家晚上睡得舒服多了。', 'Tiānqì biàn liángkuai le, dàjiā wǎnshang shuì de shūfu duō le.', 'Thời tiết trở nên mát mẻ rồi, mọi người tối ngủ thoải mái hơn nhiều.'],
+      ['春天', 'chūntiān', 'n.', 'Mùa xuân', 'spring', '春天来了，公园里的花都开花了。', 'Chūntiān lái le, gōngyuán lǐ de huā dōu kāihuā le.', 'Mùa xuân đến rồi, hoa trong công viên đều nở hết rồi.'],
+      ['夏天', 'xiàtiān', 'n.', 'Mùa hè', 'summer', '北京的夏天白天比较热，但是晚上凉快一些。', 'Běijīng de xiàtiān báitiān bǐjiào rè, dànshì wǎnshang liángkuai yìxiē.', 'Mùa hè Bắc Kinh ban ngày khá nóng, nhưng buổi tối mát mẻ hơn một chút.'],
+      ['秋天', 'qiūtiān', 'n.', 'Mùa thu', 'autumn, fall', '北京最美的季节是秋天，天气不冷也不热。', 'Běijīng zuì měi de jìjié shì qiūtiān, tiānqì bù lěng yě bú rè.', 'Mùa đẹp nhất của Bắc Kinh là mùa thu, thời tiết không lạnh cũng không nóng.'],
+      ['冬天', 'dōngtiān', 'n.', 'Mùa đông', 'winter', '虽然冬天很冷，但是下雪的时候特别漂亮。', 'Suīrán dōngtiān hěn lěng, dànshì xiàxuě de shíhou tèbié piàoliang.', 'Tuy mùa đông rất lạnh nhưng lúc có tuyết rơi đẹp tuyệt vời.'],
+      ['凉快', 'liángkuai', 'adj.', 'Mát mẻ', 'cool (pleasantly)', '雨停了以后，空气又新鲜又凉快。', 'Yǔ tíng le yǐhòu, kōngqì yòu xīnxiān yòu liángkuai.', 'Sau khi mưa tạnh, không khí vừa trong lành vừa mát mẻ.'],
+      ['变成', 'biànchéng', 'v.', 'Biến thành, trở thành', 'to turn into, to become', '到了秋天，树叶都变成了红色和黄色。', 'Dào le qiūtiān, shùyè dōu biànchéng le hóngsè hé huángsè.', 'Đến mùa thu, lá cây đều biến thành màu đỏ và màu vàng.'],
+      ['树叶', 'shùyè', 'n.', 'Lá cây', 'tree leaf', '公园里的银杏树叶变黄了，拍照特别好看。', 'Gōngyuán lǐ de yínxìng shùyè biànhuáng le, pāizhào tèbié hǎokàn.', 'Lá ngân hạnh trong công viên chuyển vàng rồi, chụp ảnh đẹp cực kỳ.'],
+      ['公园', 'gōngyuán', 'n.', 'Công viên', 'park', '周末天气好的时候，我们喜欢去公园划船。', 'Zhōumò tiānqì hǎo de shíhou, wǒmen xǐhuan qù gōngyuán huáchuán.', 'Cuối tuần trời đẹp bọn mình thích ra công viên chèo thuyền.'],
+      ['船', 'chuán', 'n.', 'Thuyền, tàu thủy', 'boat, ship', '湖面上有很多小船，风景漂亮极了。', 'Húmiàn shàng yǒu hěn duō xiǎochuán, fēngjǐng piàoliang jí le.', 'Trên mặt hồ có rất nhiều thuyền nhỏ, phong cảnh đẹp tuyệt vời.'],
+      ['街', 'jiē', 'n.', 'Phố, đường phố', 'street', '下班以后这条街上的人就多起来了。', 'Xiàbān yǐhòu zhè tiáo jiē shàng de rén jiù duō qǐlái le.', 'Sau giờ tan tầm người trên con phố này bắt đầu đông lên rồi.'],
+      ['地方', 'dìfang', 'n.', 'Nơi, chỗ, địa điểm', 'place, location', '北京有很多好玩的地方，你一定要多逛逛。', 'Běijīng yǒu hěn duō hǎowán de dìfang, nǐ yídìng yào duō guàngguang.', 'Bắc Kinh có rất nhiều nơi thú vị, cậu nhất định phải dạo chơi nhiều nhé.'],
+      ['开花', 'kāihuā', 'v.o.', 'Nở hoa', 'to bloom, to blossom', '每年四月，公园里的桃花都会开花。', 'Měinián sì yuè, gōngyuán lǐ de táohuā dōu huì kāihuā.', 'Tháng tư hằng năm, hoa đào trong công viên đều sẽ nở.'],
+      ['关注', 'guānzhù', 'v.', 'Quan tâm, chú ý, theo dõi', 'to follow, to pay attention to', '我每天早上都会关注一下天气预报。', 'Wǒ měitiān zǎoshang dōu huì guānzhù yíxià tiānqì yùbào.', 'Sáng nào mình cũng theo dõi dự báo thời tiết một chút.']
+    ],
+    levelUpWords: [
+      ['天气预报', 'tiānqì yùbào', 'n.', 'Dự báo thời tiết', 'weather forecast', '出门之前最好看一眼天气预报，别忘了带伞。', 'Chūmén zhīqián zuìhǎo kàn yì yǎn tiānqì yùbào, bié wàng le dài sǎn.', 'Trước khi ra ngoài tốt nhất xem qua dự báo thời tiết, đừng quên mang ô.', 'Cụm từ cố định dùng hàng ngày khi mở app thời tiết trên điện thoại.'],
+      ['温差', 'wēnchā', 'n.', 'Chênh lệch nhiệt độ', 'temperature difference', '秋天早晚温差大，记得多带一件外套。', 'Qiūtiān zǎowǎn wēnchā dà, jìde duō dài yí jiàn wàitào.', 'Mùa thu sáng tối chênh lệch nhiệt độ lớn, nhớ mang thêm một cái áo khoác.', 'Rất hay gặp trong bản tin thời tiết và lời dặn của người bản xứ.'],
+      ['骤降', 'zhòujiàng', 'v.', 'Giảm đột ngột (nhiệt độ)', 'to plummet, to drop sharply', '受冷空气影响，明天全国大部分地区气温骤降。', 'Shòu lěng kōngqì yǐngxiǎng, míngtiān quán guó dà bùfen dìqū qìwēn zhòujiàng.', 'Do ảnh hưởng không khí lạnh, ngày mai nhiệt độ đa số vùng cả nước giảm đột ngột.', 'Từ vựng thời sự HSK 4 rất hay đi cùng “气温骤降”.'],
+      ['闷热', 'mēnrè', 'adj.', 'Oi bức, ngột ngạt nóng', 'sultry, muggy', '下雨前的下午特别闷热，让人不太舒服。', 'Xiàyǔ qián de xiàwǔ tèbié mēnrè, ràng rén bú tài shūfu.', 'Buổi chiều trước khi mưa cực kỳ oi bức, khiến người ta khó chịu.', 'Miêu tả chính xác kiểu nóng ẩm trước cơn giông (nâng cấp từ 热).'],
+      ['多云', 'duōyún', 'n./adj.', 'Nhiều mây', 'cloudy, partly cloudy', '今天多云转晴，非常适合出门拍照。', 'Jīntiān duōyún zhuǎn qíng, fēicháng shìhé chūmén pāizhào.', 'Hôm nay nhiều mây chuyển nắng, cực kỳ hợp ra ngoài chụp ảnh.', 'Từ điển hình trên app thời tiết (晴/多云/阴/小雨/阵雨).'],
+      ['打卡', 'dǎkǎ', 'v.o.', 'Check-in, ghé chụp ảnh', 'to check in at a popular spot', '秋天的北京太美了，好多游客去公园打卡拍照。', 'Qiūtiān de Běijīng tài měi le, hǎo duō yóukè qù gōngyuán dǎkǎ pāizhào.', 'Bắc Kinh mùa thu đẹp quá, bao nhiêu du khách tới công viên check-in chụp ảnh.', 'Khẩu ngữ cực phổ biến của giới trẻ Trung Quốc (cũng dùng cho chấm công).'],
+      ['换季', 'huànjì', 'v.o.', 'Giao mùa, chuyển mùa', 'change of seasons', '换季的时候最容易感冒，要多喝水注意保暖。', 'Huànjì de shíhou zuì róngyì gǎnmào, yào duō hē shuǐ zhùyì bǎonuǎn.', 'Lúc giao mùa dễ bị cảm nhất, nhớ uống nhiều nước giữ ấm nhé.', 'Rất hay dùng cùng “换季打折” (giảm giá đổi mùa) hoặc “换季感冒”.'],
+      ['阵雨', 'zhènyǔ', 'n.', 'Mưa rào (chợt đến chợt tạnh)', 'rain shower', '这个季节经常下阵雨，雨来得快停得也快。', 'Zhège jìjié jīngcháng xià zhènyǔ, yǔ lái de kuài tíng de yě kuài.', 'Mùa này hay có mưa rào, mưa đến nhanh mà tạnh cũng nhanh.', 'Từ chính xác hơn “下雨” khi nói về cơn mưa bất chợt mùa hè/thu.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu lựa chọn song song “或者……，或者……”',
+        titleEn: '1. Parallel Choice “或者……，或者……”',
+        formula: '或者 + Mệnh đề/Phương án A，或者 + Mệnh đề/Phương án B',
+        desc: 'Khi muốn liệt kê hai (hoặc nhiều) khả năng xảy ra hoặc hai phương án hành động trong câu trần thuật, người Trung Quốc lặp lại “或者” ở đầu mỗi vế để câu nói rõ ràng, có nhịp điệu hơn (“Hoặc là A, hoặc là B”).',
+        descEn: 'Repeats “或者” before each option to present two or more possibilities clearly in a statement: “either A or B”.',
+        tip: 'Khác với tiếng Việt chỉ cần “hoặc”, tiếng Trung lặp lại “或者……，或者……” nghe sẽ rất bản xứ khi bàn kế hoạch với bạn bè!',
+        examples: [
+          ['或者明天去，或者后天去，我到时候给你打电话。', 'Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ dào shíhou gěi nǐ dǎ diànhuà.', 'Hoặc là mai đi, hoặc là ngày kia đi, đến lúc đó mình gọi cho cậu.'],
+          ['天气不好，咱们或者在家看电影，或者去商场逛街。', 'Tiānqì bù hǎo, zánmen huòzhě zài jiā kàn diànyǐng, huòzhě qù shāngchǎng guàngjiē.', 'Thời tiết xấu, bọn mình hoặc ở nhà xem phim, hoặc ra trung tâm thương mại dạo phố.'],
+          ['出门或者带雨伞，或者穿雨衣，别淋雨感冒了。', 'Chūmén huòzhě dài yǔsǎn, huòzhě chuān yǔyī, bié lín yǔ gǎnmào le.', 'Ra ngoài hoặc mang ô, hoặc mặc áo mưa, đừng để ướt mưa bị cảm nhé.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt tự nhiên nhất cho ý “Cuối tuần hoặc đi công viên chèo thuyền, hoặc ở nhà nghỉ ngơi.”',
+            opts: [
+              '周末还是去公园划船，还是在家休息。',
+              '周末或者去公园划船，或者在家休息。',
+              '周末因为去公园划船，所以在家里休息。',
+              '周末虽然去公园划船，但是在家休息。'
+            ],
+            ans: 1,
+            exp: 'Câu trần thuật đưa ra hai phương án chọn một → dùng “或者……，或者……”.'
+          },
+          {
+            q: 'Điền cặp từ phù hợp: “这件衣服______明天寄出，______后天寄出。”',
+            opts: ['不但……而且……', '虽然……但是……', '或者……或者……', '为了……就……'],
+            ans: 2,
+            exp: 'Nêu hai mốc thời gian khả dĩ (mai hoặc ngày kia) → “或者……，或者……”.'
+          },
+          {
+            q: 'Câu nào dùng “或者……，或者……” SAI?',
+            opts: [
+              '你今天下午或者去图书馆，或者回宿舍复习。',
+              '咱们或者吃火锅，或者吃烤肉，你选一个。',
+              '你今天或者去北京，或者去上海？',
+              '天气冷了，或者穿大衣，或者穿羽绒服。'
+            ],
+            ans: 2,
+            exp: 'Câu hỏi lựa chọn (dấu ?) phải dùng “还是”, KHÔNG dùng “或者”.'
+          }
+        ]
+      },
+      {
+        title: '2. Bổ ngữ xu hướng mở rộng “……起来”',
+        titleEn: '2. Extended Directional Complement “……起来” (Inchoative)',
+        formula: 'V + 起来 (bắt đầu hành động)  |  V + 起 + Tân ngữ + 来  |  Adj + 起来 (bước vào trạng thái mới)',
+        desc: 'Ngoài nghĩa hướng lên trên (站起来), “起来” trong HSK 3 có nghĩa mở rộng cực hay: đặt sau động từ để biểu thị hành động bắt đầu tiến hành và tiếp diễn (下起雨来了、刮起风来了); đặt sau tính từ để biểu thị trạng thái mới bắt đầu nảy sinh (热起来了、忙起来了). Chú ý: khi động từ có tân ngữ, tân ngữ PHẢI kẹp vào giữa “起” và “来”!',
+        descEn: 'Marks the start and continuation of an action or new state. When an object is present, it must sit between “起” and “来” (e.g. 下起雨来).',
+        tip: '❌ Sai: 突然下起来雨了。 / 街上刮起来风了。\n✅ Đúng: 突然下起雨来了。 / 街上刮起风来了。\nNhớ quy tắc kẹp giữa: “V + 起 + O + 来 + 了”!',
+        examples: [
+          ['刚才还是晴天，怎么突然刮起风来了？', 'Gāngcái háishi qíngtiān, zěnme tūrán guā qǐ fēng lái le?', 'Vừa nãy còn nắng mà, sao tự nhiên lại nổi gió lên thế?'],
+          ['最近天气慢慢热起来了，街上的裙子也多起来了。', 'Zuìjìn tiānqì mànmàn rè qǐlái le, jiē shàng de qúnzi yě duō qǐlái le.', 'Dạo này trời bắt đầu nóng dần lên rồi, váy ngoài phố cũng nhiều lên rồi.'],
+          ['听了这个好消息，大家都高兴地笑起来了。', 'Tīng le zhège hǎo xiāoxi, dàjiā dōu gāoxìng de xiào qǐlái le.', 'Nghe tin vui này, mọi người đều vui vẻ bật cười.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu đúng vị trí tân ngữ với “起来”:',
+            opts: [
+              '天突然下起来雨了。',
+              '天突然下起雨来了。',
+              '天突然下雨起来了。',
+              '天突然起来下雨了。'
+            ],
+            ans: 1,
+            exp: 'Khi có tân ngữ (雨), phải kẹp giữa “起” và “来”: “下起雨来了”.'
+          },
+          {
+            q: 'Điền vào chỗ trống: “九月以后，北京的天气开始凉快______了。”',
+            opts: ['下去', '起来', '过来', '出来'],
+            ans: 1,
+            exp: 'Tính từ + “起来” biểu thị trạng thái mới bắt đầu xuất hiện và tiếp tục (“bắt đầu mát mẻ lên”).'
+          },
+          {
+            q: '“大家听了这个笑话，都笑起来了。” câu này nhấn mạnh điều gì?',
+            opts: [
+              'Mọi người đang nhìn lên trên.',
+              'Mọi người bắt đầu bật cười.',
+              'Mọi người không cười nữa.',
+              'Mọi người cười xong rồi.'
+            ],
+            ans: 1,
+            exp: '“笑起来了” biểu thị hành động cười bắt đầu nảy sinh.'
+          }
+        ]
+      },
+      {
+        title: '3. Phó từ phạm vi “就” (chỉ có, đúng mỗi)',
+        titleEn: '3. Scope Adverb “就” (Only / Solely)',
+        formula: '就 + Danh từ / Số từ (lượng ít)  |  就 + Trường hợp ngoại lệ',
+        desc: 'Ngoài nghĩa chỉ thời gian sớm/hành động liền kề, trong HSK 3 “就” còn đóng vai trò phó từ phạm vi đứng trước danh từ/đại từ/mốc thời gian để nhấn mạnh số lượng ít (“chỉ có...”) hoặc trường hợp duy nhất/ngoại lệ (“đúng mỗi hôm nay...”, “chỉ có mỗi tôi...”).',
+        descEn: 'Emphasizes a small quantity or a unique exception, similar to “only” or “just this one”.',
+        tip: 'Câu kinh điển của bài 12:\n“我每天书包里都放着雨伞，就今天没带！” (Ngày nào cũng mang ô, DUY CHỈ hôm nay không mang!) — nghe cực kỳ tự nhiên và có cảm xúc!',
+        examples: [
+          ['大家考得都很好，就我没考好。', 'Dàjiā kǎo de dōu hěn hǎo, jiù wǒ méi kǎo hǎo.', 'Mọi người đều thi tốt, mỗi mình tôi thi không tốt.'],
+          ['我每天包里都放着伞，就今天没带。', 'Wǒ měitiān bāo lǐ dōu fàngzhe sǎn, jiù jīntiān méi dài.', 'Ngày nào trong túi tôi cũng để ô, đúng hôm nay lại không mang.'],
+          ['这个月就下了一次雨，空气有点儿干。', 'Zhège yuè jiù xià le yí cì yǔ, kōngqì yǒudiǎnr gān.', 'Tháng này chỉ mưa có đúng một lần, không khí hơi khô.']
+        ],
+        drills: [
+          {
+            q: 'Trong câu “全班二十个人，就小王没来参加比赛”, từ “就” mang nghĩa gì?',
+            opts: [
+              'Nhanh chóng, lập tức',
+              'Nhấn mạnh trường hợp ngoại lệ duy nhất (“chỉ mỗi Tiểu Vương”)',
+              'Biểu thị điều kiện tất yếu',
+              'So sánh hơn kém'
+            ],
+            ans: 1,
+            exp: '“就” đứng trước chủ thể “小王” nhấn mạnh duy chỉ có Tiểu Vương là không đến.'
+          },
+          {
+            q: 'Chọn câu diễn đạt tự nhiên nhất cho ý “Chiều nay chỉ còn lại đúng một chiếc ô.”',
+            opts: [
+              '就剩下一把雨伞了。',
+              '剩下一把就雨伞了。',
+              '一把雨伞就剩下了。',
+              '雨伞就剩下了。'
+            ],
+            ans: 0,
+            exp: 'Phó từ “就” đứng trước động từ/cụm số lượng nhấn mạnh ít: “就剩下一把雨伞了。”'
+          },
+          {
+            q: 'Câu nào dùng phó từ phạm vi “就” ĐÚNG?',
+            opts: [
+              '我每天都带伞，就今天没带。',
+              '我每天就都带伞，今天没带。',
+              '我每天都带就伞，今天没带。',
+              '我每天都带伞，今天没就带。'
+            ],
+            ans: 0,
+            exp: '“就” phải đứng ngay trước đối tượng ngoại lệ muốn nhấn mạnh (“就今天”).'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['刚才还是晴天呢，怎么突然刮起风来了？', 'Gāngcái háishi qíngtiān ne, zěnme tūrán guā qǐ fēng lái le?', 'Vừa nãy trời còn nắng mà, sao tự nhiên lại nổi gió lên thế?', 'It was sunny just a moment ago—why did the wind suddenly start blowing?', 'Nhìn ra cửa sổ khi thời tiết trở gió', ['刚才', '晴天', '刮风'], 'V + 起 + O + 来'],
+      ['我每天书包里都放着雨伞，就今天没带！', 'Wǒ měitiān shūbāo lǐ dōu fàngzhe yǔsǎn, jiù jīntiān méi dài!', 'Ngày nào trong cặp tôi cũng để ô, đúng hôm nay lại không mang!', 'I keep an umbrella in my bag every day—only today I forgot it!', 'Đứng trú mưa dưới mái hiên trường', ['雨伞'], '就 + ngoại lệ'],
+      ['这个季节天气变化很快，早晚温差大，出门记得带件外套。', 'Zhège jìjié tiānqì biànhuà hěn kuài, zǎowǎn wēnchā dà, chūmén jìde dài jiàn wàitào.', 'Mùa này thời tiết thay đổi rất nhanh, sáng tối chênh nhiệt độ lớn, ra ngoài nhớ mang áo khoác.', 'The weather changes fast this season with big day-night swings; remember a jacket when going out.', 'Dặn người yêu/bạn thân trước khi ra đường', ['季节', '变化', '温差'], 'chỉ điểm ngữ cảnh'],
+      ['好像新闻里说今天下午有阵雨，咱们先看一眼天气预报吧。', 'Hǎoxiàng xīnwén lǐ shuō jīntiān xiàwǔ yǒu zhènyǔ, zánmen xiān kàn yì yǎn tiānqì yùbào ba.', 'Hình như trong tin tức bảo chiều nay có mưa rào, mình xem qua dự báo thời tiết trước đi.', 'It seems the news said there will be showers this afternoon; let us check the weather forecast first.', 'Chuẩn bị kế hoạch đi chơi cuối tuần', ['好像', '新闻', '阵雨', '天气预报'], '好像……'],
+      ['雨停了以后，天气变凉快了，空气也新鲜起来了。', 'Yǔ tíng le yǐhòu, tiānqì biàn liángkuai le, kōngqì yě xīnxiān qǐlái le.', 'Sau khi mưa tạnh, trời trở nên mát mẻ hơn, không khí cũng trong lành lên rồi.', 'After the rain stopped, it turned cooler and the air became fresh.', 'Đi dạo công viên sau cơn mưa chiều', ['变', '凉快'], 'Adj + 起来了'],
+      ['北京最美的季节是秋天，树叶都变成了红色和黄色。', 'Běijīng zuì měi de jìjié shì qiūtiān, shùyè dōu biànchéng le hóngsè hé huángsè.', 'Mùa đẹp nhất ở Bắc Kinh là mùa thu, lá cây đều biến thành màu đỏ và màu vàng.', 'Autumn is the prettiest season in Beijing, when the leaves all turn red and yellow.', 'Giới thiệu bốn mùa ở Bắc Kinh', ['季节', '秋天', '树叶', '变成'], '变成 + 颜色'],
+      ['周末我们或者去公园划船，或者去老街拍照打卡。', 'Zhōumò wǒmen huòzhě qù gōngyuán huáchuán, huòzhě qù lǎojiē pāizhào dǎkǎ.', 'Cuối tuần bọn mình hoặc ra công viên chèo thuyền, hoặc qua phố cổ check-in chụp ảnh.', 'This weekend we can either go boating in the park or take photos along the old street.', 'Lên kèo đi chơi trên WeChat', ['公园', '船', '街', '打卡'], '或者……，或者……'],
+      ['没关系，我车里有一把伞，可以借给你先用。', 'Méi guānxi, wǒ chē lǐ yǒu yì bǎ sǎn, kěyǐ jiè gěi nǐ xiān yòng.', 'Không sao đâu, trong xe cô có một chiếc ô, có thể cho em mượn dùng trước.', 'No worries—I have an umbrella in my car that I can lend you for now.', 'Cho đồng nghiệp/học trò mượn ô trời mưa', ['伞', '借'], '借给 + 人']
+    ],
+    dialogue: {
+      scene: 'Gặp mưa bất chợt sau giờ học và trò chuyện về mùa đẹp nhất ở Bắc Kinh',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '王老师，刚才还是晴天呢，怎么突然刮起风、下起雨来了？', py: 'Wáng lǎoshī, gāngcái háishi qíngtiān ne, zěnme tūrán guā qǐ fēng, xià qǐ yǔ lái le?', vi: 'Cô Vương ơi, vừa nãy còn nắng mà, sao tự nhiên lại nổi gió rồi đổ mưa thế ạ?' },
+        { spk: 'B', name: '王一飞', zh: '这个季节天气变化很快，好像早上新闻里就说下午有雨。', py: 'Zhège jìjié tiānqì biànhuà hěn kuài, hǎoxiàng zǎoshang xīnwén lǐ jiù shuō xiàwǔ yǒu yǔ.', vi: 'Mùa này thời tiết thay đổi nhanh lắm, hình như bản tin sáng nay đã nói chiều có mưa rồi.' },
+        { spk: 'A', name: '白家月', zh: '真倒霉，我每天包里都放着雨伞，就今天没带！', py: 'Zhēn dǎoméi, wǒ měitiān bāo lǐ dōu fàngzhe yǔsǎn, jiù jīntiān méi dài!', vi: 'Xui quá đi, ngày nào trong túi em cũng để ô, đúng hôm nay lại không mang!' },
+        { spk: 'B', name: '王一飞', zh: '别急，我车里有一把伞可以借给你，你明天再还给我吧。', py: 'Bié jí, wǒ chē lǐ yǒu yì bǎ sǎn kěyǐ jiè gěi nǐ, nǐ míngtiān zài huán gěi wǒ ba.', vi: 'Đừng lo, trong xe cô có một cái ô cho em mượn, ngày mai em trả lại cô nhé.' },
+        { spk: 'A', name: '白家月', zh: '谢谢老师！对了，北京的四个季节中，您最喜欢哪个？', py: 'Xièxie lǎoshī! Duìle, Běijīng de sì gè jìjié zhōng, nín zuì xǐhuan nǎge?', vi: 'Em cảm ơn cô! À cô ơi, trong bốn mùa ở Bắc Kinh cô thích mùa nào nhất ạ?' },
+        { spk: 'B', name: '王一飞', zh: '我最喜欢秋天，不冷也不热，公园里的树叶都变成了红色和黄色，漂亮极了！', py: 'Wǒ zuì xǐhuan qiūtiān, bù lěng yě bú rè, gōngyuán lǐ de shùyè dōu biànchéng le hóngsè hé huángsè, piàoliang jí le!', vi: 'Cô thích mùa thu nhất, không lạnh cũng không nóng, lá cây trong công viên đều chuyển đỏ và vàng, đẹp tuyệt vời!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'grammar',
+        q: 'Chọn câu đúng ngữ pháp với bổ ngữ “起来”:',
+        opts: [
+          '天越来越黑，突然下起来大雨了。',
+          '天越来越黑，突然下起大雨来了。',
+          '天越来越黑，突然大雨下起来了。',
+          '天越来越黑，突然起来下大雨了。'
+        ],
+        ans: 1,
+        exp: 'Tân ngữ “大雨” bắt buộc đặt giữa “起” và “来”: “下起大雨来了。”'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “刚才” và “刚刚”: Câu nào dùng ĐÚNG “刚才”?',
+        opts: [
+          '他刚才还是晴天，现在就下雨了。',
+          '我刚才喝了一杯热茶。',
+          '刚才我已经吃过饭。',
+          '他刚才下班，马上到。'
+        ],
+        ans: 1,
+        exp: '“刚才” là danh từ chỉ thời gian (vừa nãy), có thể làm chủ ngữ hoặc trạng ngữ bình thường: “我刚才喝了一杯热茶。” Câu A sai chủ ngữ “他” với “晴天”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A nói: “糟糕，外面下雨了，我忘了带雨伞！” — B đáp tự nhiên nhất:',
+        opts: [
+          '没关系，我这里有把伞，先借给你吧。',
+          '今天风太大了，我去睡觉了。',
+          '这个季节天气很凉快。',
+          '新闻里说昨天没有雨。'
+        ],
+        ans: 0,
+        exp: 'Phản hồi lịch sự, nhiệt tình nhất là cho bạn mượn ô: “没关系，我这里有把伞，先借给你吧。”'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền vào chỗ trống: “大家今天都穿了外套，______我忘了穿，冷死了！”',
+        opts: ['或者', '就', '再', '还'],
+        ans: 1,
+        exp: 'Phó từ phạm vi “就” nhấn mạnh trường hợp ngoại lệ duy nhất: “就我忘了穿” (mỗi mình tôi quên mặc).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc bản tin thời tiết: “今天下午北京多云转阵雨，早晚温差很大。明天天气晴朗，最高气温22度，非常适合去公园赏秋拍照。” — Ngày mai thời tiết Bắc Kinh thế nào?',
+        opts: [
+          'Cả ngày mưa to kèm gió lớn.',
+          'Trời nắng đẹp, cao nhất 22 độ, rất hợp đi công viên chụp ảnh mùa thu.',
+          'Tuyết rơi dày đặc, lạnh âm độ.',
+          'Nhiều mây, nóng bức ngột ngạt.'
+        ],
+        ans: 1,
+        exp: 'Bản tin ghi rõ: “明天天气晴朗，最高气温22度，非常适合去公园赏秋拍照。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Từ nào mô tả chính xác cảm giác nóng ẩm, khó chịu ngay trước một cơn mưa rào mùa hè?',
+        opts: ['凉快', '闷热', '新鲜', '晴朗'],
+        ans: 1,
+        exp: '“闷热” nghĩa là oi bức, nóng ẩm ngột ngạt.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu dùng “或者……，或者……” ĐÚNG:',
+        opts: [
+          '周末咱们或者去划船，或者去爬山。',
+          '周末咱们或者去划船，还是去爬山？',
+          '周末咱们或者去划船，或者去爬山？',
+          '你或者喜欢夏天，或者喜欢冬天？'
+        ],
+        ans: 0,
+        exp: '“或者……，或者……” chỉ dùng trong câu trần thuật (dấu chấm). Câu hỏi phải dùng “还是”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Điền lượng từ đúng cho cái ô và cơn gió: “我借给你一______伞，外面刮起大______了！”',
+        opts: ['把、风', '个、雨', '张、风', '条、云'],
+        ans: 0,
+        exp: 'Lượng từ của ô (伞/雨伞) là “把” (一把伞); “刮起大风” nghĩa là nổi gió to.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “北京的冬天和夏天，你更喜欢哪个？” — B đáp tự nhiên nhất:',
+        opts: [
+          '我都不太喜欢，我最喜欢秋天，不冷不热特别凉快。',
+          '因为我今天没带雨伞。',
+          '刚才还是晴天呢。',
+          '公园里的船很贵。'
+        ],
+        ans: 0,
+        exp: 'Đáp lại câu hỏi lựa chọn hai mùa rất tự nhiên bằng cách nêu mùa mình thích nhất kèm lý do thời tiết.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc bài viết du lịch: “春天的公园里百花齐放，湖面上的小船多起来了；到了秋天，银杏树叶变成金黄色，很多年轻人来这里打卡拍照。” — Mùa thu ở công viên có gì nổi bật?',
+        opts: [
+          'Lá ngân hạnh chuyển vàng, nhiều bạn trẻ tới check-in chụp ảnh.',
+          'Hoa đào nở khắp công viên.',
+          'Mọi người đóng cửa ở nhà vì quá lạnh.',
+          'Công viên đóng cửa sửa chữa.'
+        ],
+        ans: 0,
+        exp: 'Bài viết ghi rõ: “到了秋天，银杏树叶变成金黄色，很多年轻人来这里打卡拍照。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Mẹ dặn con khi trời sang thu: “最近早晚______很大，出门别忘了带件外套！” — Điền từ gì?',
+        opts: ['雨伞', '温差', '打卡', '新闻'],
+        ans: 1,
+        exp: '“早晚温差很大” nghĩa là chênh lệch nhiệt độ sáng và tối rất lớn.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “借” (mượn vs cho mượn): Câu “我把雨伞借给你” nghĩa là gì?',
+        opts: [
+          'Tôi mượn ô của bạn.',
+          'Tôi cho bạn mượn ô của tôi.',
+          'Bạn trả ô cho tôi.',
+          'Tôi làm mất ô của bạn.'
+        ],
+        ans: 1,
+        exp: '“借给 + Người” là CHO người đó mượn; “向/跟 + Người + 借” là MƯỢN từ người đó.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt ĐÚNG ý “Dạo này trời bắt đầu nóng lên rồi.”',
+        opts: [
+          '最近天气热起来了。',
+          '最近天气热下去了。',
+          '最近天气热过来了。',
+          '最近天气起来热了。'
+        ],
+        ans: 0,
+        exp: 'Tính từ + “起来了” biểu thị trạng thái mới bắt đầu nảy sinh: “热起来了”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Trước khi ra ngoài ăn tối, A hỏi: “我们是今晚去还是明天晚上去？” — B đáp câu nào hợp lý?',
+        opts: [
+          '或者今晚，或者明天晚上，我都行，看你时间。',
+          '今晚下雨，就昨天没带伞。',
+          '公园里的树叶变黄了。',
+          '刚才新闻里没说怎么走。'
+        ],
+        ans: 0,
+        exp: 'Dùng “或者……，或者……” để trả lời câu hỏi lựa chọn một cách linh hoạt, lịch sự: “Tối nay hoặc tối mai đều được, tùy thời gian của cậu.”'
+      }
+    ]
   }
 ];

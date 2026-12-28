@@ -1384,5 +1384,1091 @@ window.BAOBEI_SHARDS['hsk3_p3'] = [
         exp: '“那段时间” (khoảng thời gian đó — dùng 段 cho quãng thời gian hoặc quãng đường); “一条小河” (một con sông nhỏ — dùng 条 cho sông, đường, cá).'
       }
     ]
+  },
+
+  // =======================================================================
+  // LESSON 16: 我听说有的熊猫出国了
+  // =======================================================================
+  {
+    id: 16,
+    level: 'hsk3',
+    titleZh: '我听说有的熊猫出国了',
+    titleVi: 'Con nghe nói có những chú gấu trúc đã ra nước ngoài',
+    titleEn: 'I heard some pandas have gone abroad',
+    pages: '145–153',
+    topic: 'Động vật hoang dã, gấu trúc lớn (quốc bảo Trung Quốc), tham quan sở thú và chăm sóc thú cưng',
+    objectives: [
+      'Nắm vững 26 từ vựng chuẩn giáo trình về động vật, gấu trúc lớn, sở thú và miêu tả ngoại hình – thói quen',
+      'Sử dụng thành thạo cấu trúc song song “一会儿……，一会儿……” chỉ sự thay đổi luân phiên trong thời gian ngắn',
+      'Làm chủ giới từ dẫn chủ đề “关于” và cụm chuyển ý “一般来说”',
+      'Diễn đạt chính xác câu so sánh chênh lệch “A 比 B + 多/少/早/晚 + V + Số lượng”'
+    ],
+    words: [
+      ['脏', 'zāng', 'adj.', 'Bẩn, dơ bẩn', 'dirty; filthy', '小狗在草地上跑来跑去，把爪子弄得特别脏。', 'Xiǎogǒu zài cǎodì shàng pǎo lái pǎo qù, bǎ zhuǎzi nòng de tèbié zāng.', 'Chú chó nhỏ chạy đi chạy lại trên bãi cỏ làm móng chân bẩn ơi là bẩn.'],
+      ['可爱', 'kě\'ài', 'adj.', 'Đáng yêu, dễ thương', 'cute; adorable; lovely', '这只小猫一会儿爬到沙发上，一会儿跳下来，可爱极了！', 'Zhè zhī xiǎomāo yíhuìr pá dào shāfā shàng, yíhuìr tiào xiàlái, kě\'ài jíle!', 'Chú mèo con này lúc thì trèo lên sofa, lúc thì nhảy xuống, đáng yêu cực kỳ!'],
+      ['一会儿', 'yíhuìr', 'adv./n.', 'Một lát, chốc lát; lúc thì...', 'a little while; in a moment', '你先坐下来休息一会儿，我们马上就出发。', 'Nǐ xiān zuò xiàlái xiūxi yíhuìr, wǒmen mǎshàng jiù chūfā.', 'Cậu cứ ngồi xuống nghỉ một lát đi, chúng mình sắp xuất phát ngay rồi.'],
+      ['脚', 'jiǎo', 'n.', 'Chân, bàn chân', 'foot; feet', '今天在动物园走了一整天，我的脚酸得不行。', 'Jīntiān zài dòngwùyuán zǒu le yì zhěng tiān, wǒ de jiǎo suān de bùxíng.', 'Hôm nay đi bộ cả ngày ở sở thú, chân tôi mỏi nhừ không chịu nổi.'],
+      ['照顾', 'zhàogù', 'v./n.', 'Chăm sóc, trông nom', 'take care of; look after', '动物园的工作人员每天都把大熊猫照顾得很好。', 'Dòngwùyuán de gōngzuò rényuán měitiān dōu bǎ dàxióngmāo zhàogù de hěn hǎo.', 'Nhân viên sở thú ngày nào cũng chăm sóc gấu trúc lớn rất chu đáo.'],
+      ['好像', 'hǎoxiàng', 'adv./v.', 'Hình như, dường như, giống như', 'seem; be like; appear', '外面天阴下来了，好像一会儿就要下雨了。', 'Wàimiàn tiān yīn xiàlái le, hǎoxiàng yíhuìr jiù yào xiàyǔ le.', 'Bên ngoài trời kéo mây rồi, hình như sắp mưa tới nơi.'],
+      ['认得', 'rènde', 'v.', 'Nhận ra, quen mặt, biết mặt', 'recognize; know', '过了三年没见，你竟然还认得我！', 'Guò le sān nián méi jiàn, nǐ jìngrán hái rènde wǒ!', 'Ba năm không gặp mà cậu vẫn còn nhận ra tớ à!'],
+      ['周末', 'zhōumò', 'n.', 'Cuối tuần', 'weekend', '这个周末你有没有空儿？我想约你去看大熊猫。', 'Zhège zhōumò nǐ yǒu méiyǒu kòngr? Wǒ xiǎng yuē nǐ qù kàn dàxióngmāo.', 'Cuối tuần này cậu có rảnh không? Tớ muốn rủ cậu đi xem gấu trúc lớn.'],
+      ['动物园', 'dòngwùyuán', 'n.', 'Vườn bách thú, sở thú', 'zoo', '爸爸答应我考试结束后带我去北京动物园玩儿。', 'Bàba dāying wǒ kǎoshì jiéshù hòu dài wǒ qù Běijīng dòngwùyuán wánr.', 'Bố hứa thi xong sẽ đưa tôi đi vườn thú Bắc Kinh chơi.'],
+      ['动物', 'dòngwù', 'n.', 'Động vật', 'animal', '我们要学会爱护大自然里的各种野生动物。', 'Wǒmen yào xuéhuì àihù dàzìrán lǐ de gèzhǒng yěshēng dòngwù.', 'Chúng ta phải học cách yêu thương và bảo vệ các loài động vật hoang dã trong tự nhiên.'],
+      ['大熊猫', 'dàxióngmāo', 'n.', 'Gấu trúc lớn', 'giant panda', '大熊猫黑白相间，胖乎乎的，全世界的人都喜欢它。', 'Dàxióngmāo hēibái xiāngjiàn, pànghūhū de, quán shìjiè de rén dōu xǐhuan tā.', 'Gấu trúc lớn có bộ lông đen trắng xen kẽ, béo múp míp, cả thế giới ai cũng yêu thích.'],
+      ['奇怪', 'qíguài', 'adj.', 'Kỳ lạ, lạ lùng', 'strange; weird; surprising', '大熊猫这个名字真奇怪，它其实跟熊更像。', 'Dàxióngmāo zhège míngzi zhēn qíguài, tā qíshí gēn xióng gèng xiàng.', 'Tên gọi gấu trúc lớn nghe thật lạ, thực ra nó giống gấu hơn.'],
+      ['其实', 'qíshí', 'adv.', 'Thực ra, kỳ thực', 'actually; in fact', '其实大熊猫也能吃肉，只是它们对肉不感兴趣。', 'Qíshí dàxióngmāo yě néng chī ròu, zhǐshì tāmen duì ròu bù gǎn xìngqù.', 'Thực ra gấu trúc lớn cũng ăn được thịt, chỉ là chúng không hứng thú với thịt thôi.'],
+      ['竹子', 'zhúzi', 'n.', 'Cây tre, trúc', 'bamboo', '饲养员每天早上都要准备新鲜的竹子喂熊猫。', 'Sìyǎngyuán měitiān zǎoshang dōu yào zhǔnbèi xīnxiān de zhúzi wèi xióngmāo.', 'Người nuôi dưỡng sáng nào cũng phải chuẩn bị trúc tươi để cho gấu trúc ăn.'],
+      ['国宝', 'guóbǎo', 'n.', 'Quốc bảo (báu vật quốc gia)', 'national treasure', '大熊猫是中国的国宝，深受各国朋友的喜爱。', 'Dàxióngmāo shì Zhōngguó de guóbǎo, shēnshòu gèguó péngyou de xǐ\'ài.', 'Gấu trúc lớn là quốc bảo của Trung Quốc, được bạn bè khắp nơi vô cùng yêu mến.'],
+      ['全', 'quán', 'adj./adv.', 'Toàn bộ, tất cả, hoàn toàn', 'whole; all; entire', '全班同学都很期待下周的秋游活动。', 'Quán bān tóngxué dōu hěn qīdài xià zhōu de qiūyóu huódòng.', 'Cả lớp đều rất mong chờ chuyến dã ngoại mùa thu tuần sau.'],
+      ['野生', 'yěshēng', 'adj.', 'Hoang dã', 'wild; living in the wild', '全世界只有中国四川等地能看到野生大熊猫。', 'Quán shìjiè zhǐyǒu Zhōngguó Sìchuān děng dì néng kàndào yěshēng dàxióngmāo.', 'Trên toàn thế giới chỉ có những nơi như Tứ Xuyên (Trung Quốc) mới thấy được gấu trúc lớn hoang dã.'],
+      ['关于', 'guānyú', 'prep.', 'Về (chủ đề, vấn đề)', 'about; regarding; concerning', '关于大熊猫出国的故事，我查到了很多有趣的资料。', 'Guānyú dàxióngmāo chūguó de gùshi, wǒ chádào le hěn duō yǒuqù de zīliào.', 'Về câu chuyện gấu trúc lớn ra nước ngoài, tôi đã tra được rất nhiều tư liệu thú vị.'],
+      ['饱', 'bǎo', 'adj.', 'No bụng, no', 'full (from eating)', '我吃得太饱了，今晚肯定吃不下甜点了。', 'Wǒ chī de tài bǎo le, jīnwǎn kěndìng chī bú xià tiándiǎn le.', 'Tôi ăn no quá rồi, tối nay chắc chắn không ăn nổi món tráng miệng nữa đâu.'],
+      ['张', 'zhāng', 'm./v.', 'Lượng từ (giấy, ảnh, bàn, miệng); mở (miệng)', 'measure word for flat objects; open (mouth)', '请大家张开嘴，跟着老师一起读这个生词。', 'Qǐng dàjiā zhāngkāi zuǐ, gēnzhe lǎoshī yìqǐ dú zhège shēngcí.', 'Mời mọi người há miệng ra, đọc từ mới này cùng cô nhé.'],
+      ['嘴', 'zuǐ', 'n.', 'Miệng, mồm', 'mouth', '那只小熊猫张着嘴坐在地上，好像还没吃饱呢。', 'Nà zhī xiǎo xióngmāo zhāngzhe zuǐ zuò zài dìshang, hǎoxiàng hái méi chībǎo ne.', 'Chú gấu trúc con kia há miệng ngồi trên đất, hình như vẫn chưa ăn no.'],
+      ['身边', 'shēnbiān', 'n.', 'Bên cạnh mình', 'by one\'s side; around oneself', '有家人在身边陪伴，无论去哪里我都觉得安心。', 'Yǒu jiārén zài shēnbiān péibàn, wúlùn qù nǎlǐ wǒ dōu juéde ānxīn.', 'Có người thân ở bên cạnh đồng hành, dù đi đâu tôi cũng thấy yên tâm.'],
+      ['半天', 'bàntiān', 'n.', 'Nửa ngày; một lúc lâu', 'half a day; a long time', '他在熊猫馆门口等了半天，终于拍到了清楚的照片。', 'Tā zài xióngmāoguǎn ménkǒu děng le bàntiān, zhōngyú pāidào le qīngchu de zhàopiàn.', 'Cậu ấy đợi ở cổng nhà gấu trúc cả buổi trời, cuối cùng cũng chụp được tấm ảnh rõ nét.'],
+      ['脸', 'liǎn', 'n.', 'Khuôn mặt, mặt', 'face', '小姑娘高兴得脸上一直挂着甜甜的笑容。', 'Xiǎo gūniang gāoxìng de liǎn shàng yìzhí guàzhe tiántián de xiàoróng.', 'Cô bé vui đến mức trên khuôn mặt luôn nở nụ cười ngọt ngào.'],
+      ['大人', 'dàren', 'n.', 'Người lớn, người trưởng thành', 'adult; grown-up', '不管是大人还是孩子，看见大熊猫都会忍不住笑起来。', 'Bùguǎn shì dàren háishi háizi, kànjiàn dàxióngmāo dōu huì rěnbuzhù xiào qǐlái.', 'Dù là người lớn hay trẻ con, nhìn thấy gấu trúc lớn đều không nhịn được cười.'],
+      ['喜爱', 'xǐ\'ài', 'v./adj.', 'Yêu thích, mến mộ', 'love; be fond of; favor', '这部关于动物的纪录片受到了观众们的热烈喜爱。', 'Zhè bù guānyú dòngwù de jìlùpiàn shòudào le guānzhòngmen de rèliè xǐ\'ài.', 'Bộ phim tài liệu về động vật này nhận được sự yêu mến nồng nhiệt của khán giả.']
+    ],
+    levelUpWords: [
+      ['吸猫', 'xī māo', 'v.', 'Cưng nựng mèo, hít hà mèo (từ lóng giới trẻ)', 'dote on / sniff cats (slang)', '加班回来吸吸猫，一天的烦恼全都没了。', 'Jiābān huílái xīxī māo, yì tiān de fánnǎo quán dōu méi le.', 'Tăng ca về được vuốt ve cưng nựng mèo một lúc là bao nhiêu phiền muộn tan biến hết.', 'Cụm từ cực hot trên mạng xã hội Trung Quốc, mở rộng từ sở thích nuôi thú cưng; tương tự có “吸狗” hoặc “云吸熊猫” (ngắm gấu trúc online).'],
+      ['铲屎官', 'chǎnshǐguān', 'n.', '“Con sen” (cách gọi hài hước người nuôi thú cưng)', 'pet owner (humorous slang)', '当个合格的铲屎官可不容易，每天得按时喂饭。', 'Dāng gè hégé de chǎnshǐguān kě bù róngyì, měitiān děi ànshí wèifàn.', 'Làm một “con sen” đạt chuẩn chẳng dễ chút nào, ngày nào cũng phải cho ăn đúng giờ.', 'Người trẻ Trung Quốc hầu như đều tự gọi mình là 铲屎官 thay vì câu sách vở “养宠物的人”.'],
+      ['呆萌', 'dāiméng', 'adj.', 'Ngơ ngác mà đáng yêu, ngây ngô dễ thương', 'adorably goofy; cute and dorky', '熊猫打滚儿的样子又呆萌又治愈！', 'Xióngmāo dǎgǔnr de yàngzi yòu dāiméng yòu zhìyù!', 'Bộ dạng gấu trúc lăn lộn vừa ngây ngô đáng yêu vừa chữa lành tâm hồn!', 'Nâng cấp tự nhiên cho từ “可爱” khi muốn khen thú cưng, trẻ con hoặc biểu cảm hài hước.'],
+      ['圈粉', 'quān fěn', 'v.', 'Hút fan, khiến người khác mê mẩn', 'win over fans; attract followers', '花花靠着慢吞吞的性格在全网圈粉无数。', 'Huāhuā kàozhe màntūntūn de xìnggé zài quán wǎng quān fěn wúshù.', 'Gấu trúc Hoa Hoa nhờ tính cách chậm rãi mà hút vô số fan khắp cõi mạng.', 'Nói về người nổi tiếng, video hay thậm chí là gấu trúc vườn thú chiếm được cảm tình của đông đảo người xem.'],
+      ['治愈', 'zhìyù', 'v./adj.', 'Chữa lành (cảm xúc, tinh thần)', 'healing; comforting', '看小动物安静睡觉的视频特别治愈。', 'Kàn xiǎo dòngwù ānjìng shuìjiào de shìpín tèbié zhìyù.', 'Xem video động vật nhỏ ngủ ngoan thấy rất được chữa lành.', 'Từ vựng đời sống tần suất cao khi nói về du lịch thiên nhiên, thú cưng hoặc âm nhạc thư giãn.'],
+      ['饲养员', 'sìyǎngyuán', 'n.', 'Nhân viên nuôi dưỡng động vật (trong sở thú)', 'zookeeper; animal keeper', '大熊猫一听到饲养员叫名字，就晃晃悠悠走过来。', 'Dàxióngmāo yì tīngdào sìyǎngyuán jiào míngzi, jiù huànghuàngyōuyōu zǒu guòlái.', 'Gấu trúc lớn hễ nghe nhân viên nuôi dưỡng gọi tên là lạch bạch đi tới.', 'Từ chuẩn xác hơn cụm dài “动物园照顾动物的人”, rất hay gặp trong tin tức và HSK 4.'],
+      ['保护区', 'bǎohùqū', 'n.', 'Khu bảo tồn thiên nhiên', 'nature reserve; sanctuary', '四川卧龙自然保护区是著名的大熊猫家园。', 'Sìchuān Wòlóng zìrán bǎohùqū shì zhùmíng de dàxióngmāo jiāyuán.', 'Khu bảo tồn thiên nhiên Ngọa Long ở Tứ Xuyên là ngôi nhà nổi tiếng của gấu trúc lớn.', 'Cụm từ cầu nối HSK 4 khi thảo luận về môi trường sinh thái và động vật quý hiếm.'],
+      ['预约', 'yùyuē', 'v./n.', 'Đặt lịch trước, đăng ký trước', 'book in advance; reserve', '周末去熊猫基地必须提前在手机上预约门票。', 'Zhōumò qù xióngmāo jīdì bìxū tíqián zài shǒujī shàng yùyuē ménpiào.', 'Cuối tuần đi căn cứ gấu trúc bắt buộc phải đặt vé trước trên điện thoại.', 'Kỹ năng sinh tồn thực tế tại Trung Quốc: hầu hết vườn thú và bảo tàng lớn đều yêu cầu quét mã đặt trước (扫码预约).'],
+      ['凑热闹', 'còu rènao', 'v.', 'Góp vui, chen vào chỗ đông vui', 'join in the fun; follow the crowd', '假日里熊猫馆挤满了游客，大家都是来凑热闹的。', 'Jiàrì lǐ xióngmāoguǎn jǐmǎn le yóukè, dàjiā dōu shì lái còu rènao de.', 'Ngày lễ nhà gấu trúc chật kín du khách, ai nấy đều tới xem náo nhiệt góp vui.', 'Thành ngữ khẩu ngữ siêu tự nhiên khi nói về đám đông tại điểm du lịch hoặc sự kiện hot.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu song song “一会儿……，一会儿……”',
+        titleEn: '1. Alternating actions/states with “一会儿……，一会儿……”',
+        formula: 'S + 一会儿 + V1/Adj1，一会儿 + V2/Adj2',
+        desc: 'Dùng để diễn tả hai hành động hoặc trạng thái thay đổi luân phiên, lặp đi lặp lại trong một khoảng thời gian ngắn — dịch là “lúc thì..., lúc thì...”. Chủ ngữ nếu giống nhau thường đặt ở đầu câu; nếu khác nhau thì đặt ngay trước mỗi “一会儿”.',
+        descEn: 'Used to describe two actions or states alternating rapidly within a short period ("now... now... / sometimes... sometimes...").',
+        tip: '⚠️ Đừng nhầm với “一边……，一边……”! “一边” là hai việc làm CÙNG LÚC (vừa ăn vừa nói chuyện), còn “一会儿” là hai việc/trạng thái THAY ĐỔI LUÂN PHIÊN (lúc cười lúc khóc, lúc nóng lúc lạnh).',
+        examples: [
+          ['最近北京天气变化很快，一会儿冷，一会儿热。', 'Zuìjìn Běijīng tiānqì biànhuà hěn kuài, yíhuìr lěng, yíhuìr rè.', 'Dạo này thời tiết Bắc Kinh thay đổi nhanh lắm, lúc thì lạnh, lúc thì nóng.'],
+          ['这只大熊猫一会儿爬上树，一会儿又躺下来睡觉。', 'Zhè zhī dàxióngmāo yíhuìr pá shàng shù, yíhuìr yòu tǎng xiàlái shuìjiào.', 'Chú gấu trúc này lúc thì trèo lên cây, lúc lại nằm xuống ngủ.'],
+          ['他学习的时候一会儿看手机，一会儿想喝奶茶，很不认真。', 'Tā xuéxí de shíhou yíhuìr kàn shǒujī, yíhuìr xiǎng hē nǎichá, hěn bú rènzhēn.', 'Lúc học cậu ấy cứ lúc thì xem điện thoại, lúc lại đòi uống trà sữa, chẳng tập trung gì cả.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cấu trúc đúng điền vào chỗ trống: “外面的小孩子________跑到东边，________跑到西边，精力真旺盛！”',
+            opts: ['一边 / 一边', '只有 / 才', '一会儿 / 一会儿', '因为 / 所以'],
+            ans: 2,
+            exp: 'Không thể chạy sang phía Đông và phía Tây cùng một lúc nên phải dùng “一会儿……，一会儿……” (lúc thì..., lúc thì...).'
+          },
+          {
+            q: 'Câu nào dưới đây dùng ĐÚNG “一会儿……，一会儿……”?',
+            opts: [
+              '她喜欢一会儿听音乐，一会儿写作业。',
+              '夏天的天气一会儿下大雨，一会儿出太阳。',
+              '请你坐在那里等一会儿，一会儿吧。',
+              '明天我们一会儿去北京，一会儿去上海。'
+            ],
+            ans: 1,
+            exp: 'Trời mùa hè lúc mưa to lúc nắng gắt là sự thay đổi trạng thái điển hình trong thời gian ngắn. Câu A (vừa nghe nhạc vừa làm bài) nên dùng 一边……一边……; câu C lặp sai; câu D khoảng thời gian quá dài/không phù hợp.'
+          },
+          {
+            q: 'Sắp xếp các từ sau thành câu hoàn chỉnh: “一会儿 / 他 / 站起来 / 坐下 / 又”',
+            opts: [
+              '他一会儿站起来，一会儿又坐下。',
+              '他站起来一会儿，坐下一会儿又。',
+              '一会儿他站起来，又坐下一会儿。',
+              '他又一会儿坐下，站起来一会儿。'
+            ],
+            ans: 0,
+            exp: 'Chủ ngữ “他” đứng đầu câu, sau đó là cặp “一会儿 V1，一会儿又 V2” cực kỳ tự nhiên.'
+          }
+        ]
+      },
+      {
+        title: '2. Giới từ dẫn chủ đề “关于” & Cụm “一般来说”',
+        titleEn: '2. Topic preposition “关于” & “一般来说”',
+        formula: '关于 + Danh từ/Cụm từ，S + V / 一般来说，...',
+        desc: '“关于” (về, liên quan đến) dùng để giới thiệu phạm vi hoặc chủ đề cần nói đến; cụm “关于 + O” có thể đứng đầu câu làm trạng ngữ (thường có dấu phẩy) hoặc làm định ngữ trước “的 + N”. “一般来说” (nhìn chung, thông thường) dùng để nêu nhận định khái quát hoặc quy luật phổ biến.',
+        descEn: '“关于” introduces the topic or subject matter; “一般来说” means "generally speaking / normally".',
+        tip: '💡 Mẹo phân biệt nhanh: “关于” hay đứng trước danh từ/câu như “关于这个问题” (có thể đứng trước chủ ngữ), còn “对于” nhấn mạnh đối tượng chịu thái độ/ảnh hưởng (“对于孩子来说”).',
+        examples: [
+          ['关于大熊猫为什么黑白相间，科学家有不同的研究。', 'Guānyú dàxióngmāo wèishénme hēibái xiāngjiàn, kēxuéjiā yǒu bùtóng de yánjiū.', 'Về việc vì sao gấu trúc lớn có màu đen trắng, các nhà khoa học có nhiều nghiên cứu khác nhau.'],
+          ['这是一本关于中国传统文化的入门书。', 'Zhè shì yì běn guānyú Zhōngguó chuántǒng wénhuà de rùmén shū.', 'Đây là một cuốn sách nhập môn về văn hóa truyền thống Trung Quốc.'],
+          ['一般来说，大熊猫每天除了睡觉就是吃竹子。', 'Yìbān láishuō, dàxióngmāo měitiān chúle shuìjiào jiùshì chī zhúzi.', 'Thông thường, gấu trúc lớn mỗi ngày ngoài ngủ ra thì chỉ có ăn trúc.']
+        ],
+        drills: [
+          {
+            q: 'Chọn vị trí ĐÚNG của “关于” trong câu: “我想买一本________中国历史________书。”',
+            opts: ['对 / 的', '关于 / 的', '把 / 的', '向 / 了'],
+            ans: 1,
+            exp: 'Khi làm định ngữ chỉ chủ đề của sách, báo, phim ảnh ta dùng cấu trúc “关于 + Chủ đề + 的 + N” (一本关于中国历史的书).'
+          },
+          {
+            q: 'Hoàn thành câu với “一般来说”: “________，北方冬天比南方冷得多。”',
+            opts: ['关于', '其实', '一般来说', '一会儿'],
+            ans: 2,
+            exp: '“北方冬天比南方冷得多” là một nhận định phổ biến/quy luật chung, nên đặt “一般来说” ở đầu câu là chuẩn nhất.'
+          },
+          {
+            q: 'Chọn câu có lỗi SAI về ngữ pháp:',
+            opts: [
+              '关于这件事，我们以后再慢慢讨论吧。',
+              '一般来说，周末动物园的游客比平时多。',
+              '我写了一篇关于保护野生动物的文章。',
+              '他关于竹子每天都要吃很多。'
+            ],
+            ans: 3,
+            exp: 'Câu D sai cấu trúc vì “关于” không thể dùng để thay thế động từ hay tân ngữ trực tiếp kiểu “关于竹子每天吃”. Phải nói: “关于竹子，大熊猫每天都要吃很多” hoặc bỏ “关于”.'
+          }
+        ]
+      },
+      {
+        title: '3. Câu so sánh chênh lệch “A 比 B + 多/少/早/晚 + V + Số lượng”',
+        titleEn: '3. Quantified comparison “A 比 B + 多/少/早/晚 + V + Quantity”',
+        formula: 'A 比 B + 多/少/早/晚 + V + Số lượng cụ thể',
+        desc: 'Khi muốn nhấn mạnh sự hơn kém CỤ THỂ về thời điểm hoặc số lượng thực hiện động tác (sớm hơn 1 tiếng, ăn nhiều hơn 2 bát, ngủ ít hơn 30 phút), ta đặt “多/少/早/晚” NGAY TRƯỚC động từ và đặt con số chênh lệch ở SAU động từ.',
+        descEn: 'To specify an exact difference in timing or quantity of an action, place 多/少/早/晚 before the verb and the quantity after.',
+        tip: '❌ Sai: 冬天比夏天早一个小时关门。 → ✅ Đúng: 冬天比夏天早关门一个小时。 (Nhớ: 早/晚/多/少 + Động từ + Con số chênh lệch!)',
+        examples: [
+          ['冬天动物园比夏天早关门一个小时。', 'Dōngtiān dòngwùyuán bǐ xiàtiān zǎo guānmén yì xiǎoshí.', 'Mùa đông vườn thú đóng cửa sớm hơn mùa hè một tiếng đồng hồ.'],
+          ['他每天比我多睡半个小时，所以精神特别好。', 'Tā měitiān bǐ wǒ duō shuì bàn gè xiǎoshí, suǒyǐ jīngshén tèbié hǎo.', 'Cậu ấy mỗi ngày ngủ nhiều hơn tôi nửa tiếng nên tinh thần rất tốt.'],
+          ['我今天比昨天少花了一百块钱。', 'Wǒ jīntiān bǐ zuótiān shǎo huā le yìbǎi kuài qián.', 'Hôm nay tôi tiêu ít hơn hôm qua một trăm tệ.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt ĐÚNG nghĩa “Hôm nay cậu ấy đến sớm hơn tôi 15 phút”:',
+            opts: [
+              '他今天比我早来十五分钟。',
+              '他今天比我来早了十五分钟他。',
+              '他今天比我十五分钟早来。',
+              '他今天早比我来十五分钟。'
+            ],
+            ans: 0,
+            exp: 'Theo công thức “A 比 B + 早/晚 + V + Số lượng”, ta có “他今天比我早来十五分钟”.'
+          },
+          {
+            q: 'Điền từ thích hợp: “为了减肥，我现在每天比以前________吃一碗米饭。”',
+            opts: ['晚', '少', '早', '快'],
+            ans: 1,
+            exp: 'Ngữ cảnh muốn giảm cân (减肥) nên ăn ít hơn trước 1 bát cơm: “少吃一碗米饭”.'
+          },
+          {
+            q: 'Dịch sang tiếng Trung chuẩn ngữ pháp: “Bố tôi về nhà muộn hơn mẹ tôi nửa tiếng.”',
+            opts: [
+              '我爸爸比我妈妈半个小时晚回家。',
+              '我爸爸晚回家比我妈妈半个小时。',
+              '我爸爸比我妈妈晚回家半个小时。',
+              '我爸爸比我妈妈回家半个小时晚。'
+            ],
+            ans: 2,
+            exp: 'Cấu trúc chuẩn: A (我爸爸) + 比 + B (我妈妈) + 晚 (muộn) + 回家 (động từ) + 半个小时 (số lượng).'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['周末有空儿的话，咱们早点儿预约门票去动物园看大熊猫吧！', 'Zhōumò yǒukòngr dehuà, zánmen zǎodiǎnr yùyuē ménpiào qù dòngwùyuán kàn dàxióngmāo ba!', 'Cuối tuần nếu rảnh thì chúng mình đặt vé sớm đi sở thú ngắm gấu trúc lớn nhé!', 'If you\'re free this weekend, let\'s book tickets early and go to the zoo to see the giant pandas!', 'Nhắn WeChat rủ bạn cuối tuần đi chơi', ['周末', '预约', '动物园', '大熊猫'], '……的话'],
+      ['这只小熊猫一会儿啃竹子，一会儿翻跟头，真是又呆萌又治愈！', 'Zhè zhī xiǎo xióngmāo yíhuìr kěn zhúzi, yíhuìr fān gēntou, zhēn shì yòu dāiméng yòu zhìyù!', 'Chú gấu trúc con này lúc thì gặm trúc, lúc thì nhào lộn, đúng là vừa ngơ ngác đáng yêu vừa chữa lành!', 'This little panda chews bamboo one minute and tumbles the next—so goofy and healing!', 'Quay video ngắn đăng mạng xã hội khi ở vườn thú', ['一会儿', '竹子', '呆萌', '治愈'], '一会儿……，一会儿……'],
+      ['关于大熊猫为什么能出国当“和平大使”，其实背后有不少有趣的故事。', 'Guānyú dàxióngmāo wèishénme néng chūguó dāng “hépíng dàshǐ”, qíshí bèihòu yǒu bùshǎo yǒuqù de gùshi.', 'Về lý do vì sao gấu trúc lớn được ra nước ngoài làm “đại sứ hòa bình”, thực ra đằng sau có khá nhiều câu chuyện thú vị.', 'Regarding why giant pandas go abroad as "peace ambassadors," there are actually many interesting stories behind it.', 'Chia sẻ kiến thức văn hóa với bạn bè', ['关于', '大熊猫', '其实'], '关于 + Chủ đề'],
+      ['一般来说，冬天动物园比夏天早关门一个小时，大家别去太晚了。', 'Yìbān láishuō, dōngtiān dòngwùyuán bǐ xiàtiān zǎo guānmén yì xiǎoshí, dàjiā bié qù tài wǎn le.', 'Thông thường mùa đông vườn thú đóng cửa sớm hơn mùa hè một tiếng, mọi người đừng đi muộn quá nhé.', 'Generally speaking, the zoo closes an hour earlier in winter than in summer, so don\'t go too late.', 'Nhắc lịch trình cho nhóm bạn trước khi đi', ['动物园', '一般'], '一般来说 & A比B早V+数量'],
+      ['它吃饱了就坐在那儿张着嘴发呆，好像还在等饲养员给它加餐呢。', 'Tā chībǎo le jiù zuò zài nàr zhāngzhe zuǐ fādāi, hǎoxiàng hái zài děng sìyǎngyuán gěi tā jiācān ne.', 'Nó ăn no rồi cứ ngồi đực ra há miệng ở đó, hình như vẫn đang chờ nhân viên nuôi dưỡng cho ăn thêm.', 'After eating its fill, it sits there with its mouth open daydreaming, as if waiting for the keeper to give it seconds.', 'Bình luận vui khi đứng xem gấu trúc ăn', ['饱', '张', '嘴', '好像', '饲养员'], 'V + 着 + V'],
+      ['在公园里等了半天，小狗把脚都跑脏了，回家得好好给它洗洗。', 'Zài gōngyuán lǐ děng le bàntiān, xiǎogǒu bǎ jiǎo dōu pǎo zāng le, huíjiā děi hǎohāo gěi tā xǐxi.', 'Chờ ở công viên cả buổi trời, cún con chạy bẩn cả chân rồi, về nhà phải tắm rửa cho nó cẩn thận mới được.', 'After waiting in the park for ages, the puppy got its paws all dirty—I\'ll have to give it a good wash at home.', 'Trò chuyện đời thường về việc nuôi thú cưng', ['半天', '脚', '脏'], 'Câu chữ 把'],
+      ['有家人在身边照顾着，不管大人还是孩子都会觉得特别幸福。', 'Yǒu jiārén zài shēnbiān zhàogùzhe, bùguǎn dàren háishi háizi dōu huì juéde tèbié xìngfú.', 'Có người thân ở bên cạnh chăm sóc, dù là người lớn hay trẻ con đều sẽ cảm thấy rất hạnh phúc.', 'With family by your side taking care of you, both adults and children feel especially happy.', 'Tâm sự tình cảm gia đình ấm áp', ['身边', '照顾', '大人'], '不管……还是……'],
+      ['作为中国的国宝，大熊猫靠着圆圆的脸蛋在全世界圈粉无数！', 'Zuòwéi Zhōngguó de guóbǎo, dàxióngmāo kàozhe yuányuán de liǎndàn zài quán shìjiè quān fěn wúshù!', 'Là quốc bảo của Trung Quốc, gấu trúc lớn nhờ khuôn mặt tròn xoe mà hút vô số người hâm mộ trên toàn thế giới!', 'As China\'s national treasure, giant pandas win over countless fans worldwide with their round faces!', 'Giới thiệu về gấu trúc lớn với khách du lịch', ['国宝', '大熊猫', '全', '脸', '圈粉'], '作为……']
+    ],
+    dialogue: {
+      scene: 'Tham quan nhà Gấu trúc tại Vườn thú Bắc Kinh',
+      lines: [
+        { spk: 'A', name: '刘小明', zh: '妈妈，你看那只大熊猫！一会儿爬上树，一会儿又躺下来打滚儿，太可爱了！', py: 'Māma, nǐ kàn nà zhī dàxióngmāo! Yíhuìr pá shàng shù, yíhuìr yòu tǎng xiàlái dǎgǔnr, tài kě\'ài le!', vi: 'Mẹ ơi, mẹ nhìn chú gấu trúc kia kìa! Lúc thì trèo lên cây, lúc lại nằm xuống lăn lộn, đáng yêu quá!' },
+        { spk: 'B', name: '王一雪', zh: '是啊，它圆圆的脸真是又呆萌又治愈。你看它嘴还张着，好像没吃饱呢。', py: 'Shì a, tā yuányuán de liǎn zhēn shì yòu dāiméng yòu zhìyù. Nǐ kàn tā zuǐ hái zhāngzhe, hǎoxiàng méi chībǎo ne.', vi: 'Đúng vậy, khuôn mặt tròn xoe của nó vừa ngơ ngác đáng yêu vừa chữa lành. Con nhìn miệng nó còn há kìa, hình như chưa ăn no.' },
+        { spk: 'A', name: '刘小明', zh: '妈妈，大熊猫不是喜欢吃竹子吗？它到底跟猫有关系还是跟熊有关系？', py: 'Māma, dàxióngmāo bú shì xǐhuan chī zhúzi ma? Tā dàodǐ gēn māo yǒu guānxi háishi gēn xióng yǒu guānxi?', vi: 'Mẹ ơi, chẳng phải gấu trúc thích ăn trúc sao? Rốt cuộc nó có họ hàng với mèo hay với gấu ạ?' },
+        { spk: 'B', name: '王一雪', zh: '其实它也可以吃肉，只是对肉不感兴趣。关于大熊猫出国当“和平大使”的故事，你是不是也很想听？', py: 'Qíshí tā yě kěyǐ chī ròu, zhǐshì duì ròu bù gǎn xìngqù. Guānyú dàxióngmāo chūguó dāng “hépíng dàshǐ” de gùshi, nǐ shì bú shì yě hěn xiǎng tīng?', vi: 'Thực ra nó cũng ăn được thịt, chỉ là không hứng thú thôi. Về câu chuyện gấu trúc ra nước ngoài làm “đại sứ hòa bình”, con cũng rất muốn nghe phải không?' },
+        { spk: 'A', name: '刘小明', zh: '想听！那我们今天是不是得早点儿回家？', py: 'Xiǎng tīng! Nà wǒmen jīntiān shì bú shì děi zǎodiǎnr huíjiā?', vi: 'Con muốn nghe ạ! Vậy hôm nay nhà mình có phải về sớm một chút không?' },
+        { spk: 'B', name: '王一雪', zh: '对，一般来说冬天动物园比夏天早关门一个小时。我们再站一会儿拍张照片就走吧！', py: 'Duì, yìbān láishuō dōngtiān dòngwùyuán bǐ xiàtiān zǎo guānmén yì xiǎoshí. Wǒmen zài zhàn yíhuìr pāi zhāng zhàopiàn jiù zǒu ba!', vi: 'Đúng rồi, thông thường mùa đông vườn thú đóng cửa sớm hơn mùa hè một tiếng. Mình đứng thêm một lát chụp tấm ảnh rồi về nhé!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'Tại nhà gấu trúc, A nói: “周末去动物园看大熊猫，人肯定多得不得了！” — B sẽ đáp câu nào tự nhiên nhất?',
+        opts: [
+          '对呀，最好提前在手机上预约门票，早点儿出发！',
+          '没关系，我每天比昨天少吃一碗竹子。',
+          '我刚刚把动物园放进冰箱里了。',
+          '关于这个问题，我的脚不脏。'
+        ],
+        ans: 0,
+        exp: 'Đề xuất đặt vé trước trên điện thoại (提前预约门票) và xuất phát sớm là phản hồi hợp lý và sát thực tế nhất ở Trung Quốc.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn lượng từ đúng: “我在动物园拍了一________关于大熊猫的有趣照片，它正________开嘴吃竹子呢。”',
+        opts: ['本 / 放', '张 / 张', '条 / 开', '块 / 关'],
+        ans: 1,
+        exp: 'Chữ “张” vừa là lượng từ cho ảnh/giấy (一张照片), vừa là động từ mở miệng (张开嘴). Đây là điểm bẫy từ đa nghĩa rất hay gặp!'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu ĐÚNG ngữ pháp:',
+        opts: [
+          '姐姐每天比我早半个小时起床。',
+          '姐姐每天比我起床早了半个小时她。',
+          '姐姐每天比我早起床半个小时。',
+          '姐姐每天早比我起床半个小时。'
+        ],
+        ans: 2,
+        exp: 'Theo cấu trúc “A 比 B + 早/晚/多/少 + V + Số lượng”, câu C “姐姐每天比我早起床半个小时” là chuẩn xác nhất.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn tin nhắn WeChat: “刚看到通知，明天起动物园冬天比夏天早关门一小时，下午四点半就停止入园了。咱们上午九点半集合吧！” — Họ hẹn tập trung lúc mấy giờ?',
+        opts: ['4 giờ rưỡi chiều', '8 giờ sáng', '10 giờ trưa', '9 giờ rưỡi sáng'],
+        ans: 3,
+        exp: 'Trong tin nhắn ghi rõ “咱们上午九点半集合吧！” (9 giờ rưỡi sáng), còn 4 giờ rưỡi chiều là giờ ngừng cho khách vào cổng.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trong tiếng Trung khẩu ngữ, khi một người tự nhận mình là “铲屎官” nghĩa là:',
+        opts: [
+          'Họ đang nuôi thú cưng (như chó hoặc mèo) ở nhà',
+          'Họ làm nhân viên thu vé ở cổng vườn thú',
+          'Họ là chuyên gia nghiên cứu về cây trúc',
+          'Họ không thích bất kỳ loại động vật nào'
+        ],
+        ans: 0,
+        exp: '“铲屎官” (quan dọn phân) là cách gọi hài hước, thân thương của giới trẻ Trung Quốc dành cho người nuôi thú cưng (“con sen”).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “其实” và “关于”: Điền vào chỗ trống “________，大熊猫并不是只吃竹子，它只是对肉不感兴趣。”',
+        opts: ['关于', '其实', '身边', '半天'],
+        ans: 1,
+        exp: 'Câu này giải thích sự thật trái ngược với suy nghĩ thông thường → dùng phó từ “其实” (thực ra).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Tìm câu SAI khi dùng “一会儿……，一会儿……”:',
+        opts: [
+          '天气真怪，一会儿刮风，一会儿又出太阳。',
+          '小宝宝一会儿笑，一会儿哭，真让人头疼。',
+          '他一边吃饭，一会儿又看电视。',
+          '小猫一会儿跳上桌子，一会儿钻进纸箱子。'
+        ],
+        ans: 2,
+        exp: 'Không được trộn lẫn “一边” với “一会儿” trong cùng một cặp song song! Phải dùng đồng bộ “一边……一边……” hoặc “一会儿……一会儿……”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “你认得那个穿红色衣服的工作人员吗？” — B trả lời đúng và tự nhiên là:',
+        opts: [
+          '认得！她就是每天照顾小熊猫的饲养员。',
+          '认得，我吃得太饱了。',
+          '不认得，熊猫是中国的野生。',
+          '一般来说，我不喜欢脏。'
+        ],
+        ans: 0,
+        exp: 'Câu hỏi dùng động từ “认得” (có nhận ra không), trả lời lặp lại “认得！” và giải thích thêm nghề nghiệp là cực kỳ tự nhiên.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “全世界只有中国有野生大熊猫，它们是中国的国宝。因为性格呆萌、吃竹子的样子很可爱，所以大熊猫在各国都圈粉无数。” — Theo đoạn văn, điều nào ĐÚNG?',
+        opts: [
+          'Nước nào trên thế giới cũng có gấu trúc hoang dã',
+          'Gấu trúc lớn chỉ ăn thịt chứ không ăn trúc',
+          'Gấu trúc lớn không được người nước ngoài yêu thích',
+          'Chỉ Trung Quốc có gấu trúc lớn hoang dã và chúng rất hút fan quốc tế'
+        ],
+        ans: 3,
+        exp: 'Đoạn văn nói rõ “全世界只有中国有野生大熊猫” và “在各国都圈粉无数”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi bạn bè nói “看熊猫视频太治愈了”, họ đang muốn diễn đạt cảm xúc gì?',
+        opts: [
+          'Cảm thấy rất thư giãn, vui vẻ, được “chữa lành” tinh thần',
+          'Cảm thấy sợ hãi không dám đi vườn thú nữa',
+          'Cảm thấy bực bội vì video quay quá mờ',
+          'Cảm thấy đói bụng muốn đi ăn ngay'
+        ],
+        ans: 0,
+        exp: '“治愈” (chữa lành) là từ khóa cảm xúc rất phổ biến khi xem nội dung dễ thương hoặc cảnh đẹp thư thái.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ thích hợp điền vào chỗ trống: “这家餐厅的菜很好吃，我吃得太________了，连走路都费劲。”',
+        opts: ['脏', '饱', '奇怪', '全'],
+        ans: 1,
+        exp: '“吃得太饱了” (ăn quá no rồi) mới hợp logic với vế sau “đi bộ cũng thấy khó khăn”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chuyển ý “关于 + Chủ đề”: Câu nào dùng SAI vị trí “关于”?',
+        opts: [
+          '关于下周去动物园的计划，大家有什么意见？',
+          '他给我推荐了一部关于野生动物的电影。',
+          '我觉得关于今天的天气非常冷。',
+          '关于这个问题，我们还没找到答案。'
+        ],
+        ans: 2,
+        exp: 'Nói trực tiếp về thời tiết hôm nay không cần “关于”. Phải bỏ “关于”: “我觉得今天的天气非常冷。”'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc câu: “我在熊猫馆门口等了半天，他才满头大汗地跑过来。” — Từ “半天” ở đây mang nghĩa gì?',
+        opts: ['Đúng 12 tiếng đồng hồ', 'Chỉ 5 giây thôi', 'Buổi sáng hôm qua', 'Một lúc khá lâu (lâu sốt ruột)'],
+        ans: 3,
+        exp: 'Trong khẩu ngữ, “半天” thường dùng để nói một khoảng thời gian tương đối dài theo cảm nhận (đợi cả buổi/đợi mãi).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Bạn nhỏ hỏi: “为什么大熊猫出国了？” — Câu trả lời phù hợp nhất theo bài là:',
+        opts: [
+          '因为大熊猫是中国送给友好国家的“和平大使”，大家都非常喜爱它们。',
+          '因为中国的竹子都脏了，不能吃了。',
+          '因为大熊猫比大人更早关门一个小时。',
+          '因为它们不认得自己的脸了。'
+        ],
+        ans: 0,
+        exp: 'Phù hợp với kiến thức văn hóa trong bài học về gấu trúc lớn ra nước ngoài giao lưu hữu nghị.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Đi chơi ở Trung Quốc vào dịp nghỉ lễ, thấy biển người đứng chật kín trước khu gấu trúc, người bản xứ thường nói:',
+        opts: [
+          '今天真冷清，一个人也没有！',
+          '这里大家都是来凑热闹的，太挤了！',
+          '我们要不要在这里买一本词典？',
+          '我的手机没有预约过猫。'
+        ],
+        ans: 1,
+        exp: '“凑热闹” (tới xem náo nhiệt/góp vui) kết hợp với “太挤了” (đông chật quá) là câu mô tả khung cảnh cực kỳ đời thường.'
+      }
+    ]
+  },
+
+  // =======================================================================
+  // LESSON 17: 我要多向认真的人学习
+  // =======================================================================
+  {
+    id: 17,
+    level: 'hsk3',
+    titleZh: '我要多向认真的人学习',
+    titleVi: 'Mình phải học hỏi nhiều hơn từ những người chăm chỉ',
+    titleEn: 'I should learn more from diligent people',
+    pages: '154–162',
+    topic: 'Thái độ học tập, rút kinh nghiệm từ sai sót, định hướng du học và nghề nghiệp tương lai',
+    objectives: [
+      'Nắm vững 27 từ vựng chuẩn giáo trình về học tập, cảm xúc, giải quyết vấn đề và định hướng tương lai',
+      'Sử dụng linh hoạt giới từ “向” để chỉ phương hướng hoặc đối tượng học hỏi',
+      'Làm chủ câu phản vấn “不是……吗？” để nhấn mạnh, nhắc nhở hoặc bày tỏ sự ngạc nhiên',
+      'Phân biệt và vận dụng chính xác câu điều kiện duy nhất “只有……，才……”'
+    ],
+    words: [
+      ['向', 'xiàng', 'prep./v.', 'Hướng về, về phía; học hỏi từ ai', 'toward; from (learn from)', '以后我要多向认真的人学习，少犯粗心的错。', 'Yǐhòu wǒ yào duō xiàng rènzhēn de rén xuéxí, shǎo fàn cūxīn de cuò.', 'Sau này mình phải học hỏi nhiều hơn từ những người cẩn thận để ít mắc lỗi bất cẩn.'],
+      ['楼梯', 'lóutī', 'n.', 'Cầu thang (bộ)', 'stairs; staircase', '爬楼梯比坐电梯更锻炼身体，就是有点儿累。', 'Pá lóutī bǐ zuò diàntī gèng duànliàn shēntǐ, jiùshì yǒudiǎnr lèi.', 'Leo cầu thang bộ rèn luyện sức khỏe hơn đi thang máy, chỉ là hơi mệt một chút.'],
+      ['害怕', 'hàipà', 'v.', 'Sợ, sợ hãi', 'be afraid; fear', '第一次在这么多人面前演讲，我心里有点儿害怕。', 'Dì yī cì zài zhème duō rén miànqián yǎnjiǎng, wǒ xīnlǐ yǒudiǎnr hàipà.', 'Lần đầu tiên thuyết trình trước đông người như vậy, trong lòng tôi hơi sợ.'],
+      ['生气', 'shēngqì', 'v.', 'Giận, tức giận', 'get angry; be mad', '对不起，我忘了把作业带来了，请您别生气。', 'Duìbuqǐ, wǒ wàng le bǎ zuòyè dàilái le, qǐng nín bié shēngqì.', 'Em xin lỗi, em quên mang bài tập đến rồi, thầy đừng giận nhé.'],
+      ['常见', 'chángjiàn', 'adj.', 'Thường thấy, phổ biến', 'common; frequently seen', '这些都是学习中文时非常常见的语法错误。', 'Zhèxiē dōu shì xuéxí Zhōngwén shí fēicháng chángjiàn de yǔfǎ cuòwù.', 'Đây đều là những lỗi ngữ pháp rất thường gặp khi học tiếng Trung.'],
+      ['聪明', 'cōngming', 'adj.', 'Thông minh', 'smart; clever; intelligent', '小弟弟特别聪明，看一遍就会背这首诗了。', 'Xiǎo dìdi tèbié cōngming, kàn yí biàn jiù huì bèi zhè shǒu shī le.', 'Em trai cực kỳ thông minh, xem một lần là thuộc bài thơ này ngay.'],
+      ['错', 'cuò', 'n./adj.', 'Sai, lỗi sai', 'wrong; mistake; error', '有错就改，以后多注意就不会再犯了。', 'Yǒu cuò jiù gǎi, yǐhòu duō zhùyì jiù bú huì zài fàn le.', 'Có lỗi thì sửa, sau này chú ý hơn là sẽ không mắc lại nữa.'],
+      ['认为', 'rènwéi', 'v.', 'Cho rằng, nhận định', 'think; believe; consider', '我认为认真准备比临时抱佛脚有用得多。', 'Wǒ rènwéi rènzhēn zhǔnbèi bǐ línshí bào fójiǎo yǒuyòng de duō.', 'Tôi cho rằng chuẩn bị nghiêm túc hữu ích hơn nhiều so với nước đến chân mới nhảy.'],
+      ['到处', 'dàochù', 'adv.', 'Khắp nơi, đâu đâu', 'everywhere; all over', '毕业季到了，大四的学生都在到处找工作。', 'Bìyè jì dào le, dàsì de xuésheng dōu zài dàochù zhǎo gōngzuò.', 'Mùa tốt nghiệp đến rồi, sinh viên năm tư đều đang đi tìm việc khắp nơi.'],
+      ['继续', 'jìxù', 'v.', 'Tiếp tục', 'continue; go on', '休息十分钟以后，我们继续讨论下一道题。', 'Xiūxi shí fēnzhōng yǐhòu, wǒmen jìxù tǎolùn xià yí dào tí.', 'Nghỉ mười phút xong, chúng mình tiếp tục thảo luận câu tiếp theo nhé.'],
+      ['同意', 'tóngyì', 'v.', 'Đồng ý', 'agree; consent', '妈妈完全同意我毕业以后去中国留学。', 'Māma wánquán tóngyì wǒ bìyè yǐhòu qù Zhōngguó liúxué.', 'Mẹ hoàn toàn đồng ý để tôi tốt nghiệp xong sang Trung Quốc du học.'],
+      ['可', 'kě', 'conj./adv.', 'Nhưng mà; rất, thật là', 'but; however; really', '你可别忘了明天早上八点开会啊！', 'Nǐ kě bié wàng le míngtiān zǎoshang bā diǎn kāihuì a!', 'Cậu tuyệt đối đừng quên 8 giờ sáng mai họp nhé!'],
+      ['屋子', 'wūzi', 'n.', 'Căn phòng, ngôi nhà', 'room; house', '他把屋子收拾得整整齐齐，心情也跟着变好了。', 'Tā bǎ wūzi shōushi de zhěngzhěngqíqí, xīnqíng yě gēnzhe biànhǎo le.', 'Cậu ấy dọn dẹp căn phòng gọn gàng ngăn nắp, tâm trạng cũng vui theo.'],
+      ['有关', 'yǒuguān', 'v./adj.', 'Liên quan, có liên quan', 'related; concerning', '我想多看一些跟电脑技术有关的书。', 'Wǒ xiǎng duō kàn yìxiē gēn diànnǎo jìshù yǒuguān de shū.', 'Tôi muốn đọc thêm một số sách liên quan đến công nghệ máy tính.'],
+      ['关机', 'guānjī', 'v.', 'Tắt máy (điện thoại, máy tính)', 'turn off / power off a device', '考试开始前，请所有同学把手机关机。', 'Kǎoshì kāishǐ qián, qǐng suǒyǒu tóngxué bǎ shǒujī guānjī.', 'Trước khi bắt đầu thi, mời tất cả học sinh tắt nguồn điện thoại.'],
+      ['前天', 'qiántiān', 'n.', 'Hôm kia', 'the day before yesterday', '前天我和导师认真聊了未来的学习方向。', 'Qiántiān wǒ hé dǎoshī rènzhēn liáo le wèilái de xuéxí fāngxiàng.', 'Hôm kia tôi đã trò chuyện nghiêm túc với thầy hướng dẫn về hướng học tập tương lai.'],
+      ['留学', 'liúxué', 'v.', 'Du học', 'study abroad', '她打算明年申请奖学金去北京留学。', 'Tā dǎsuàn míngnián shēnqǐng jiǎngxuéjīn qù Běijīng liúxué.', 'Cô ấy dự định năm sau xin học bổng sang Bắc Kinh du học.'],
+      ['国家', 'guójiā', 'n.', 'Quốc gia, đất nước', 'country; nation', '他去过好几个国家，对各地文化都很感兴趣。', 'Tā qù guo hǎo jǐ gè guójiā, duì gèdì wénhuà dōu hěn gǎn xìngqù.', 'Anh ấy đã đi qua mấy quốc gia rồi, rất hứng thú với văn hóa các nơi.'],
+      ['比如', 'bǐrú', 'v.', 'Ví dụ như, chẳng hạn', 'for example; such as', '我喜欢做很多运动，比如游泳、打羽毛球。', 'Wǒ xǐhuan zuò hěn duō yùndòng, bǐrú yóuyǒng, dǎ yǔmáoqiú.', 'Tôi thích chơi nhiều môn thể thao, ví dụ như bơi lội, đánh cầu lông.'],
+      ['查', 'chá', 'v.', 'Tra, tra cứu, kiểm tra', 'look up; check; search', '遇到不懂的生词，我们可以用手机词典查一下。', 'Yùdào bù dǒng de shēngcí, wǒmen kěyǐ yòng shǒujī cídiǎn chá yíxià.', 'Gặp từ mới không hiểu, chúng ta có thể dùng từ điển trên điện thoại tra thử.'],
+      ['有用', 'yǒuyòng', 'adj.', 'Hữu ích, có ích', 'useful; helpful', '老师给我们的复习方法真的特别有用！', 'Lǎoshī gěi wǒmen de fùxí fāngfǎ zhēn de tèbié yǒuyòng!', 'Phương pháp ôn tập cô giáo đưa cho chúng tôi thực sự rất hữu ích!'],
+      ['容易', 'róngyì', 'adj.', 'Dễ, dễ dàng', 'easy; simple', '只要每天坚持练习，学好汉语并不像想象中那么容易放弃。', 'Zhǐyào měitiān jiānchí liànxí, hěn duō kǒuyǔ jùxíng dōu hěn róngyì jìzhù.', 'Chỉ cần kiên trì luyện tập mỗi ngày thì nhiều mẫu câu khẩu ngữ rất dễ nhớ.'],
+      ['回答', 'huídá', 'v./n.', 'Trả lời', 'answer; reply', '他想了一会儿，非常清楚地回答了老师的问题。', 'Tā xiǎng le yíhuìr, fēicháng qīngchu de huídá le lǎoshī de wèntí.', 'Cậu ấy suy nghĩ một lát rồi trả lời câu hỏi của thầy rất rõ ràng.'],
+      ['方向', 'fāngxiàng', 'n.', 'Phương hướng', 'direction', '找准努力的方向，才不会白白浪费时间。', 'Zhǎozhǔn nǔlì de fāngxiàng, cái bú huì báibái làngfèi shíjiān.', 'Xác định đúng phương hướng nỗ lực thì mới không lãng phí thời gian vô ích.'],
+      ['只有', 'zhǐyǒu', 'conj.', 'Chỉ có (đi với 才)', 'only (paired with 才)', '只有认真听讲，考试时才不会觉得难。', 'Zhǐyǒu rènzhēn tīngjiǎng, kǎoshì shí cái bú huì juéde nán.', 'Chỉ có chăm chú nghe giảng thì khi thi mới không thấy khó.'],
+      ['真正', 'zhēnzhèng', 'adv./adj.', 'Thực sự, đích thực', 'truly; genuinely; real', '只有遇到难题时，才能看出谁才是真正认真的人。', 'Zhǐyǒu yùdào nántí shí, cái néng kànchū shéi cái shì zhēnzhèng rènzhēn de rén.', 'Chỉ khi gặp khó khăn mới nhìn ra ai thực sự là người nghiêm túc.'],
+      ['难题', 'nántí', 'n.', 'Vấn đề khó, nan đề', 'difficult problem; tough challenge', '这个项目遇到了几个难题，大家正在想办法解决。', 'Zhège xiàngmù yùdào le jǐ gè nántí, dàjiā zhèngzài xiǎng bànfǎ jiějué.', 'Dự án này gặp phải mấy vấn đề khó, mọi người đang nghĩ cách giải quyết.']
+    ],
+    levelUpWords: [
+      ['内卷', 'nèijuǎn', 'v./n.', 'Cạnh tranh khốc liệt, cày cuốc quá mức (từ hot)', 'involution; rat race', '现在的大学生太内卷了，大一就开始到处找实习。', 'Xiànzài de dàxuéshēng tài nèijuǎn le, dàyī jiù kāishǐ dàochù zhǎo shíxí.', 'Sinh viên bây giờ cạnh tranh khốc liệt quá, năm nhất đã bắt đầu tìm thực tập khắp nơi.', 'Từ khóa xã hội nổi tiếng nhất Trung Quốc khi nói về áp lực học tập, thi cử và tìm việc.'],
+      ['躺平', 'tǎng píng', 'v.', '“Nằm thẳng”, chọn lối sống nhẹ nhàng không ganh đua', 'lie flat; opt out of the rat race', '累了可以休息两天，但不能一直躺平什么都不做。', 'Lèi le kěyǐ xiūxi liǎng tiān, dàn bù néng yìzhí tǎng píng shénme dōu bú zuò.', 'Mệt thì nghỉ hai ngày được, chứ không thể nằm thẳng mãi chẳng làm gì đâu.', 'Cặp từ đối lập kinh điển với “内卷” trong giới trẻ và sinh viên Trung Quốc.'],
+      ['摆烂', 'bǎilàn', 'v.', 'Buông xuôi, mặc kệ mọi thứ', 'give up trying; let it rot', '遇到难题就慢慢想办法，千万别直接摆烂啊！', 'Yùdào nántí jiù mànman xiǎng bànfǎ, qiānwàn bié zhíjiē bǎilàn a!', 'Gặp khó thì từ từ nghĩ cách giải quyết, tuyệt đối đừng buông xuôi ngay nhé!', 'Khẩu ngữ hiện đại cực hay dùng để động viên bạn bè khi nản chí trước bài vở hoặc công việc.'],
+      ['上岸', 'shàng\'àn', 'v.', 'Thi đỗ, đạt mục tiêu (lên bờ)', 'succeed in a tough exam / job hunt', '祝你今年考研顺利上岸！', 'Zhù nǐ jīnnián kǎoyán shùnlì shàng\'àn!', 'Chúc cậu năm nay thi cao học đỗ đạt thuận lợi nhé!', 'Ẩn dụ cực phổ biến khi thi công chức, cao học, HSK hay tìm được việc làm mơ ước.'],
+      ['复盘', 'fùpán', 'v./n.', 'Tổng kết lại, nhìn lại rút kinh nghiệm', 'review; debrief; post-mortem', '每次考试完都要好好复盘，看看自己错在哪里。', 'Měi cì kǎoshì wán dōu yào hǎohāo fùpán, kànkan zìjǐ cuò zài nǎlǐ.', 'Mỗi lần thi xong đều phải tổng kết rút kinh nghiệm kỹ xem mình sai ở đâu.', 'Từ nâng cấp chuẩn công sở/học thuật thay cho “回头看一遍” hoặc “检查错误”.'],
+      ['干货', 'gānhuò', 'n.', 'Kiến thức cô đọng, chia sẻ thực chất', 'solid practical tips; high-value content', '这篇文章全是干货，非常值得收藏起来慢慢看。', 'Zhè piān wénzhāng quán shì gānhuò, fēicháng zhídé shōucáng qǐlái mànman kàn.', 'Bài viết này toàn kiến thức thực chất, rất đáng lưu lại đọc dần.', 'Từ hay gặp trên Xiaohongshu/Bilibili/WeChat khi nói về bài chia sẻ kinh nghiệm hữu ích (“很有用”).'],
+      ['拖延症', 'tuōyánzhèng', 'n.', 'Bệnh trì hoãn, thói quen nước đến chân mới nhảy', 'procrastination', '我有严重的拖延症，作业总要到最后一天才写。', 'Wǒ yǒu yánzhòng de tuōyánzhèng, zuòyè zǒng yào dào zuìhòu yì tiān cái xiě.', 'Tôi mắc bệnh trì hoãn nặng lắm, bài tập lúc nào cũng để sát ngày cuối mới làm.', 'Cụm từ tự trào vui vẻ mà sinh viên nào cũng dùng khi tâm sự chuyện học hành.'],
+      ['实习', 'shíxí', 'v./n.', 'Thực tập', 'intern; internship', '我打算暑假去一家外企实习，提前积累经验。', 'Wǒ dǎsuàn shǔjià qù yì jiā wàiqǐ shíxí, tíqián jīlěi jīngyàn.', 'Tôi dự định hè này đi thực tập ở một công ty nước ngoài để tích lũy kinh nghiệm trước.', 'Từ cầu nối HSK 4 gắn liền trực tiếp với chủ đề tốt nghiệp – tìm việc – du học.'],
+      ['心态', 'xīntài', 'n.', 'Tâm thế, thái độ tinh thần', 'mindset; mentality', '遇到困难时保持好心态比聪明更重要。', 'Yùdào kùnnan shí bǎochí hǎo xīntài bǐ cōngming gèng zhòngyào.', 'Khi gặp khó khăn, giữ được tâm thế tốt còn quan trọng hơn cả sự thông minh.', 'Nâng cấp tự nhiên cho cách diễn đạt về cảm xúc và thái độ sống của người trưởng thành.']
+    ],
+    grammar: [
+      {
+        title: '1. Giới từ “向” (Hướng về / Học hỏi từ ai)',
+        titleEn: '1. Preposition “向” (toward / learn from)',
+        formula: 'S + 向 + Đối tượng + V',
+        desc: '“向” đứng trước danh từ/đại từ chỉ phương hướng của động tác (quay về phía, chạy về phía, nhìn về phía) hoặc đối tượng tiếp nhận/cung cấp hành động như “向老师请教” (hỏi ý kiến thầy), “向认真的人学习” (học hỏi từ người cẩn thận).',
+        descEn: '“向” marks the direction of a movement or the target/source of an action such as learning from or asking someone.',
+        tip: '⚠️ Chú ý trật tự câu: “向 + Ai đó” LUÔN đứng TRƯỚC động từ chính! ❌ Sai: 我要学习向你。 → ✅ Đúng: 我要向你学习。',
+        examples: [
+          ['孩子一看见妈妈，就高兴地向她跑过去了。', 'Háizi yí kànjiàn māma, jiù gāoxìng de xiàng tā pǎo guòqù le.', 'Đứa bé vừa thấy mẹ là vui mừng chạy ào về phía mẹ.'],
+          ['遇到不懂的难题，我们要主动向老师和同学请教。', 'Yùdào bù dǒng de nántí, wǒmen yào zhǔdòng xiàng lǎoshī hé tóngxué qǐngjiào.', 'Gặp vấn đề khó không hiểu, chúng ta cần chủ động hỏi ý kiến thầy cô và bạn bè.'],
+          ['我要多向认真努力的人学习，改掉粗心的习惯。', 'Wǒ yào duō xiàng rènzhēn nǔlì de rén xuéxí, gǎidiào cūxīn de xíguàn.', 'Mình phải học hỏi nhiều hơn từ những người chăm chỉ, sửa bỏ thói quen bất cẩn.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu có trật tự ĐÚNG với giới từ “向”:',
+            opts: [
+              '你应该道歉向你的好朋友。',
+              '你应该向你的好朋友道歉。',
+              '向你应该道歉你的好朋友。',
+              '你的好朋友应该道歉向你。'
+            ],
+            ans: 1,
+            exp: 'Giới từ “向 + đối tượng” phải đứng ngay trước động từ “道歉”: 你应该向你的好朋友道歉。'
+          },
+          {
+            q: 'Điền giới từ phù hợp: “沿着这条路一直________前走，就能看见图书馆。”',
+            opts: ['对', '被', '向', '把'],
+            ans: 2,
+            exp: 'Chỉ phương hướng di chuyển phía trước luôn dùng “向前走” (hoặc 往前走).'
+          },
+          {
+            q: 'Dịch sang tiếng Trung: “Mình muốn học hỏi cách quản lý thời gian từ cậu ấy.”',
+            opts: [
+              '我想学习时间管理向他。',
+              '我想向他学习时间管理。',
+              '我想在他学习时间管理。',
+              '我想把向他学习时间管理。'
+            ],
+            ans: 1,
+            exp: 'Mẫu chuẩn: “向 + Người + 学习 + Điều gì đó”.'
+          }
+        ]
+      },
+      {
+        title: '2. Câu phản vấn “不是……吗？”',
+        titleEn: '2. Rhetorical question “不是……吗？”',
+        formula: 'S + 不是 + Mệnh đề khẳng định + 吗？',
+        desc: 'Dùng hình thức phủ định để nhấn mạnh sự khẳng định hiển nhiên. Người nói không thực sự hỏi thông tin mới, mà dùng để nhắc nhở, thuyết phục hoặc bày tỏ sự ngạc nhiên trước điều trái với sự thật đã biết (“Chẳng phải là... sao?”).',
+        descEn: 'Uses a negative question form to assert an obvious fact, gently remind someone, or express surprise ("Isn\'t it true that...?").',
+        tip: '💡 Trong ngữ cảnh đời thường, “不是” đứng sau chủ ngữ hoặc đầu câu đều rất tự nhiên: “你不是喜欢电脑吗？” (Không phải cậu thích máy tính sao?)',
+        examples: [
+          ['你不是喜欢玩电脑吗？可以看看跟电脑有关的书。', 'Nǐ bú shì xǐhuan wán diànnǎo ma? Kěyǐ kànkan gēn diànnǎo yǒuguān de shū.', 'Chẳng phải cậu thích dùng máy tính sao? Có thể đọc thêm sách liên quan đến máy tính đấy.'],
+          ['不是说好八点出发吗？你怎么还没起床？', 'Bú shì shuōhǎo bā diǎn chūfā ma? Nǐ zěnme hái méi qǐchuáng?', 'Chẳng phải đã hẹn 8 giờ xuất phát sao? Sao cậu vẫn chưa dậy thế?'],
+          ['前天你不是已经查过这个生词了吗？', 'Qiántiān nǐ bú shì yǐjīng chá guo zhège shēngcí le ma?', 'Chẳng phải hôm kia cậu đã tra từ mới này rồi sao?']
+        ],
+        drills: [
+          {
+            q: 'A thấy bạn mang ô dù hôm nay trời nắng to, A ngạc nhiên hỏi câu nào tự nhiên nhất?',
+            opts: [
+              '你今天不是没带伞吗？',
+              '今天不是晴天吗？你怎么带伞了？',
+              '你把伞借给谁了？',
+              '只有带伞，今天才下雨。'
+            ],
+            ans: 1,
+            exp: 'Dùng “今天不是晴天吗？” để bày tỏ sự ngạc nhiên dựa trên sự thật hiển nhiên (trời đang nắng).'
+          },
+          {
+            q: 'Điền từ hoàn chỉnh câu phản vấn: “你________说今天要早点儿回家复习吗？”',
+            opts: ['不是', '没有', '不要', '只有'],
+            ans: 0,
+            exp: 'Cấu trúc phản vấn nhắc nhở luôn dùng cặp “不是……吗？”.'
+          },
+          {
+            q: 'Câu “他不是去北京留学了吗？” mang ý nghĩa gì?',
+            opts: [
+              'Anh ấy chắc chắn không đi Bắc Kinh',
+              'Người nói hỏi đường đến Bắc Kinh',
+              'Người nói ngạc nhiên/xác nhận: Chẳng phải anh ấy đã sang Bắc Kinh du học rồi sao?',
+              'Anh ấy ghét việc đi du học'
+            ],
+            ans: 2,
+            exp: 'Câu phản vấn “不是……吗？” nhấn mạnh người nói trước đó đã biết/tưởng rằng sự việc ấy xảy ra rồi.'
+          }
+        ]
+      },
+      {
+        title: '3. Câu điều kiện duy nhất “只有……，才……”',
+        titleEn: '3. Necessary condition “只有……，才……”',
+        formula: '只有 + Điều kiện bắt buộc，(S) + 才 + Kết quả',
+        desc: 'Diễn đạt mối quan hệ điều kiện – kết quả chặt chẽ: vế sau CHỈ có thể xảy ra nếu điều kiện DUY NHẤT, bắt buộc ở vế trước được đáp ứng. Chủ ngữ có thể đặt trước hoặc sau “只有” (nhưng luôn đặt TRƯỚC “才”).',
+        descEn: 'Expresses a necessary/exclusive condition ("only if..., then..."). The subject always precedes 才 in the second clause.',
+        tip: '⚠️ Cặp bài trùng PHẢI đi đúng: “只有……才……” (Điều kiện bắt buộc/duy nhất) ≠ “只要……就……” (Điều kiện đủ, dễ đạt). ❌ Sai: 只有努力，就会成功。 → ✅ Đúng: 只有努力，才会成功。',
+        examples: [
+          ['只有每天多听多说，中文水平才能提高。', 'Zhǐyǒu měitiān duō tīng duō shuō, Zhōngwén shuǐpíng cái néng tígāo.', 'Chỉ có nghe nhiều nói nhiều mỗi ngày thì trình độ tiếng Trung mới nâng cao được.'],
+          ['我认为只有想清楚自己喜欢什么，才能选好专业。', 'Wǒ rènwéi zhǐyǒu xiǎng qīngchu zìjǐ xǐhuan shénme, cái néng xuǎnhǎo zhuānyè.', 'Tôi cho rằng chỉ có nghĩ rõ mình thích gì thì mới chọn đúng chuyên ngành được.'],
+          ['只有亲自去过中国，你才会真正了解当地的文化。', 'Zhǐyǒu qīnzì qù guo Zhōngguó, nǐ cái huì zhēnzhèng liǎojiě dāngdì de wénhuà.', 'Chỉ khi tự mình tới Trung Quốc rồi, cậu mới thực sự hiểu rõ văn hóa bản địa.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cặp liên từ đúng: “________认真复盘错题，下次考试________不会犯同样的错误。”',
+            opts: ['只有 / 就', '只要 / 才', '只有 / 才', '不是 / 吗'],
+            ans: 2,
+            exp: '“只有……才……” là cặp từ cố định chỉ điều kiện cần thiết/duy nhất.'
+          },
+          {
+            q: 'Chọn câu có vị trí chủ ngữ ĐÚNG:',
+            opts: [
+              '只有努力学习，才他能找到好工作。',
+              '只有努力学习，他才能找到好工作。',
+              '只有他努力学习才，能找到好工作。',
+              '才他只有努力学习，能找到好工作。'
+            ],
+            ans: 1,
+            exp: 'Chủ ngữ của vế sau (“他”) bắt buộc phải đứng TRƯỚC phó từ “才”.'
+          },
+          {
+            q: 'Hoàn thành câu: “我觉得________真正热爱这件事，才能坚持下去。”',
+            opts: ['只有', '比如', '到处', '虽然'],
+            ans: 0,
+            exp: 'Vế sau có “才能”, vế trước chắc chắn đi với “只有”.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['以后我要多向认真努力的人学习，遇到难题绝不随便摆烂！', 'Yǐhòu wǒ yào duō xiàng rènzhēn nǔlì de rén xuéxí, yùdào nántí jué bù suíbiàn bǎilàn!', 'Sau này mình phải học hỏi nhiều hơn từ những người chăm chỉ, gặp khó khăn tuyệt đối không buông xuôi!', 'From now on I\'ll learn more from diligent people and never just give up when facing tough problems!', 'Tự động viên bản thân khi đặt mục tiêu mới', ['向', '难题', '摆烂'], '向 + N + V'],
+      ['你不是一直想去中国留学吗？现在就可以开始查资料准备了。', 'Nǐ bú shì yìzhí xiǎng qù Zhōngguó liúxué ma? Xiànzài jiù kěyǐ kāishǐ chá zīliào zhǔnbèi le.', 'Chẳng phải cậu luôn muốn đi du học Trung Quốc sao? Bây giờ có thể bắt đầu tra tài liệu chuẩn bị được rồi.', 'Didn\'t you always want to study in China? You can start looking up info and preparing now.', 'Góp ý định hướng tương lai cho bạn thân', ['留学', '查'], '不是……吗？'],
+      ['我认为只有想清楚自己的方向，才能避免到处盲目找工作。', 'Wǒ rènwéi zhǐyǒu xiǎng qīngchu zìjǐ de fāngxiàng, cái néng bìmiǎn dàochù mángmù zhǎo gōngzuò.', 'Mình cho rằng chỉ có nghĩ rõ phương hướng của bản thân mới tránh được cảnh chạy khắp nơi tìm việc mù quáng.', 'I think only by clarifying your direction can you avoid blindly hunting for jobs everywhere.', 'Tâm sự chuyện nghề nghiệp cuối năm đại học', ['认为', '只有', '方向', '到处'], '只有……，才……'],
+      ['每次考试完都要复盘错题，这才是提高成绩真正有用的方法。', 'Měi cì kǎoshì wán dōu yào fùpán cuòtí, zhè cái shì tígāo chéngjì zhēnzhèng yǒuyòng de fāngfǎ.', 'Mỗi lần thi xong đều phải rút kinh nghiệm từ câu sai, đây mới là cách thực sự hữu ích để nâng điểm.', 'Reviewing your mistakes after every exam is the truly useful way to raise your score.', 'Chia sẻ kinh nghiệm học tập với em khóa dưới', ['复盘', '错', '真正', '有用'], '这才是……'],
+      ['虽然最近大家都很内卷，但保持好心态、继续按计划走最重要。', 'Suīrán zuìjìn dàjiā dōu hěn nèijuǎn, dàn bǎochí hǎo xīntài, jìxù àn jìhuà zǒu zuì zhòngyào.', 'Tuy dạo này mọi người đều cạnh tranh khốc liệt, nhưng giữ tâm thế tốt và tiếp tục đi theo kế hoạch vẫn quan trọng nhất.', 'Although everyone is stressed by the rat race lately, keeping a good mindset and sticking to your plan matters most.', 'Trò chuyện giải tỏa áp lực cùng bạn học', ['内卷', '心态', '继续'], '虽然……，但……'],
+      ['你可别因为害怕老师生气就不敢回答问题，有错就改嘛！', 'Nǐ kě bié yīnwèi hàipà lǎoshī shēngqì jiù bù gǎn huídá wèntí, yǒu cuò jiù gǎi ma!', 'Cậu đừng vì sợ thầy giận mà không dám trả lời câu hỏi nhé, sai thì sửa thôi mà!', 'Don\'t be afraid to answer questions just because you worry the teacher will get mad—if it\'s wrong, just fix it!', 'Động viên bạn cùng lớp phát biểu', ['可', '害怕', '生气', '回答', '错'], '因为……就……'],
+      ['他看起来很聪明，可因为有拖延症，经常要等最后一天才动手。', 'Tā kàn qǐlái hěn cōngming, kě yīnwèi yǒu tuōyánzhèng, jīngcháng yào děng zuìhòu yì tiān cái dòngshǒu.', 'Cậu ấy trông rất thông minh, nhưng vì mắc bệnh trì hoãn nên toàn đợi đến ngày cuối mới bắt tay làm.', 'He seems really smart, yet due to procrastination he often waits until the very last day to start.', 'Nhận xét vui về thói quen làm bài của bạn', ['聪明', '可', '拖延症'], '可 (nhưng mà)'],
+      ['你可以多看跟专业有关的干货视频，比如学学怎么高效查资料。', 'Nǐ kěyǐ duō kàn gēn zhuānyè yǒuguān de gānhuò shìpín, bǐrú xuéxue zěnme gāoxiào chá zīliào.', 'Cậu có thể xem thêm các video chia sẻ thực chất liên quan đến chuyên ngành, ví dụ học cách tra tài liệu hiệu quả.', 'You can watch more practical videos related to your major, for instance learning how to research efficiently.', 'Gợi ý nguồn tự học trên mạng', ['有关', '干货', '比如', '查'], '跟……有关']
+    ],
+    dialogue: {
+      scene: 'Tâm sự định hướng tương lai tại thư viện trước mùa tốt nghiệp',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '最近怎么总在图书馆看见你？大家不是都在到处找工作吗？', py: 'Zuìjìn zěnme zǒng zài túshūguǎn kànjiàn nǐ? Dàjiā bú shì dōu zài dàochù zhǎo gōngzuò ma?', vi: 'Dạo này sao toàn thấy cậu ở thư viện thế? Không phải mọi người đều đang tìm việc khắp nơi sao?' },
+        { spk: 'B', name: '陈天中', zh: '其实我不想这么快工作，还想继续出国留学，但还没决定好去哪个国家。', py: 'Qíshí wǒ bù xiǎng zhème kuài gōngzuò, hái xiǎng jìxù chūguó liúxué, dàn hái méi juédìng hǎo qù nǎge guójiā.', vi: 'Thực ra mình chưa muốn đi làm sớm thế, vẫn muốn tiếp tục du học nhưng chưa quyết định được đi nước nào.' },
+        { spk: 'A', name: '白家月', zh: '你不是对电脑技术很感兴趣吗？可以去中国啊，比如北京的好大学，很多学长都顺利上岸了！', py: 'Nǐ bú shì duì diànnǎo jìshù hěn gǎn xìngqù ma? Kěyǐ qù Zhōngguó a, bǐrú Běijīng de hǎo dàxué, hěn duō xuézhǎng dōu shùnlì shàng\'àn le!', vi: 'Chẳng phải cậu rất thích công nghệ máy tính sao? Sang Trung Quốc đi, ví dụ các trường đại học tốt ở Bắc Kinh, nhiều anh khóa trước đỗ thuận lợi lắm!' },
+        { spk: 'B', name: '陈天中', zh: '这个建议太有用了！前天我还害怕选错方向，一直在纠结呢。', py: 'Zhège jiànyì tài yǒuyòng le! Qiántiān wǒ hái hàipà xuǎncuò fāngxiàng, yìzhí zài jiūjié ne.', vi: 'Gợi ý này hữu ích quá! Hôm kia mình vẫn còn sợ chọn sai hướng nên cứ băn khoăn mãi.' },
+        { spk: 'A', name: '白家月', zh: '担心什么呀，多查点儿干货资料，顺便向已经留学的学长请教一下。', py: 'Dānxīn shénme ya, duō chá diǎnr gānhuò zīliào, shùnbiàn xiàng yǐjīng liúxué de xuézhǎng qǐngjiào yíxià.', vi: 'Lo gì chứ, chịu khó tra thêm tài liệu thực chất rồi hỏi thêm kinh nghiệm các anh đã đi du học ấy.' },
+        { spk: 'B', name: '陈天中', zh: '说得对！我认为只有想清楚目标并多向认真的人学习，才能真正解决问题。', py: 'Shuō de duì! Wǒ rènwéi zhǐyǒu xiǎng qīngchu mùbiāo bìng duō xiàng rènzhēn de rén xuéxí, cái néng zhēnzhèng jiějué wèntí.', vi: 'Cậu nói đúng lắm! Mình thấy chỉ có nghĩ rõ mục tiêu và chịu khó học hỏi người chăm chỉ mới giải quyết được vấn đề thực sự.' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A lo lắng: “这次考试我又犯了好几个粗心的错，怕老师生气！” — B động viên câu nào tự nhiên nhất?',
+        opts: [
+          '没关系，你不是已经认真复盘了吗？下次注意别再犯就行了！',
+          '因为我今天把手机关机了。',
+          '你应该继续把楼梯擦干净。',
+          '我认为只有睡觉，才容易找到工作。'
+        ],
+        ans: 0,
+        exp: 'Dùng “不是……吗？” để trấn an và nhắc bạn rằng đã rút kinh nghiệm kỹ rồi là cách phản hồi cực kỳ ấm áp.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn cặp từ điền vào chỗ trống: “________找到真正适合自己的方向，________能越走越稳。”',
+        opts: ['虽然 / 但是', '只有 / 才', '一边 / 一边', '只要 / 却'],
+        ans: 1,
+        exp: 'Cấu trúc điều kiện duy nhất/cần thiết bắt buộc đi với cặp “只有……，才……”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ đúng điền vào câu: “这些都是外国人学中文时最________的发音错误，比如平翘舌不分。”',
+        opts: ['容易', '到处', '常见', '有关'],
+        ans: 2,
+        exp: '“常见” (thường thấy, phổ biến) là tính từ chuẩn xác nhất đi với “错误” (lỗi sai).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trên mạng xã hội Trung Quốc, khi ai đó nói “祝你考研顺利上岸！”, họ đang chúc điều gì?',
+        opts: [
+          'Chúc bạn đi bơi an toàn vào bờ',
+          'Chúc bạn thi cao học đỗ đạt thành công',
+          'Chúc bạn mua được vé tàu sớm',
+          'Chúc bạn dọn phòng sạch sẽ'
+        ],
+        ans: 1,
+        exp: '“上岸” (lên bờ) là tiếng lóng rất phổ biến chỉ việc thi đỗ các kỳ thi lớn như cao học, công chức hoặc đạt được công việc mơ ước.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “他虽然聪明，但是有严重的拖延症，平时不认真查资料，总想等最后一天才写报告，结果遇到了很多难题。” — Nguyên nhân khiến cậu ấy gặp nhiều khó khăn là gì?',
+        opts: [
+          'Vì cậu ấy không đủ thông minh',
+          'Vì điện thoại của cậu ấy bị tắt nguồn',
+          'Vì cậu ấy trì hoãn và không chuẩn bị sớm',
+          'Vì bố mẹ không đồng ý cho cậu ấy học'
+        ],
+        ans: 2,
+        exp: 'Đoạn văn nêu rõ “有严重的拖延症，平时不认真查资料，总想等最后一天才写报告”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Tìm câu SAI ngữ pháp khi dùng giới từ “向”:',
+        opts: [
+          '小明笑着向大家挥了挥手。',
+          '我们要多向有经验的前辈学习。',
+          '他已经向老板说明了情况。',
+          '我明天打算去学习向张老师。'
+        ],
+        ans: 3,
+        exp: 'Cụm “向 + Tân ngữ” bắt buộc phải đặt TRƯỚC động từ chính: phải sửa thành “向张老师学习”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A rủ: “咱们下课以后去喝杯奶茶放松一下吧！” — B trả lời: “你不是说晚上要继续准备明天的演讲吗？” Ý của B là gì?',
+        opts: [
+          'B muốn nhắc A nhớ là tối nay A còn phải chuẩn bị bài thuyết trình',
+          'B hỏi xem trà sữa ở đâu ngon nhất',
+          'B không biết thuyết trình là gì',
+          'B muốn nghỉ học vào ngày mai'
+        ],
+        ans: 0,
+        exp: 'Câu phản vấn “你不是说……吗？” dùng để nhắc nhở lại lời A đã nói trước đó.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “认为” và “同意”: Điền từ đúng vào câu “我完全________你的看法，现在确实应该先冷静下来。”',
+        opts: ['认为', '回答', '同意', '查'],
+        ans: 2,
+        exp: 'Đi với danh từ “你的看法” (quan điểm của bạn) để biểu thị sự tán thành thì dùng “同意”, không dùng “认为”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi bạn bè cảm ơn một bài hướng dẫn học tập rất thực tế, họ nói “太感谢了，这篇文章全是干货！”. Từ “干货” có nghĩa là:',
+        opts: [
+          'Đồ ăn sấy khô mang đi du lịch',
+          'Nội dung/kiến thức thực chất, cô đọng, rất có giá trị',
+          'Văn bản dài dòng không có ý chính',
+          'Bài tập về nhà chưa làm xong'
+        ],
+        ans: 1,
+        exp: '“干货” (hàng khô/cô đọng) chỉ những kinh nghiệm, bí quyết thiết thực áp dụng được ngay.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sắp xếp các từ sau thành câu hoàn chỉnh: “只有 / 自己 / 才 / 努力 / 能 / 成功”',
+        opts: [
+          '只有努力，自己才能成功。',
+          '自己努力只有，成功才能。',
+          '只有自己努力，才能成功。',
+          '才自己能成功，只有努力。'
+        ],
+        ans: 2,
+        exp: '“只有自己努力，才能成功。” (Chỉ khi bản thân nỗ lực thì mới thành công được.) là câu hoàn chỉnh và tự nhiên nhất.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc ghi chú: “开会前请把手机关机，有问题先记下来，等发言结束后再一起回答。” — Người tham dự cần làm gì TRƯỚC khi họp?',
+        opts: [
+          'Mở loa điện thoại thật to',
+          'Đứng lên trả lời ngay lập tức',
+          'Đi ra ngoài tìm việc làm',
+          'Tắt nguồn điện thoại'
+        ],
+        ans: 3,
+        exp: 'Ghi chú ghi rõ “开会前请把手机关机” (trước khi họp vui lòng tắt nguồn điện thoại).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ thích hợp điền vào chỗ trống: “________下大雨了，我还在学校图书馆里看书呢。”',
+        opts: ['前天', '到处', '国家', '有关'],
+        ans: 0,
+        exp: 'Chỉ có “前天” (hôm kia) là danh từ chỉ thời gian hợp với vị trí đầu câu và trợ từ “了”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Nghe một sinh viên nói “这学期太内卷了，我好想躺平两天”, bạn hiểu tâm trạng của bạn ấy là:',
+        opts: [
+          'Rất hào hứng muốn làm thêm bài tập',
+          'Hơi mệt mỏi vì cạnh tranh quá gắt nên muốn nghỉ ngơi thư giãn một chút',
+          'Đang lên kế hoạch đi leo cầu thang bộ',
+          'Đang chuẩn bị đi du học nước ngoài'
+        ],
+        ans: 1,
+        exp: '“内卷” (cạnh tranh gay gắt) và “躺平” (nghỉ ngơi buông nhẹ không ganh đua) phản ánh tâm lý mệt mỏi trước áp lực học tập.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “你决定好以后学什么专业了吗？” — B chưa rõ nhưng thích máy tính, B đáp:',
+        opts: [
+          '还没完全定下来，可我对电脑挺感兴趣，打算先查查有关的学校。',
+          '我已经把屋子关机了，不用担心。',
+          '你不是应该爬楼梯吗？',
+          '只有前天，才容易生气。'
+        ],
+        ans: 0,
+        exp: 'Câu A vừa dùng “可” (nhưng), vừa dùng cụm “有关的学校” (các trường liên quan) và “查查” (tra thử) rất mượt mà.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt ĐÚNG nhất nghĩa “Không phải ai cũng dễ dàng giải quyết được vấn đề khó này”:',
+        opts: [
+          '只有他不是容易解决这个难题吗？',
+          '不是每个人都能容易解决这个难题的。',
+          '他把难题向大家生气了。',
+          '到处都有容易的聪明人。'
+        ],
+        ans: 1,
+        exp: '“不是……都能……” là cách diễn đạt phủ định bộ phận (không phải ai cũng...) rất tự nhiên và chuẩn ngữ pháp.'
+      }
+    ]
+  },
+
+  // =======================================================================
+  // LESSON 18: 我学会了包饺子
+  // =======================================================================
+  {
+    id: 18,
+    level: 'hsk3',
+    titleZh: '我学会了包饺子',
+    titleVi: 'Con đã học được cách gói sủi cảo rồi',
+    titleEn: 'I learned how to make dumplings',
+    pages: '163–171',
+    topic: 'Đón Tết Nguyên Đán, phong tục gói sủi cảo, nhìn lại hành trình trưởng thành – tốt nghiệp và kiên trì mục tiêu',
+    objectives: [
+      'Nắm vững 25 từ vựng chuẩn giáo trình về lễ Tết, gia đình, thời gian, tốt nghiệp và theo đuổi mục tiêu',
+      'Biết cách diễn đạt số ước lượng (概数表达法) bằng hai số tự nhiên liền kề (七八天, 五六个)',
+      'Phân biệt rành mạch phó từ “刚刚” và danh từ chỉ thời gian “刚才”',
+      'Sử dụng thành thạo câu điều kiện đủ “只要……，就……” và cấu trúc mốc thời gian “从……起”'
+    ],
+    words: [
+      ['春节', 'Chūnjié', 'n.', 'Tết Nguyên Đán, Tết Âm lịch', 'Spring Festival; Chinese New Year', '春节是中国人最重要、最热闹的传统节日。', 'Chūnjié shì Zhōngguórén zuì zhòngyào, zuì rènao de chuántǒng jiérì.', 'Tết Nguyên Đán là ngày lễ truyền thống quan trọng và náo nhiệt nhất của người Trung Quốc.'],
+      ['包饺子', 'bāo jiǎozi', 'v.', 'Gói sủi cảo, làm bánh chẻo', 'make dumplings', '大年三十晚上，我们全家围在一起包饺子。', 'Dànián sānshí wǎnshang, wǒmen quánjiā wéi zài yìqǐ bāo jiǎozi.', 'Đêm giao thừa, cả nhà tôi quây quần bên nhau gói sủi cảo.'],
+      ['饺子', 'jiǎozi', 'n.', 'Sủi cảo, bánh chẻo', 'dumpling', '刚煮好的饺子热腾腾的，蘸点儿醋特别香。', 'Gāng zhǔhǎo de jiǎozi rèténgténg de, zhàn diǎnr cù tèbié xiāng.', 'Sủi cảo vừa luộc xong nóng hổi, chấm chút giấm thơm cực kỳ.'],
+      ['包', 'bāo', 'v./m.', 'Gói, bọc; gói/túi (lượng từ)', 'wrap; make (dumplings); pack', '奶奶包得又快又好看，我得慢慢向她学。', 'Nǎinai bāo de yòu kuài yòu hǎokàn, wǒ děi mànman xiàng tā xué.', 'Bà gói vừa nhanh vừa đẹp, tôi phải từ từ học theo bà.'],
+      ['学会', 'xuéhuì', 'v.', 'Học được, biết cách làm', 'learn to; master', '我刚刚看视频学会了包饺子，今晚露一手！', 'Wǒ gānggāng kàn shìpín xuéhuì le bāo jiǎozi, jīnwǎn lòu yìshǒu!', 'Con vừa xem video học được cách gói sủi cảo rồi, tối nay trổ tài nhé!'],
+      ['阿姨', 'āyí', 'n.', 'Cô, dì', 'auntie; aunt', '张阿姨特别热情，还教我怎么擀饺子皮呢。', 'Zhāng āyí tèbié rèqíng, hái jiāo wǒ zěnme gǎn jiǎozipí ne.', 'Dì Trương nhiệt tình lắm, còn dạy tôi cách cán vỏ sủi cảo nữa.'],
+      ['叔叔', 'shūshu', 'n.', 'Chú, bác trai', 'uncle', '王叔叔每年春节都会给我们发红包。', 'Wáng shūshu měinián Chūnjié dōu huì gěi wǒmen fā hóngbāo.', 'Chú Vương năm nào dịp Tết cũng lì xì cho chúng tôi.'],
+      ['节', 'jié', 'n./m.', 'Ngày lễ, tiết học, đốt', 'festival; holiday; class period', '明天下午还有两节汉语口语课，别迟到啊。', 'Míngtiān xiàwǔ hái yǒu liǎng jié Hànyǔ kǒuyǔ kè, bié chídào a.', 'Chiều mai còn hai tiết khẩu ngữ tiếng Trung nữa, đừng đi muộn nhé.'],
+      ['节日', 'jiérì', 'n.', 'Ngày lễ, ngày tết', 'festival; holiday', '每个传统节日背后都有温暖的团圆故事。', 'Měi gè chuántǒng jiérì bèihòu dōu yǒu wēnnuǎn de tuányuán gùshi.', 'Đằng sau mỗi ngày lễ truyền thống đều có những câu chuyện đoàn viên ấm áp.'],
+      ['过节', 'guòjié', 'v.', 'Đón lễ, ăn tết', 'celebrate a holiday / festival', '今年春节我想留在中国，跟朋友一起过节。', 'Jīnnián Chūnjié wǒ xiǎng liú zài Zhōngguó, gēn péngyou yìqǐ guòjié.', 'Tết năm nay tôi muốn ở lại Trung Quốc đón Tết cùng bạn bè.'],
+      ['刚', 'gāng', 'adv.', 'Vừa, vừa mới', 'just; just now', '他刚到机场，大概半小时后就能回家。', 'Tā gāng dào jīchǎng, dàgài bàn xiǎoshí hòu jiù néng huíjiā.', 'Anh ấy vừa tới sân bay, khoảng nửa tiếng nữa là về đến nhà.'],
+      ['刚刚', 'gānggāng', 'adv.', 'Vừa mới (nhấn mạnh sự gần)', 'just; only a moment ago', '我们刚刚把教室打扫干净，你别把鞋弄脏了。', 'Wǒmen gānggāng bǎ jiàoshì dǎsǎo gānjìng, nǐ bié bǎ xié nòng zāng le.', 'Bọn mình vừa mới quét dọn lớp sạch sẽ xong, cậu đừng làm bẩn đấy.'],
+      ['大概', 'dàgài', 'adv.', 'Khoảng chừng, đại khái, có lẽ', 'probably; roughly; about', '春节学校大概放七八天假，足够回家陪父母了。', 'Chūnjié xuéxiào dàgài fàng qī bā tiān jià, zúgòu huíjiā péi fùmǔ le.', 'Dịp Tết trường học nghỉ khoảng bảy tám ngày, đủ để về quê thăm bố mẹ.'],
+      ['怎样', 'zěnyàng', 'pron.', 'Thế nào, ra sao', 'how; in what way', '无论遇到怎样的困难，他都保持乐观的心态。', 'Wúlùn yùdào zěnyàng de kùnnan, tā dōu bǎochí lèguān de xīntài.', 'Dù gặp khó khăn thế nào, cậu ấy vẫn giữ tâm thế lạc quan.'],
+      ['不久', 'bùjiǔ', 'adv./n.', 'Không lâu sau, chẳng bao lâu', 'not long; soon', '大学毕业后不久，她就收到了公司的录用通知。', 'Dàxué bìyè hòu bùjiǔ, tā jiù shōudào le gōngsī de lùyòng tōngzhī.', 'Tốt nghiệp đại học không lâu sau, cô ấy đã nhận được thư trúng tuyển của công ty.'],
+      ['发生', 'fāshēng', 'v.', 'Xảy ra, phát sinh', 'happen; occur; take place', '这一年发生了好多变化，我也成长了不少。', 'Zhè yì nián fāshēng le hǎo duō biànhuà, wǒ yě chéngzhǎng le bùshǎo.', 'Một năm qua đã xảy ra rất nhiều thay đổi, tôi cũng trưởng thành lên không ít.'],
+      ['懂得', 'dǒngde', 'v.', 'Hiểu, hiểu biết, trân trọng', 'understand; know how to', '出国留学以后，我才真正懂得家人的辛苦。', 'Chūguó liúxué yǐhòu, wǒ cái zhēnzhèng dǒngde jiārén de xīnkǔ.', 'Sau khi đi du học rồi, tôi mới thực sự thấu hiểu nỗi vất vả của người thân.'],
+      ['出发', 'chūfā', 'v.', 'Xuất phát, khởi hành', 'set off; depart', '明天早上七点准时从学校门口出发去机场。', 'Míngtiān zǎoshang qī diǎn zhǔnshí cóng xuéxiào ménkǒu chūfā qù jīchǎng.', '7 giờ sáng mai đúng giờ xuất phát từ cổng trường ra sân bay.'],
+      ['毕业', 'bìyè', 'v.', 'Tốt nghiệp', 'graduate', '还有最后一个学期，我们就要毕业各奔东西了。', 'Hái yǒu zuìhòu yí gè xuéqī, wǒmen jiù yào bìyè gèbēndōngxī le.', 'Chỉ còn học kỳ cuối cùng nữa thôi là chúng mình tốt nghiệp rồi mỗi người một ngả.'],
+      ['只要', 'zhǐyào', 'conj.', 'Chỉ cần (đi với 就)', 'as long as (paired with 就)', '只要你愿意尝试，包饺子其实一点儿也不难。', 'Zhǐyào nǐ yuànyi chángshì, bāo jiǎozi qíshí yìdiǎnr yě bù nán.', 'Chỉ cần bạn chịu thử sức thì gói sủi cảo thực ra chẳng khó chút nào.'],
+      ['坚持', 'jiānchí', 'v.', 'Kiên trì, kiên định', 'persist; keep on; stick to', '只要一直坚持努力，就一定能看到进步。', 'Zhǐyào yìzhí jiānchí nǔlì, jiù yídìng néng kàndào jìnbù.', 'Chỉ cần luôn kiên trì nỗ lực thì nhất định sẽ thấy sự tiến bộ.'],
+      ['高中', 'gāozhōng', 'n.', 'Trung học phổ thông, cấp ba', 'high school; senior high', '他从高中起就喜欢上了中医文化。', 'Tā cóng gāozhōng qǐ jiù xǐhuan shàng le Zhōngyī wénhuà.', 'Từ hồi cấp ba cậu ấy đã thích văn hóa Đông y rồi.'],
+      ['医学', 'yīxué', 'n.', 'Y học, ngành y', 'medicine; medical science', '学医学虽然很辛苦，但能帮助很多人觉得很值得。', 'Xué yīxué suīrán hěn xīnkǔ, dàn néng bāngzhù hěn duō rén juéde hěn zhídé.', 'Học ngành y tuy rất vất vả, nhưng giúp được nhiều người nên thấy rất xứng đáng.'],
+      ['完成', 'wánchéng', 'v.', 'Hoàn thành', 'complete; finish; accomplish', '我们终于按时完成了今年所有的学习任务！', 'Wǒmen zhōngyú ànshí wánchéng le jīnnián suǒyǒu de xuéxí rènwu!', 'Chúng tôi cuối cùng cũng hoàn thành đúng hạn toàn bộ nhiệm vụ học tập năm nay!'],
+      ['目标', 'mùbiāo', 'n.', 'Mục tiêu', 'goal; target; objective', '新的一年，我的小目标是顺利通过HSK三级考试。', 'Xīn de yì nián, wǒ de xiǎo mùbiāo shì shùnlì tōngguò HSK sān jí kǎoshì.', 'Năm mới mục tiêu nhỏ của mình là thi đỗ HSK 3 thuận lợi.']
+    ],
+    levelUpWords: [
+      ['年夜饭', 'niányèfàn', 'n.', 'Bữa cơm tất niên, cơm đêm Giao thừa', 'New Year\'s Eve dinner', '春节最期待的就是全家一起吃一顿丰盛的年夜饭！', 'Chūnjié zuì qīdài de jiùshì quánjiā yìqǐ chī yí dùn fēngshèng de niányèfàn!', 'Điều mong chờ nhất dịp Tết chính là cả nhà quây quần ăn bữa cơm tất niên thịnh soạn!', 'Biểu tượng đoàn viên số 1 của Tết Trung Quốc, gắn liền với hoạt động gói sủi cảo.'],
+      ['春晚', 'Chūnwǎn', 'n.', 'Gala chào Xuân (chương trình Tết CCTV)', 'CCTV Spring Festival Gala', '我们一边包饺子一边看春晚，年味儿特别足！', 'Wǒmen yìbiān bāo jiǎozi yìbiān kàn Chūnwǎn, niánwèir tèbié zú!', 'Nhà mình vừa gói sủi cảo vừa xem Gala chào Xuân, không khí Tết ngập tràn!', 'Cách gọi tắt quen thuộc của “春节联欢晚会” mà mọi người Trung Quốc đều dùng.'],
+      ['抢红包', 'qiǎng hóngbāo', 'v.', 'Giật lì xì online (trên WeChat)', 'grab digital red packets', '快点儿打开微信群，老板开始发红包让大家抢红包了！', 'Kuàidiǎnr dǎkāi Wēixìn qún, lǎobǎn kāishǐ fā hóngbāo ràng dàjiā qiǎng hóngbāo le!', 'Mau mở nhóm WeChat đi, sếp bắt đầu phát lì xì cho mọi người giật rồi kìa!', 'Hoạt động Tết hiện đại không thể thiếu trong mọi nhóm bạn và gia đình tại Trung Quốc.'],
+      ['年味儿', 'niánwèir', 'n.', 'Không khí Tết, hương vị Tết', 'festive New Year atmosphere', '大街上挂满了红灯笼，终于有点儿年味儿了。', 'Dàjiē shàng guàmǎn le hóng dēnglong, zhōngyú yǒudiǎnr niánwèir le.', 'Ngoài phố treo đầy đèn lồng đỏ, cuối cùng cũng thấy có không khí Tết rồi.', 'Từ giàu cảm xúc khi mô tả cảm giác Tết đến gần, ấm áp và rộn ràng.'],
+      ['露一手', 'lòu yìshǒu', 'v.', 'Trổ tài, khoe tay nghề (thường là nấu ăn)', 'show off one\'s skill', '今晚聚会你可得露一手，大家还等着尝你的饺子呢！', 'Jīnwǎn jùhuì nǐ kě děi lòu yìshǒu, dàjiā hái děngzhe cháng nǐ de jiǎozi ne!', 'Tiệc tối nay cậu nhất định phải trổ tài đấy, mọi người đang chờ nếm sủi cảo của cậu kìa!', 'Cụm khẩu ngữ cực tự nhiên dùng khi đã học được kỹ năng mới như nấu ăn hay gói sủi cảo.'],
+      ['打卡', 'dǎkǎ', 'v.', 'Check-in / Duy trì thói quen đều đặn mỗi ngày', 'check in (daily habit or landmark)', '我每天坚持打卡背二十个新词，效果真不错。', 'Wǒ měitiān jiānchí dǎkǎ bèi èrshí gè xīncí, xiàoguǒ zhēn búcuò.', 'Mình kiên trì check-in học 20 từ mới mỗi ngày, hiệu quả thật sự rất ổn.', 'Trong học tập, “坚持打卡” là từ siêu phổ biến khi nói về giữ chuỗi học tiếng Trung.'],
+      ['小目标', 'xiǎo mùbiāo', 'n.', 'Mục tiêu nhỏ (thiết thực, từng bước)', 'small achievable goal', '先定个小目标，比如这个月学会做五道中国菜。', 'Xiān dìng gè xiǎo mùbiāo, bǐrú zhège yuè xuéhuì zuò wǔ dào Zhōngguó cài.', 'Đặt một mục tiêu nhỏ trước đi, ví dụ tháng này học nấu năm món Trung Quốc.', 'Cụm từ vui vẻ, gần gũi giúp việc lên kế hoạch học tập bớt áp lực hơn.'],
+      ['团圆', 'tuányuán', 'v./adj.', 'Đoàn viên, sum họp gia đình', 'reunite; family reunion', '春节的意义就在于一家人平平安安、团团圆圆。', 'Chūnjié de yìyì jiù zàiyú yìjiārén píngpíng\'ān\'ān, tuántuányuányuán.', 'Ý nghĩa của Tết nằm ở việc cả gia đình bình an và sum họp đoàn viên.', 'Từ vựng cốt lõi về văn hóa gia đình trong mọi dịp lễ lớn (Tết, Trung thu).'],
+      ['顺顺利利', 'shùnshùnlìlì', 'adj.', 'Thuận lợi, suôn sẻ (dùng chúc Tết)', 'smoothly; without a hitch', '祝你新的一年学业进步、工作顺顺利利！', 'Zhù nǐ xīn de yì nián xuéyè jìnbù, gōngzuò shùnshùnlìlì!', 'Chúc bạn năm mới học hành tiến bộ, công việc thuận buồm xuôi gió!', 'Từ láy chúc Tết siêu dễ dùng với bạn bè, thầy cô, đồng nghiệp.']
+    ],
+    grammar: [
+      {
+        title: '1. Cách biểu thị số ước lượng (概数表达法)',
+        titleEn: '1. Approximate numbers with consecutive digits',
+        formula: 'Số n + Số (n+1) + Lượng từ + (Danh từ)',
+        desc: 'Trong tiếng Trung giao tiếp hàng ngày, người ta ghép hai chữ số tự nhiên LIỀN KỀ nhau (一两, 两三, 五六, 七八...) trước lượng từ để chỉ số lượng ước chừng, khoảng chừng. Có thể thêm “大概” ở trước để nhấn mạnh thêm.',
+        descEn: 'Place two consecutive integers together before a measure word to express an approximate amount (e.g., 七八天 = about 7 or 8 days).',
+        tip: '⚠️ Chỉ ghép hai số LIỀN KỀ tăng dần! Không nói “五七天” hay “二四个人”. Và với số 2–3, thường dùng “两三个” chứ không dùng “二三个”.',
+        examples: [
+          ['春节我们学校大概放七八天假。', 'Chūnjié wǒmen xuéxiào dàgài fàng qī bā tiān jià.', 'Dịp Tết trường chúng tôi nghỉ khoảng bảy tám ngày.'],
+          ['从这里坐地铁到机场差不多五六十分钟。', 'Cóng zhèlǐ zuò dìtiě dào jīchǎng chàbuduō wǔ liùshí fēnzhōng.', 'Từ đây đi tàu điện ngầm ra sân bay mất chừng năm sáu mươi phút.'],
+          ['今天聚会来了两三个来自英国的新邻居。', 'Jīntiān jùhuì lái le liǎng sān gè láizì Yīngguó de xīn línjū.', 'Buổi tiệc hôm nay có khoảng hai ba người hàng xóm mới từ Anh tới.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cách nói số ước lượng ĐÚNG trong tiếng Trung:',
+            opts: ['我买了二四个苹果。', '我买了两三个苹果。', '我买了三五个苹果。', '我买了六八个苹果。'],
+            ans: 1,
+            exp: 'Phải dùng hai số tự nhiên liền kề và dùng “两” trước “三”: “两三个苹果” (khoảng hai ba quả táo).'
+          },
+          {
+            q: '“我在中国大概住了七八年” nghĩa là gì?',
+            opts: [
+              'Tôi sống ở Trung Quốc đúng 78 năm',
+              'Tôi sống ở Trung Quốc khoảng 7 hoặc 8 năm',
+              'Tôi sống ở Trung Quốc 15 năm',
+              'Tôi mới tới Trung Quốc hôm qua'
+            ],
+            ans: 1,
+            exp: 'Ghép hai số liền kề “七八” trước “年” biểu thị số năm ước lượng là 7 hoặc 8 năm.'
+          },
+          {
+            q: 'Điền lượng từ/số thích hợp: “等一下，大概再过________分钟饺子就煮好了！”',
+            opts: ['一三', '八九', '四六', '二三'],
+            ans: 1,
+            exp: 'Chỉ có “八九” (8–9 phút) là cặp số tự nhiên liền kề chuẩn xác.'
+          }
+        ]
+      },
+      {
+        title: '2. Phân biệt “刚才” và “刚刚”',
+        titleEn: '2. Distinguishing “刚才” vs “刚刚”',
+        formula: '刚才 (Danh từ thời gian) ≠ 刚刚 (Phó từ)',
+        desc: 'Cả hai đều mang nghĩa “vừa mới, vừa nãy”, nhưng “刚才” là DANH TỪ chỉ vài phút trước (có thể đứng đầu câu, sau chủ ngữ hoặc làm định ngữ “刚才的电话”) và có thể kết hợp phủ định “刚才没来”. Còn “刚刚” là PHÓ TỪ (chỉ đứng SAU chủ ngữ, trước động từ) nhấn mạnh thời gian rất ngắn theo cảm nhận người nói.',
+        descEn: '“刚才” is a time noun (a few minutes ago; usable before the subject or with 的). “刚刚” is an adverb (placed after the subject, emphasizes recency subjectively).',
+        tip: '💡 Mẹo nhớ 1 giây: Có chữ “的” (……的电话) hoặc đứng TRƯỚC chủ ngữ (……你去哪儿了？) → CHẮC CHẮN là “刚才”! Đi với khoảng thời gian dài theo cảm nhận (vừa mới đến Bắc Kinh 2 tháng) → dùng “刚刚”!',
+        examples: [
+          ['刚才的电话是我妈妈打来的，叫我们早点儿回家。', 'Gāngcái de diànhuà shì wǒ māma dǎ lái de, jiào wǒmen zǎodiǎnr huíjiā.', 'Cuộc điện thoại vừa nãy là mẹ tôi gọi đấy, bảo chúng mình về nhà sớm.'],
+          ['他刚刚毕业两个月，已经找到满意的工作了。', 'Tā gānggāng bìyè liǎng gè yuè, yǐjīng zhǎodào mǎnyì de gōngzuò le.', 'Cậu ấy vừa mới tốt nghiệp hai tháng thôi mà đã tìm được việc ưng ý rồi.'],
+          ['刚才你没接电话，我以为你出发了呢。', 'Gāngcái nǐ méi jiē diànhuà, wǒ yǐwéi nǐ chūfā le ne.', 'Vừa nãy cậu không nghe máy, tôi tưởng cậu xuất phát rồi chứ.']
+        ],
+        drills: [
+          {
+            q: 'Chọn từ ĐÚNG điền vào chỗ trống: “________那个人是谁？我怎么没见过？”',
+            opts: ['刚刚', '刚才', '只要', '大概'],
+            ans: 1,
+            exp: 'Đứng trước danh từ “那个人” làm định ngữ thời gian → chỉ có thể dùng danh từ “刚才”.'
+          },
+          {
+            q: 'Câu nào dưới đây dùng SAI từ “刚刚”?',
+            opts: [
+              '我刚刚学会包饺子，包得还不太好看。',
+              '他刚刚来中国三个月，汉语就说得不错了。',
+              '刚刚的会议非常重要，请大家认真记笔记。',
+              '他们刚刚从北京出发。'
+            ],
+            ans: 2,
+            exp: '“刚刚” là phó từ nên KHÔNG thể đứng trước “的 + Danh từ” (“刚刚的会议” là sai; phải sửa thành “刚才的会议”).'
+          },
+          {
+            q: 'Điền vào câu: “________我打过电话给你，可是你关机了。”',
+            opts: ['刚才', '刚刚', '只要', '从'],
+            ans: 0,
+            exp: 'Đứng đầu câu trước chủ ngữ “我” → ưu tiên dùng danh từ chỉ thời gian “刚才”.'
+          }
+        ]
+      },
+      {
+        title: '3. Câu điều kiện đủ “只要……，就……” & “从……起”',
+        titleEn: '3. Sufficient condition “只要……，就……” & “从……起”',
+        formula: '只要 + Điều kiện đủ，(S) + 就 + Kết quả / 从 + Mốc thời gian + 起',
+        desc: '“只要……，就……” nêu điều kiện ĐỦ: không cần gì cao siêu, chỉ cần có điều kiện này là kết quả ở vế sau chắc chắn đạt được (“chỉ cần... là/thì...”). “从……起” dùng để xác định mốc thời gian bắt đầu của một thói quen, sự việc hoặc thay đổi (“kể từ... trở đi”).',
+        descEn: '“只要……就……” expresses a sufficient condition ("as long as..., then..."). “从……起” marks the starting point in time ("starting from...").',
+        tip: '🎯 So sánh nhanh: “只要坚持，就能学会” (tích cực, nhấn mạnh dễ đạt) vs “只有坚持，才能学会” (chặt chẽ, nhấn mạnh điều kiện duy nhất bắt buộc).',
+        examples: [
+          ['只要一直坚持努力，就一定能完成自己的目标。', 'Zhǐyào yìzhí jiānchí nǔlì, jiù yídìng néng wánchéng zìjǐ de mùbiāo.', 'Chỉ cần luôn kiên trì nỗ lực thì nhất định sẽ hoàn thành được mục tiêu của mình.'],
+          ['从高中起，他就一直梦想着成为一名医生。', 'Cóng gāozhōng qǐ, tā jiù yìzhí mèngxiǎngzhe chéngwéi yì míng yīshēng.', 'Kể từ hồi cấp ba, cậu ấy đã luôn mơ ước trở thành một bác sĩ.'],
+          ['从今天起，我每天坚持打卡复习二十个生词。', 'Cóng jīntiān qǐ, wǒ měitiān jiānchí dǎkǎ fùxí èrshí gè shēngcí.', 'Kể từ hôm nay, tôi kiên trì check-in ôn tập hai mươi từ mới mỗi ngày.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cặp từ đúng: “________你愿意多练习，包饺子________一点儿也不难。”',
+            opts: ['只有 / 就', '只要 / 就', '虽然 / 就', '从 / 起'],
+            ans: 1,
+            exp: 'Diễn đạt điều kiện đủ (chỉ cần chịu luyện tập là không khó) → dùng cặp “只要……，就……”.'
+          },
+          {
+            q: 'Hoàn thành câu mốc thời gian: “________下周一________，图书馆晚上延长开放到十点。”',
+            opts: ['只要 / 就', '只有 / 才', '从 / 起', '一边 / 一边'],
+            ans: 2,
+            exp: '“从下周一起” (kể từ thứ Hai tuần sau trở đi) dùng cấu trúc cố định “从……起”.'
+          },
+          {
+            q: 'Chọn câu diễn đạt ĐÚNG:',
+            opts: [
+              '只要天气好，我们就出发去公园。',
+              '只要天气好，我们才出发去公园。',
+              '从起明天，我要早睡早起。',
+              '刚才我来北京三年了。'
+            ],
+            ans: 0,
+            exp: 'Câu A dùng chuẩn cặp “只要……，就……”. B sai cặp từ; C sai vị trí 起; D sai dùng 刚才 cho mốc 3 năm.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['大年三十一边包饺子一边看春晚，再加上群里抢红包，年味儿别提多足了！', 'Dànián sānshí yìbiān bāo jiǎozi yìbiān kàn Chūnwǎn, zài jiāshàng qún lǐ qiǎng hóngbāo, niánwèir biétí duō zú le!', 'Đêm giao thừa vừa gói sủi cảo vừa xem Gala chào Xuân, thêm vụ giật lì xì trong nhóm nữa, không khí Tết ngập tràn khỏi nói!', 'Making dumplings while watching the Gala on New Year\'s Eve, plus grabbing digital red packets—the festive vibe couldn\'t be stronger!', 'Chia sẻ cảm xúc đón Tết cùng bạn bè', ['包饺子', '春晚', '抢红包', '年味儿'], '一边……，一边……'],
+      ['我刚刚看视频学会了包饺子，今晚聚会正好可以露一手！', 'Wǒ gānggāng kàn shìpín xuéhuì le bāo jiǎozi, jīnwǎn jùhuì zhènghǎo kěyǐ lòu yìshǒu!', 'Mình vừa mới xem video học được cách gói sủi cảo, tiệc tối nay đúng lúc để trổ tài rồi!', 'I just learned how to make dumplings from a video—tonight\'s party is the perfect chance to show off my skill!', 'Khoe vui trên nhóm chat trước buổi tụ tập', ['刚刚', '学会', '包饺子', '露一手'], '刚刚 (phó từ)'],
+      ['春节学校大概放七八天假，足够我回家陪家人吃年夜饭了。', 'Chūnjié xuéxiào dàgài fàng qī bā tiān jià, zúgòu wǒ huíjiā péi jiārén chī niányèfàn le.', 'Dịp Tết trường học nghỉ khoảng bảy tám ngày, đủ để mình về nhà ăn cơm tất niên cùng gia đình rồi.', 'School gives roughly seven or eight days off for Spring Festival—plenty of time to go home for reunion dinner.', 'Nói về kế hoạch nghỉ Tết với bạn cùng phòng', ['春节', '大概', '年夜饭'], 'Số ước lượng (七八天)'],
+      ['刚才张阿姨打电话说，明天早上七点准时从楼下出发。', 'Gāngcái Zhāng āyí dǎ diànhuà shuō, míngtiān zǎoshang qī diǎn zhǔnshí cóng lóuxià chūfā.', 'Vừa nãy dì Trương gọi điện bảo 7 giờ sáng mai đúng giờ xuất phát từ dưới nhà.', 'Auntie Zhang just called to say we\'ll set off promptly at 7 a.m. from downstairs tomorrow.', 'Chuyển lời nhắn cho cả nhà', ['刚才', '阿姨', '出发'], '刚才 (danh từ)'],
+      ['他从高中起就一直坚持学医学，现在终于要毕业实现梦想了。', 'Tā cóng gāozhōng qǐ jiù yìzhí jiānchí xué yīxué, xiànzài zhōngyú yào bìyè shíxiàn mèngxiǎng le.', 'Cậu ấy từ hồi cấp ba đã luôn kiên trì theo học ngành y, giờ cuối cùng sắp tốt nghiệp thực hiện ước mơ rồi.', 'He\'s stuck to studying medicine ever since high school, and now he\'s finally about to graduate and live his dream.', 'Nhìn lại chặng đường phấn đấu của bạn', ['高中', '坚持', '医学', '毕业'], '从……起'],
+      ['只要定个小目标并每天坚持打卡，就一定能按时完成任务！', 'Zhǐyào dìng gè xiǎo mùbiāo bìng měitiān jiānchí dǎkǎ, jiù yídìng néng ànshí wánchéng rènwu!', 'Chỉ cần đặt một mục tiêu nhỏ và kiên trì check-in mỗi ngày thì nhất định sẽ hoàn thành nhiệm vụ đúng hạn!', 'As long as you set a small goal and check in daily, you\'ll definitely finish the task on time!', 'Động viên nhóm học tiếng Trung đầu năm mới', ['只要', '小目标', '坚持', '打卡', '完成'], '只要……，就……'],
+      ['毕业后不久发生了好多事情，也让我真正懂得了家人的辛苦。', 'Bìyè hòu bùjiǔ fāshēng le hǎo duō shìqing, yě ràng wǒ zhēnzhèng dǒngde le jiārén de xīnkǔ.', 'Không lâu sau khi tốt nghiệp đã xảy ra rất nhiều chuyện, cũng giúp mình thực sự thấu hiểu nỗi vất vả của người thân.', 'A lot happened shortly after graduating, which made me truly understand how hard my family worked.', 'Tâm sự trưởng thành trong dịp đoàn viên', ['毕业', '不久', '发生', '懂得'], '让 + O + V'],
+      ['祝叔叔阿姨新的一年身体健健康康，工作生活顺顺利利、团团圆圆！', 'Zhù shūshu āyí xīn de yì nián shēntǐ jiànjiànkāngkāng, gōngzuò shēnghuó shùnshùnlìlì, tuántuányuányuán!', 'Chúc chú dì năm mới sức khỏe dồi dào, công việc cuộc sống thuận lợi, gia đình đoàn viên!', 'Wishing Uncle and Auntie great health, smooth work and life, and warm family reunions in the new year!', 'Lời chúc Tết lễ phép khi tới nhà chơi', ['叔叔', '阿姨', '顺顺利利', '团圆'], 'Từ láy chúc Tết (AABB)']
+    ],
+    dialogue: {
+      scene: 'Đón Tết Nguyên Đán ấm áp và gói sủi cảo tại nhà Lý Văn',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '张阿姨、李叔叔，新年好！我刚刚学会了包饺子，今天能跟着你们露一手吗？', py: 'Zhāng āyí, Lǐ shūshu, xīnnián hǎo! Wǒ gānggāng xuéhuì le bāo jiǎozi, jīntiān néng gēnzhe nǐmen lòu yìshǒu ma?', vi: 'Dì Trương, chú Lý ơi, chúc mừng năm mới! Con vừa học được cách gói sủi cảo, hôm nay cho con trổ tài cùng chú dì nhé!' },
+        { spk: 'B', name: '李文妈妈', zh: '太欢迎啦！祝你新的一年学业顺顺利利！刚才李文还打电话问你来了没有呢。', py: 'Tài huānyíng la! Zhù nǐ xīn de yì nián xuéyè shùnshùnlìlì! Gāngcái Lǐ Wén hái dǎ diànhuà wèn nǐ lái le méiyǒu ne.', vi: 'Chào đón quá đi chứ! Chúc con năm mới học hành thuận lợi nhé! Vừa nãy Lý Văn còn gọi điện hỏi con đã tới chưa đấy.' },
+        { spk: 'A', name: '白家月', zh: '这里年味儿真足！春节学校大概放七八天假，能吃到您家的年夜饭太幸福了。', py: 'Zhèlǐ niánwèir zhēn zú! Chūnjié xuéxiào dàgài fàng qī bā tiān jià, néng chīdào nín jiā de niányèfàn tài xìngfú le.', vi: 'Ở đây không khí Tết đậm đà quá! Tết trường nghỉ khoảng bảy tám ngày, được ăn cơm tất niên nhà dì hạnh phúc thật đấy.' },
+        { spk: 'B', name: '李文妈妈', zh: '客气什么，以后有空儿就常来过节！对了，墙上那张照片是李文从北京出发留学时照的。', py: 'Kèqi shénme, yǐhòu yǒukòngr jiù cháng lái guòjié! Duì le, qiáng shàng nà zhāng zhàopiàn shì Lǐ Wén cóng Běijīng chūfā liúxué shí zhào de.', vi: 'Khách sáo gì chứ, sau này rảnh cứ qua đón lễ thường xuyên! À, tấm ảnh trên tường là chụp lúc Lý Văn xuất phát từ Bắc Kinh đi du học đấy.' },
+        { spk: 'A', name: '白家月', zh: '他从高中起就坚持学医学，还有一学期就要毕业了，真佩服他！', py: 'Tā cóng gāozhōng qǐ jiù jiānchí xué yīxué, hái yǒu yì xuéqī jiù yào bìyè le, zhēn pèifú tā!', vi: 'Anh ấy từ hồi cấp ba đã kiên trì học ngành y, còn một học kỳ nữa là tốt nghiệp rồi, khâm phục anh ấy thật!' },
+        { spk: 'B', name: '李文妈妈', zh: '只要一直坚持下去，你也能完成自己的小目标！快来包饺子吧，春晚马上就开始了。', py: 'Zhǐyào yìzhí jiānchí xiàqù, nǐ yě néng wánchéng zìjǐ de xiǎo mùbiāo! Kuài lái bāo jiǎozi ba, Chūnwǎn mǎshàng jiù kāishǐ le.', vi: 'Chỉ cần luôn kiên trì đi tiếp thì con cũng sẽ hoàn thành mục tiêu nhỏ của mình thôi! Mau lại gói sủi cảo đi, Gala chào Xuân sắp chiếu rồi.' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'Tới nhà bạn Trung Quốc đón Tết, câu chúc nào dành cho bố mẹ bạn (chú dì) là tự nhiên và ấm áp nhất?',
+        opts: [
+          '叔叔阿姨新年好，祝您们身体健康、万事顺顺利利！',
+          '叔叔阿姨，刚才我把手机关机了。',
+          '你不是应该去爬楼梯吗？',
+          '我每天大概吃七八个动物园。'
+        ],
+        ans: 0,
+        exp: 'Lời chúc Tết kết hợp “新年好”, “身体健康” và “顺顺利利” cực kỳ chuẩn mực, lễ phép.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Phân biệt “刚才” và “刚刚”: Chọn câu ĐÚNG ngữ pháp:',
+        opts: [
+          '刚刚的电影太好看了！',
+          '刚才他来中国半年了。',
+          '刚才那个电话是谁打来的？',
+          '他把刚刚的作业忘在家里了。'
+        ],
+        ans: 2,
+        exp: '“刚才” là danh từ thời gian, có thể đứng trước “那个电话” làm định ngữ. Các câu A, D dùng sai “刚刚” trước 的; câu B dùng sai “刚才” với khoảng thời gian nửa năm.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn cách nói số ước lượng đúng điền vào câu: “这盘饺子我大概吃了________个，已经很饱了。”',
+        opts: ['三五', '八九', '一四', '六八'],
+        ans: 1,
+        exp: 'Số ước lượng trong tiếng Trung ghép hai số tự nhiên liền kề nhau → chỉ có “八九” (8–9 cái) là đúng.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Đêm giao thừa bạn bè rủ nhau “快打开微信群抢红包！”, nghĩa là làm gì?',
+        opts: [
+          'Mở nhóm WeChat để xem tin tức thời tiết',
+          'Mở nhóm WeChat để bấm nhận lì xì điện tử (hồng bao online)',
+          'Mở nhóm WeChat để mua vé tàu về quê',
+          'Mở nhóm WeChat để học cách gói sủi cảo'
+        ],
+        ans: 1,
+        exp: '“抢红包” (giật lì xì online trên WeChat) là nét văn hóa Tết hiện đại cực kỳ phổ biến ở Trung Quốc.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “从高中起，李文就决定要学医学。虽然课程很难，但他一直坚持打卡复习，毕业后不久就顺利进了一家大医院。” — Điều nào ĐÚNG về Lý Văn?',
+        opts: [
+          'Lý Văn mới quyết định học y vào năm cuối đại học',
+          'Lý Văn từ bỏ giữa chừng vì bài quá khó',
+          'Lý Văn kiên trì học ngành y từ cấp ba và sớm tìm được việc ở bệnh viện lớn',
+          'Lý Văn chưa tốt nghiệp đại học'
+        ],
+        ans: 2,
+        exp: 'Đoạn văn nêu rõ “从高中起……坚持……毕业后不久就顺利进了一家大医院”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền cặp từ phù hợp: “________每天坚持听二十分钟中文，一年后________会有很大进步。”',
+        opts: ['从 / 起', '只要 / 就', '一会儿 / 一会儿', '关于 / 的'],
+        ans: 1,
+        exp: 'Nêu điều kiện đủ để chắc chắn đạt kết quả → dùng “只要……，就……”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A khen: “你包得真好看！” — B muốn đáp khiêm tốn nhưng vui vẻ vì mới học:',
+        opts: [
+          '哪儿呀，我刚刚看视频学会的，还得再多练习！',
+          '当然，我已经把饺子关机了。',
+          '关于这个问题，我不懂得春天。',
+          '我们大概七八天出发一次。'
+        ],
+        ans: 0,
+        exp: 'Cách đáp khiêm tốn “哪儿呀” (đâu có đâu) kèm “我刚刚学会的” là phản xạ giao tiếp chuẩn bản xứ.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi nghe bạn nói “今晚聚餐你可得露一手！”, bạn ấy đang mong đợi điều gì ở bạn?',
+        opts: [
+          'Mong bạn rửa bát giúp mọi người',
+          'Mong bạn trổ tài nấu một món ngon cho cả nhóm thưởng thức',
+          'Mong bạn kể một câu chuyện buồn',
+          'Mong bạn về nhà sớm trước 7 giờ'
+        ],
+        ans: 1,
+        exp: '“露一手” nghĩa là trổ tài, khoe tay nghề (đặc biệt hay dùng trong nấu nướng).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt đúng nghĩa “Kể từ tháng sau, tôi sẽ bắt đầu chạy bộ mỗi sáng”:',
+        opts: [
+          '起下个月从，我每天早上跑步。',
+          '从下个月起，我每天早上开始跑步。',
+          '只要下个月起，我就跑步了。',
+          '刚才下个月起，我每天跑步。'
+        ],
+        ans: 1,
+        exp: 'Cấu trúc chuẩn là “从 + Mốc thời gian + 起”: 从下个月起…….'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Điền từ đúng vào chỗ trống: “经历过这件事以后，我才真正________朋友有多重要。”',
+        opts: ['出发', '包', '懂得', '大概'],
+        ans: 2,
+        exp: '“懂得” (thấu hiểu, nhận ra ý nghĩa sâu sắc) là động từ chuẩn xác nhất đi với mệnh đề cảm xúc phía sau.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn: “妈妈，飞机刚刚降落，大概还要四五十分钟才能到家，您别着急做晚饭，咱们一起吃！” — Người gửi đang ở đâu?',
+        opts: [
+          'Đã về đến cửa nhà rồi',
+          'Đang ngồi ở quán trà sữa gần trường',
+          'Đang trên máy bay chưa cất cánh',
+          'Vừa mới hạ cánh ở sân bay'
+        ],
+        ans: 3,
+        exp: '“飞机刚刚降落” nghĩa là máy bay vừa mới hạ cánh, còn mất khoảng 40–50 phút nữa mới về tới nhà.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trong câu “挂上红灯笼、贴好春联，家里一下子就有年味儿了！”, từ “年味儿” chỉ điều gì?',
+        opts: [
+          'Mùi vị đặc trưng của bánh sủi cảo',
+          'Không khí rộn ràng, đậm đà chất Tết',
+          'Thời tiết lạnh giá mùa đông',
+          'Số lượng ngày nghỉ lễ'
+        ],
+        ans: 1,
+        exp: '“年味儿” là từ miêu tả không khí, cảm xúc đón Tết truyền thống rất sống động.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ khác biệt về từ loại trong 4 từ sau:',
+        opts: ['刚才', '春节', '刚刚', '高中'],
+        ans: 2,
+        exp: '“刚刚” là phó từ, trong khi “刚才”, “春节”, “高中” đều là danh từ.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: “你新年有什么小目标吗？” — B trả lời hợp lý nhất là:',
+        opts: [
+          '我想每天坚持打卡背单词，顺利完成HSK三级考试！',
+          '因为我去年买了大概一三本书。',
+          '我刚才把医生放进屋子里了。',
+          '只有春节，才包了阿姨。'
+        ],
+        ans: 0,
+        exp: 'Mục tiêu thực tế kết hợp tự nhiên “坚持打卡” và “完成考试”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'So sánh nghĩa hai câu: (1) “只要努力，就能做好” và (2) “只有努力，才能做好”. Câu nào nhấn mạnh sự nỗ lực là điều kiện bắt buộc duy nhất?',
+        opts: [
+          'Chỉ câu (1)',
+          'Cả hai câu hoàn toàn khác chủ ngữ',
+          'Chỉ câu (2)',
+          'Cả hai câu đều sai ngữ pháp'
+        ],
+        ans: 2,
+        exp: '“只有……，才……” (chỉ có... mới...) nhấn mạnh tính duy nhất và bắt buộc của điều kiện.'
+      }
+    ]
   }
 ];

@@ -1158,5 +1158,1111 @@ window.BAOBEI_SHARDS['hsk1_p1'] = [
         exp: 'Trong bài khóa 3 Bài 4 《新HSK教程1》, Vương Nhất Tuyết đáp rất tự nhiên: "她今年十二。" (khi số tuổi từ trên 10 trong khẩu ngữ đáp lại câu hỏi 多大, chữ 岁 có thể nói đầy đủ "十二岁" hoặc lược gọn "十二").'
       }
     ]
+  },
+  {
+    id: 5,
+    level: 'hsk1',
+    titleZh: '今天我休息',
+    titleVi: 'Hôm nay tôi nghỉ',
+    titleEn: 'Today is my day off',
+    pages: '027–034',
+    topic: 'Ngày tháng và hoạt động hằng ngày',
+    objectives: [
+      'Biết cách nói năm, tháng, ngày và thứ trong tuần theo trật tự tiếng Trung',
+      'Sử dụng câu vị ngữ danh từ để giới thiệu ngày tháng và tuổi tác',
+      'Dùng động từ năng nguyện 会 để nói về kỹ năng học được',
+      'Trao đổi về ngày nghỉ, lịch đi làm, tan làm và hoạt động thường ngày'
+    ],
+    words: [
+      ['今天', 'jīntiān', 'n.', 'hôm nay', 'today', '今天我休息，不去公司。', 'Jīntiān wǒ xiūxi, bú qù gōngsī.', 'Hôm nay tôi nghỉ, không đến công ty.'],
+      ['明天', 'míngtiān', 'n.', 'ngày mai', 'tomorrow', '明天是星期一，我要上班。', 'Míngtiān shì xīngqīyī, wǒ yào shàngbān.', 'Ngày mai là thứ hai, tôi phải đi làm.'],
+      ['昨天', 'zuótiān', 'n.', 'hôm qua', 'yesterday', '昨天我很忙，没时间休息。', 'Zuótiān wǒ hěn máng, méi shíjiān xiūxi.', 'Hôm qua tôi rất bận, không có thời gian nghỉ.'],
+      ['星期', 'xīngqī', 'n.', 'tuần, thứ', 'week; day of the week', '今天星期几？', 'Jīntiān xīngqī jǐ?', 'Hôm nay thứ mấy?'],
+      ['星期天', 'xīngqītiān', 'n.', 'Chủ nhật (khẩu ngữ)', 'Sunday', '星期天我经常在家做饭。', 'Xīngqītiān wǒ jīngcháng zài jiā zuòfàn.', 'Chủ nhật tôi thường nấu ăn ở nhà.'],
+      ['星期日', 'xīngqīrì', 'n.', 'Chủ nhật (trang trọng)', 'Sunday (formal)', '这个星期日你休息吗？', 'Zhège xīngqīrì nǐ xiūxi ma?', 'Chủ nhật này bạn có nghỉ không?'],
+      ['休息', 'xiūxi', 'v.', 'nghỉ ngơi', 'to rest; take a day off', '你累了，快休息吧。', 'Nǐ lèi le, kuài xiūxi ba.', 'Bạn mệt rồi, mau nghỉ ngơi đi.'],
+      ['工作', 'gōngzuò', 'v./n.', 'làm việc; công việc', 'to work; job', '他的工作很忙。', 'Tā de gōngzuò hěn máng.', 'Công việc của anh ấy rất bận.'],
+      ['上班', 'shàngbān', 'v.', 'đi làm', 'to go to work', '我星期一到星期五上班。', 'Wǒ xīngqīyī dào xīngqīwǔ shàngbān.', 'Tôi đi làm từ thứ hai đến thứ sáu.'],
+      ['下班', 'xiàbān', 'v.', 'tan làm', 'to get off work', '你今天几点下班？', 'Nǐ jīntiān jǐ diǎn xiàbān?', 'Hôm nay mấy giờ bạn tan làm?'],
+      ['时间', 'shíjiān', 'n.', 'thời gian', 'time', '你明天有时间吗？', 'Nǐ míngtiān yǒu shíjiān ma?', 'Ngày mai bạn có thời gian không?'],
+      ['年', 'nián', 'n./m.', 'năm', 'year', '今年是2026年。', 'Jīnnián shì èr líng èr liù nián.', 'Năm nay là năm 2026.'],
+      ['月', 'yuè', 'n.', 'tháng', 'month', '一年有十二个月。', 'Yì nián yǒu shí\'èr ge yuè.', 'Một năm có mười hai tháng.'],
+      ['号', 'hào', 'm./n.', 'ngày (văn nói)', 'day of the month (spoken)', '今天是五月十号。', 'Jīntiān shì wǔ yuè shí hào.', 'Hôm nay là ngày 10 tháng 5.'],
+      ['日', 'rì', 'm./n.', 'ngày (văn viết)', 'day of the month (formal)', '明天是十月一日。', 'Míngtiān shì shí yuè yī rì.', 'Ngày mai là ngày 1 tháng 10.'],
+      ['会', 'huì', 'aux.', 'biết (qua học tập)', 'can; know how to', '我会写汉字，也会说汉语。', 'Wǒ huì xiě Hànzì, yě huì shuō Hànyǔ.', 'Tôi biết viết chữ Hán, cũng biết nói tiếng Trung.'],
+      ['做饭', 'zuòfàn', 'v.', 'nấu cơm, nấu ăn', 'to cook', '我妈妈很会做饭。', 'Wǒ māma hěn huì zuòfàn.', 'Mẹ tôi nấu ăn rất ngon.'],
+      ['饺子', 'jiǎozi', 'n.', 'sủi cảo, bánh chẻo', 'dumplings', '我们今天一起吃饺子吧。', 'Wǒmen jīntiān yìqǐ chī jiǎozi ba.', 'Hôm nay chúng ta cùng ăn sủi cảo nhé.'],
+      ['电脑', 'diànnǎo', 'n.', 'máy tính', 'computer', '这是我的新电脑。', 'Zhè shì wǒ de xīn diànnǎo.', 'Đây là máy tính mới của tôi.'],
+      ['写', 'xiě', 'v.', 'viết', 'to write', '你会写这个汉字吗？', 'Nǐ huì xiě zhège Hànzì ma?', 'Bạn có biết viết chữ Hán này không?']
+    ],
+    levelUpWords: [
+      ['周末', 'zhōumò', 'n.', 'cuối tuần', 'weekend', '这个周末你有什么打算？', 'Zhège zhōumò nǐ yǒu shénme dǎsuàn?', 'Cuối tuần này bạn có dự định gì không?', 'Người Trung Quốc rất hay rủ nhau đi chơi bằng từ 周末 thay vì nói tách 星期六和星期日.'],
+      ['加班', 'jiābān', 'v.', 'tăng ca, làm thêm giờ', 'to work overtime', '他今天又要加班到九点。', 'Tā jīntiān yòu yào jiābān dào jiǔ diǎn.', 'Hôm nay anh ấy lại phải tăng ca đến 9 giờ.', 'Từ siêu thực tế nơi công sở Trung Quốc, trái nghĩa với 准时下班 (tan làm đúng giờ).'],
+      ['请假', 'qǐngjià', 'v.', 'xin nghỉ phép', 'to ask for leave', '我身体不舒服，想请假一天。', 'Wǒ shēntǐ bù shūfu, xiǎng qǐngjià yì tiān.', 'Tôi thấy không khỏe, muốn xin nghỉ phép một ngày.', 'Khác với 休息 (nghỉ ngơi/ngày nghỉ), 请假 là chủ động xin phép sếp hoặc giáo viên nghỉ.'],
+      ['安排', 'ānpái', 'n./v.', 'sắp xếp, lịch trình', 'schedule; to arrange', '你明天的安排怎么样？', 'Nǐ míngtiān de ānpái zěnme yàng?', 'Lịch trình ngày mai của bạn thế nào?', 'Hay dùng trong cả giao tiếp WeChat lẫn công việc khi hỏi kế hoạch ngày nghỉ.'],
+      ['有空', 'yǒukòng', 'v.', 'có rảnh, rảnh rỗi', 'to be free', '你星期六有空吗？一起喝咖啡吧。', 'Nǐ xīngqīliù yǒukòng ma? Yìqǐ hē kāfēi ba.', 'Thứ bảy bạn có rảnh không? Cùng đi uống cà phê nhé.', 'Nói tự nhiên và thân mật hơn 有时间 khi rủ bạn bè gặp mặt.'],
+      ['宅在家', 'zhái zài jiā', 'phrase', 'ở nhà suốt (không ra ngoài)', 'to stay home all day', '下雨天我喜欢宅在家看电影。', 'Xiàyǔtiān wǒ xǐhuan zhái zài jiā kàn diànyǐng.', 'Ngày mưa tôi thích ở nhà cả ngày xem phim.', 'Từ lóng đời sống cực kỳ phổ biến với giới trẻ Trung Quốc dịp cuối tuần.'],
+      ['外卖', 'wàimài', 'n.', 'đồ ăn giao tận nơi', 'food delivery', '今天不想做饭，我们点外卖吧。', 'Jīntiān bù xiǎng zuòfàn, wǒmen diǎn wàimài ba.', 'Hôm nay không muốn nấu cơm, mình đặt đồ ăn giao tận nơi đi.', 'Gắn liền với Meituan (美团) và Ele.me (饿了么) trong sinh hoạt hằng ngày ở Trung Quốc.'],
+      ['日期', 'rìqī', 'n.', 'ngày tháng', 'date', '请写上今天的日期。', 'Qǐng xiěshàng jīntiān de rìqī.', 'Vui lòng ghi ngày tháng hôm nay vào.', 'Thường gặp trên biểu mẫu, hóa đơn, hợp đồng và lịch điện thoại.']
+    ],
+    grammar: [
+      {
+        title: '1. Cách biểu đạt thời gian (年 / 月 / 号 / 星期)',
+        titleEn: '1. Expressing Dates and Days (Year / Month / Day / Weekday)',
+        formula: 'Năm (年) + Tháng (月) + Ngày (号/日) + Thứ (星期...)',
+        desc: 'Trong tiếng Trung, các đơn vị thời gian luôn xếp theo thứ tự từ LỚN đến NHỎ (ngược lại với tiếng Việt). Trong văn nói hằng ngày người ta dùng 号 (hào), còn văn viết hoặc thông báo trang trọng dùng 日 (rì). Chủ nhật có hai cách nói: 星期天 (khẩu ngữ) và 星期日 (trang trọng).',
+        descEn: 'Chinese dates always go from largest unit to smallest: year, month, day, weekday. Use 号 in speech and 日 in writing.',
+        tip: '❌ Sai: 今天是十号五月星期二 (xếp nhỏ trước lớn như tiếng Việt). ✅ Đúng: 今天是五月十号，星期二。Lưu ý đọc năm từng chữ số một: 2026年 đọc là èr líng èr liù nián.',
+        examples: [
+          ['今天是2026年6月8号，星期一。', 'Jīntiān shì èr líng èr liù nián liù yuè bā hào, xīngqīyī.', 'Hôm nay là thứ hai, ngày 8 tháng 6 năm 2026.'],
+          ['明天是九月十日，星期三。', 'Míngtiān shì jiǔ yuè shí rì, xīngqīsān.', 'Ngày mai là thứ tư, ngày 10 tháng 9.'],
+          ['星期天你上班吗？', 'Xīngqītiān nǐ shàngbān ma?', 'Chủ nhật bạn có đi làm không?']
+        ],
+        drills: [
+          {
+            q: 'Cách nói đúng của "Thứ năm, ngày 12 tháng 8 năm 2026" trong văn nói là:',
+            opts: ['2026年星期四8月12号', '8月12号2026年星期四', '2026年8月12号星期四', '12号8月2026年星期四'],
+            ans: 2,
+            exp: 'Tiếng Trung bắt buộc xếp từ đơn vị lớn đến nhỏ: Năm (2026年) → Tháng (8月) → Ngày (12号) → Thứ (星期四).'
+          },
+          {
+            q: 'Chọn câu hỏi đúng để hỏi "Hôm nay là thứ mấy?":',
+            opts: ['今天星期几？', '今天星期多少？', '今天几月几号？', '今天什么星期？'],
+            ans: 0,
+            exp: 'Để hỏi thứ trong tuần, người Trung Quốc dùng 星期几 (vì thứ chỉ từ 1 đến 6/Chủ nhật). 几月几号 là hỏi ngày mấy tháng mấy.'
+          },
+          {
+            q: 'Trong văn bản hành chính/trang trọng, người ta thường dùng cặp từ nào?',
+            opts: ['五月十号，星期天', '五月十日，星期日', '五月十号，星期日', '十日五月，星期天'],
+            ans: 1,
+            exp: '日 và 星期日 mang sắc thái trang trọng, dùng trong văn viết, hợp đồng và lịch chính thức; 号 và 星期天 dùng trong giao tiếp hằng ngày.'
+          }
+        ]
+      },
+      {
+        title: '2. Câu vị ngữ danh từ (名词谓语句)',
+        titleEn: '2. Nominal Predicate Sentences',
+        formula: 'S + Danh từ / Cụm danh từ (thời gian, ngày tháng, tuổi, giá tiền)',
+        desc: 'Khi nói về ngày tháng, thứ trong tuần, thời tiết, tuổi tác hoặc quê quán trong câu khẳng định ngắn gọn, tiếng Trung có thể dùng trực tiếp danh từ hoặc cụm số lượng làm vị ngữ mà KHÔNG cần thêm động từ 是. Khi phủ định thì phải thêm 不是.',
+        descEn: 'In affirmative sentences stating dates, days, ages, or prices, nouns can act directly as predicates without 是. Use 不是 for negation.',
+        tip: 'Mẹo nhớ nhanh: Khẳng định bỏ 是 cho tự nhiên (今天星期五), nhưng phủ định bắt buộc có 不是 (今天不是星期五，今天星期四).',
+        examples: [
+          ['今天五月三号，星期二。', 'Jīntiān wǔ yuè sān hào, xīngqī\'èr.', 'Hôm nay là thứ ba, ngày 3 tháng 5.'],
+          ['明天不是星期天。', 'Míngtiān bú shì xīngqītiān.', 'Ngày mai không phải là Chủ nhật.'],
+          ['我女儿今年十岁。', 'Wǒ nǚ\'ér jīnnián shí suì.', 'Con gái tôi năm nay mười tuổi.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu phủ định đúng cho câu vị ngữ danh từ "昨天星期一":',
+            opts: ['昨天不星期一。', '昨天没星期一。', '昨天不是星期一。', '昨天没有星期一。'],
+            ans: 2,
+            exp: 'Câu vị ngữ danh từ khi chuyển sang phủ định bắt buộc phải thêm 不是 trước vị ngữ danh từ.'
+          },
+          {
+            q: 'Câu nào sau đây là câu vị ngữ danh từ tự nhiên trong tiếng Trung?',
+            opts: ['我明天休息。', '今天五月二十号。', '她会做饭。', '他去公司上班。'],
+            ans: 1,
+            exp: '"今天五月二十号" có cụm danh từ thời gian "五月二十号" trực tiếp làm vị ngữ, không cần động từ 是.'
+          },
+          {
+            q: 'Dịch sang tiếng Trung câu "Ngày mai là thứ bảy, hôm nay là thứ sáu":',
+            opts: ['明天是星期六，今天是星期五。', '明天星期六，今天星期五。', '明天会星期六，今天会星期五。', 'Cả A và B đều đúng'],
+            ans: 3,
+            exp: 'Trong tiếng Trung, cả câu có 是 lẫn câu vị ngữ danh từ bỏ 是 đều đúng ngữ pháp; cách bỏ 是 nghe gọn và tự nhiên hơn trong khẩu ngữ.'
+          }
+        ]
+      },
+      {
+        title: '3. Động từ năng nguyện 会 (huì)',
+        titleEn: '3. Modal Verb 会 (Learned Ability)',
+        formula: 'S + 会 / 不会 + V (+ O)',
+        desc: 'Động từ năng nguyện 会 đứng trước động từ chính để diễn tả khả năng/kỹ năng đạt được thông qua học tập hoặc rèn luyện (biết nói tiếng Trung, biết nấu ăn, biết dùng máy tính). Hình thức phủ định luôn là 不会, và câu hỏi chính phản là 会不会.',
+        descEn: 'The modal verb 会 indicates a skill acquired through learning or practice. Negate with 不会.',
+        tip: '❌ Sai: 我不很会做饭 / 我没会写汉字。 ✅ Đúng: 我不太会做饭 / 我不会写汉字。Đừng nhầm 会 với 不 (phủ định kỹ năng luôn dùng 不会, không dùng 没会).',
+        examples: [
+          ['我会做中国菜，也会包饺子。', 'Wǒ huì zuò Zhōngguó cài, yě huì bāo jiǎozi.', 'Tôi biết nấu món Trung Quốc, cũng biết gói sủi cảo.'],
+          ['我不会用这个电脑。', 'Wǒ bú huì yòng zhège diànnǎo.', 'Tôi không biết dùng cái máy tính này.'],
+          ['你会不会写你的中文名字？', 'Nǐ huì bu huì xiě nǐ de Zhōngwén míngzi?', 'Bạn có biết viết tên tiếng Trung của mình không?']
+        ],
+        drills: [
+          {
+            q: 'Điền từ thích hợp: "我哥哥______做饭，我妈妈很会做饭。"',
+            opts: ['没会', '不会', '不', '没有'],
+            ans: 1,
+            exp: 'Phủ định của động từ năng nguyện 会 bắt buộc là 不会 (không biết làm qua học tập).'
+          },
+          {
+            q: 'Câu nào diễn tả đúng nghĩa "Bạn có biết nói tiếng Trung không?"',
+            opts: ['你说话汉语会吗？', '你会汉语说吗？', '你会说汉语吗？', '你汉语说会吗？'],
+            ans: 2,
+            exp: 'Trật tự chuẩn là: S + 会 + V + O → 你会说汉语吗？'
+          },
+          {
+            q: 'A hỏi: "你会写这个汉字吗？" — Cách đáp phủ định tự nhiên nhất là:',
+            opts: ['我不会。', '我没有。', '我不是。', '我没写。'],
+            ans: 0,
+            exp: 'Câu hỏi dùng 会 thì trả lời ngắn gọn bằng 会 (biết) hoặc 不会 (không biết).'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['今天是星期五，明天我休息。', 'Jīntiān shì xīngqīwǔ, míngtiān wǒ xiūxi.', 'Hôm nay là thứ sáu, ngày mai tôi nghỉ.', 'Today is Friday, and I have tomorrow off.', 'Nói chuyện với đồng nghiệp cuối tuần', ['今天', '明天', '休息'], 'Câu vị ngữ danh từ'],
+      ['这个周末你有空吗？我们一起吃饺子吧。', 'Zhège zhōumò nǐ yǒukòng ma? Wǒmen yìqǐ chī jiǎozi ba.', 'Cuối tuần này bạn có rảnh không? Mình cùng ăn sủi cảo nhé.', 'Are you free this weekend? Let\'s eat dumplings together.', 'Nhắn WeChat rủ bạn đi ăn', ['周末', '有空', '饺子'], 'Lời mời gợi ý với 吧'],
+      ['昨天工作太忙了，今天我要好好休息。', 'Zuótiān gōngzuò tài máng le, jīntiān wǒ yào hǎohao xiūxi.', 'Hôm qua công việc bận quá, hôm nay tôi phải nghỉ ngơi thật tốt.', 'Work was too busy yesterday; today I need a good rest.', 'Than thở với bạn thân về lịch làm việc', ['昨天', '工作', '今天', '休息'], 'Trạng ngữ thời gian'],
+      ['我会做饭，但今天太累了，点外卖吧。', 'Wǒ huì zuòfàn, dàn jīntiān tài lèi le, diǎn wàimài ba.', 'Tôi biết nấu cơm, nhưng hôm nay mệt quá, đặt đồ ăn giao tận nơi đi.', 'I can cook, but I\'m too tired today—let\'s order delivery.', 'Thảo luận bữa tối với người nhà', ['会', '做饭', '外卖'], 'Động từ năng nguyện 会'],
+      ['明天不是星期天，我还要上班。', 'Míngtiān bú shì xīngqītiān, wǒ hái yào shàngbān.', 'Ngày mai không phải Chủ nhật, tôi vẫn phải đi làm.', 'Tomorrow isn\'t Sunday; I still have to go to work.', 'Nhắc lịch cho bạn bè', ['明天', '星期天', '上班'], 'Phủ định câu danh từ'],
+      ['你明天的安排怎么样？有时间见个面吗？', 'Nǐ míngtiān de ānpái zěnme yàng? Yǒu shíjiān jiàn ge miàn ma?', 'Lịch trình ngày mai của bạn thế nào? Có thời gian gặp nhau chút không?', 'How is your schedule tomorrow? Do you have time to meet?', 'Hẹn gặp khách hàng hoặc bạn học', ['明天', '安排', '时间'], 'Hỏi lịch trình'],
+      ['我不会写这个汉字，可以用电脑打字吗？', 'Wǒ bú huì xiě zhège Hànzì, kěyǐ yòng diànnǎo dǎzì ma?', 'Tôi không biết viết chữ Hán này, có thể dùng máy tính gõ không?', 'I don\'t know how to write this character—can I type it on the computer?', 'Trong lớp học tiếng Trung', ['会', '写', '电脑'], 'Phủ định 不会'],
+      ['星期六我要加班，星期日才能宅在家休息。', 'Xīngqīliù wǒ yào jiābān, xīngqīrì cái néng zhái zài jiā xiūxi.', 'Thứ bảy tôi phải tăng ca, Chủ nhật mới được ở nhà nghỉ ngơi.', 'I have to work overtime Saturday; only on Sunday can I stay home and rest.', 'Chia sẻ lịch cuối tuần', ['加班', '星期日', '宅在家', '休息'], 'Trạng ngữ thời gian']
+    ],
+    dialogue: {
+      scene: 'Bạch Gia Nguyệt và Lý Văn trò chuyện về ngày nghỉ cuối tuần',
+      lines: [
+        { spk: 'A', name: '李文', zh: '白家月，今天几月几号？星期几？', py: 'Bái Jiāyuè, jīntiān jǐ yuè jǐ hào? Xīngqī jǐ?', vi: 'Bạch Gia Nguyệt, hôm nay ngày mấy tháng mấy? Thứ mấy rồi?' },
+        { spk: 'B', name: '白家月', zh: '今天五月十号，星期六！明天是星期天，我休息。', py: 'Jīntiān wǔ yuè shí hào, xīngqīliù! Míngtiān shì xīngqītiān, wǒ xiūxi.', vi: 'Hôm nay là ngày 10 tháng 5, thứ bảy! Ngày mai là Chủ nhật, tôi được nghỉ.' },
+        { spk: 'A', name: '李文', zh: '太好了！你明天有时间吗？我们一起做饺子吧。', py: 'Tài hǎo le! Nǐ míngtiān yǒu shíjiān ma? Wǒmen yìqǐ zuò jiǎozi ba.', vi: 'Tuyệt quá! Ngày mai bạn có thời gian không? Chúng ta cùng làm sủi cảo đi.' },
+        { spk: 'B', name: '白家月', zh: '我也想学，可是我不会做饭。', py: 'Wǒ yě xiǎng xué, kěshì wǒ bú huì zuòfàn.', vi: 'Tôi cũng muốn học, nhưng tôi không biết nấu ăn.' },
+        { spk: 'A', name: '李文', zh: '没关系，我会！明天我们不上班，慢慢学。', py: 'Méi guānxi, wǒ huì! Míngtiān wǒmen bú shàngbān, mànmàn xué.', vi: 'Không sao đâu, tôi biết mà! Ngày mai chúng ta không đi làm, cứ từ từ học.' },
+        { spk: 'B', name: '白家月', zh: '好呀，那我明天早上过去你家！', py: 'Hǎo ya, nà wǒ míngtiān zǎoshang guòqù nǐ jiā!', vi: 'Được đấy, vậy sáng mai tôi qua nhà bạn nhé!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: "你明天上班吗？" — Cách trả lời tự nhiên nhất khi ngày mai là ngày nghỉ của B:',
+        opts: ['我不上班，明天我休息。', '我没会休息。', '我明天是电脑。', '昨天我下班。'],
+        ans: 0,
+        exp: 'Trả lời rõ ràng "我不上班，明天我休息。" (Tôi không đi làm, ngày mai tôi nghỉ).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt ĐÚNG ngày tháng theo quy tắc tiếng Trung:',
+        opts: ['今天是2026年10号3月。', '今天是3月10号2026年。', '今天是2026年3月10号。', '今天是10号3月2026年。'],
+        ans: 2,
+        exp: 'Trật tự thời gian bắt buộc từ lớn đến nhỏ: 年 → 月 → 号/日 → 星期.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Điền từ đúng để phân biệt cách dùng trang trọng và khẩu ngữ: "Thông báo công ty ghi: 10月1______，全体______。"',
+        opts: ['号 / 上班', '日 / 休息', '月 / 饺子', '星期 / 电脑'],
+        ans: 1,
+        exp: 'Thông báo trang trọng dùng 日 (10月1日) và toàn thể nghỉ là 全体休息.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Đồng nghiệp nhắn trên WeChat: "不好意思，今天又要加班了。" Từ "加班" có nghĩa là gì?',
+        opts: ['Đi học thêm', 'Tăng ca, làm thêm giờ', 'Xin nghỉ phép', 'Đặt đồ ăn giao tận nơi'],
+        ans: 1,
+        exp: '加班 (jiābān) nghĩa là tăng ca / làm thêm giờ sau giờ tan làm.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn:\n"王一雪：明天是星期日，我不用上班。你想不想来我家吃饺子？我会做饭！"\nHỏi: Câu nào ĐÚNG?',
+        opts: ['Ngày mai Vương Nhất Tuyết phải đi làm', 'Vương Nhất Tuyết biết nấu ăn và muốn mời bạn ăn sủi cảo', 'Hôm nay là Chủ nhật', 'Vương Nhất Tuyết không biết nấu cơm'],
+        ans: 1,
+        exp: 'Tin nhắn nói rõ ngày mai là Chủ nhật không phải đi làm, cô ấy biết nấu ăn (我会做饭) và mời bạn đến nhà ăn sủi cảo.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Tìm lỗi sai trong câu: "我弟弟不有时间，他也没会用电脑。"',
+        opts: ['Câu hoàn toàn đúng', 'Cả "不有" và "没会" đều sai; phải sửa thành "没有" và "不会"', 'Chỉ sai ở "不有"', 'Chỉ sai ở "没会"'],
+        ans: 1,
+        exp: 'Có hai lỗi kinh điển: phủ định của 有 luôn là 没有 (không dùng 不有), và phủ định của 会 luôn là 不会 (không dùng 没会).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Khi muốn rủ bạn bè đi uống trà sữa vào cuối tuần một cách thân mật, câu nào hay nhất?',
+        opts: ['你周末有空吗？一起去喝奶茶吧。', '你昨天有空吗？', '你星期几去公司？', '你今年多大？'],
+        ans: 0,
+        exp: 'Dùng 周末有空吗 và 吧 để đưa ra lời rủ thân thiện, tự nhiên như người bản xứ.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Cặp từ nào đều mang nghĩa "Chủ nhật" trong tiếng Trung?',
+        opts: ['星期六 / 星期天', '星期天 / 星期日', '星期一 / 星期日', '明天 / 今天'],
+        ans: 1,
+        exp: 'Chủ nhật có hai cách nói chính xác là 星期天 (khẩu ngữ) và 星期日 (văn viết).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi bạn bị ốm và muốn xin sếp cho nghỉ 1 ngày, bạn phải dùng động từ nào?',
+        opts: ['下班', '加班', '请假', '宅在家'],
+        ans: 2,
+        exp: '请假 (qǐngjià) nghĩa là xin nghỉ phép.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Trong câu "今天星期三", tại sao không có chữ "是"?',
+        opts: ['Vì câu bị viết thiếu từ', 'Vì đây là câu vị ngữ danh từ, khẳng định ngày thứ có thể bỏ 是', 'Vì 星期三 là động từ', 'Vì chỉ văn viết mới được dùng 是'],
+        ans: 1,
+        exp: 'Câu vị ngữ danh từ cho phép danh từ chỉ thời gian, ngày thứ, tuổi tác trực tiếp làm vị ngữ trong câu khẳng định.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc ghi chú lịch:\n"星期一～星期五：上班\n星期六：加班（上午）\n星期日：休息"\nHỏi: Cả tuần người này chỉ được nghỉ hoàn toàn vào ngày nào?',
+        opts: ['Thứ sáu', 'Thứ bảy', 'Chủ nhật', 'Thứ hai'],
+        ans: 2,
+        exp: 'Thứ 2–6 đi làm, thứ 7 sáng vẫn tăng ca, chỉ có Chủ nhật (星期日) được nghỉ hoàn toàn.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt "做饭" và "吃饺子": câu nào hợp lý?',
+        opts: ['我会做饭，今天我们吃饺子吧。', '我会吃饺子，今天我们做饭了。', '我昨天电脑做饭。', '我明天做饭星期。'],
+        ans: 0,
+        exp: '做饭 là nấu ăn (kỹ năng cần học → dùng 会), còn 吃饺子 là ăn sủi cảo.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Bạn bè lười nấu cơm tối, nói: "太累了，点外卖吧！" Họ đang muốn làm gì?',
+        opts: ['Đi siêu thị mua rau', 'Đặt đồ ăn giao tận nơi', 'Tăng ca ở công ty', 'Viết chữ Hán bằng máy tính'],
+        ans: 1,
+        exp: '点外卖 (diǎn wàimài) là đặt đồ ăn giao tận nơi qua ứng dụng như Meituan hoặc Ele.me.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Đặt câu hỏi đúng cho phần gạch chân: "今天是[五月八号]。"',
+        opts: ['今天星期几？', '今天几点？', '今天几月几号？', '今天什么时候？'],
+        ans: 2,
+        exp: 'Để hỏi ngày tháng cụ thể, dùng mẫu 几月几号 (ngày mấy tháng mấy).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: "你会写汉字吗？" — B mới học nên biết viết một ít, câu trả lời khiêm tốn và đúng ngữ pháp là:',
+        opts: ['我会写一点儿。', '我没写一点儿。', '我不星期天写。', '我是会一点儿电脑。'],
+        ans: 0,
+        exp: '"我会写一点儿。" (Tôi biết viết một chút) là cách đáp tự nhiên và lịch sự nhất.'
+      }
+    ]
+  },
+  {
+    id: 6,
+    level: 'hsk1',
+    titleZh: '你的手机号是多少？',
+    titleVi: 'Số điện thoại của bạn là bao nhiêu?',
+    titleEn: 'What is your phone number?',
+    pages: '035–042',
+    topic: 'Số điện thoại và liên lạc',
+    objectives: [
+      'Hỏi và đọc chính xác số điện thoại (nhớ đọc số 1 là yāo)',
+      'Sử dụng động từ năng nguyện 想 để nói mong muốn, dự định',
+      'Xây dựng câu liên động cơ bản (去 + địa điểm + làm gì)',
+      'Dùng đại từ nghi vấn 怎么 để hỏi phương thức, cách đi lại'
+    ],
+    words: [
+      ['手机', 'shǒujī', 'n.', 'điện thoại di động', 'mobile phone', '这是我的新手机。', 'Zhè shì wǒ de xīn shǒujī.', 'Đây là điện thoại di động mới của tôi.'],
+      ['电话', 'diànhuà', 'n.', 'điện thoại, cuộc gọi', 'telephone; phone call', '我刚才接到一个电话。', 'Wǒ gāngcái jiēdào yí ge diànhuà.', 'Tôi vừa nhận được một cuộc điện thoại.'],
+      ['手机号码', 'shǒujī hàomǎ', 'n.', 'số điện thoại di động', 'mobile phone number', '请问你的手机号码是多少？', 'Qǐngwèn nǐ de shǒujī hàomǎ shì duōshao?', 'Xin hỏi số điện thoại di động của bạn là bao nhiêu?'],
+      ['号码', 'hàomǎ', 'n.', 'số, mã số', 'number; code', '这个号码我记住了。', 'Zhège hàomǎ wǒ jìzhù le.', 'Số này tôi nhớ rồi.'],
+      ['多少', 'duōshao', 'pron.', 'bao nhiêu', 'how much; how many', '你的手机号是多少？', 'Nǐ de shǒujīhào shì duōshao?', 'Số điện thoại của bạn là bao nhiêu?'],
+      ['数字', 'shùzì', 'n.', 'chữ số', 'digit; number', '请你念一下这个数字。', 'Qǐng nǐ niàn yíxià zhège shùzì.', 'Xin bạn đọc giúp con số này.'],
+      ['零', 'líng', 'num.', 'số không', 'zero', '我的号码有两个零。', 'Wǒ de hàomǎ yǒu liǎng ge líng.', 'Số của tôi có hai số không.'],
+      ['一', 'yī', 'num.', 'số một (đọc yāo trong SĐT)', 'one (read yāo in phone numbers)', '手机号码里的“一”通常读“yāo”。', 'Shǒujī hàomǎ lǐ de "yī" tōngcháng dú "yāo".', 'Số "1" trong số điện thoại thường đọc là "yāo".'],
+      ['想', 'xiǎng', 'aux./v.', 'muốn; nghĩ; nhớ', 'want to; think; miss', '我想去超市买点儿东西。', 'Wǒ xiǎng qù chāoshì mǎi diǎnr dōngxi.', 'Tôi muốn đi siêu thị mua chút đồ.'],
+      ['打电话', 'dǎ diànhuà', 'v.', 'gọi điện thoại', 'to make a phone call', '我晚上给你打电话。', 'Wǒ wǎnshang gěi nǐ dǎ diànhuà.', 'Tối nay tôi gọi điện cho bạn.'],
+      ['号', 'hào', 'n.', 'số (dùng cho SĐT, phòng)', 'number', '我的房间号是302。', 'Wǒ de fángjiān hào shì sān líng èr.', 'Số phòng của tôi là 302.'],
+      ['去', 'qù', 'v.', 'đi, đến', 'to go', '明天我想去学校看老师。', 'Míngtiān wǒ xiǎng qù xuéxiào kàn lǎoshī.', 'Ngày mai tôi muốn đến trường thăm thầy giáo.'],
+      ['哪儿', 'nǎr', 'pron.', 'đâu, ở đâu', 'where', '你明天想去哪儿？', 'Nǐ míngtiān xiǎng qù nǎr?', 'Ngày mai bạn muốn đi đâu?'],
+      ['超市', 'chāoshì', 'n.', 'siêu thị', 'supermarket', '公司附近有一个大超市。', 'Gōngsī fùjìn yǒu yí ge dà chāoshì.', 'Gần công ty có một siêu thị lớn.'],
+      ['买', 'mǎi', 'v.', 'mua', 'to buy', '你想买什么东西？', 'Nǐ xiǎng mǎi shénme dōngxi?', 'Bạn muốn mua đồ gì?'],
+      ['东西', 'dōngxi', 'n.', 'đồ vật, đồ đạc', 'thing; stuff', '这个超市的东西非常便宜。', 'Zhège chāoshì de dōngxi fēicháng piányi.', 'Đồ ở siêu thị này vô cùng rẻ.'],
+      ['些', 'xiē', 'm.', 'một vài, một ít', 'some; a few', '我想买些水果和牛奶。', 'Wǒ xiǎng mǎi xiē shuǐguǒ hé niúnǎi.', 'Tôi muốn mua vài loại trái cây và sữa bò.'],
+      ['牛奶', 'niúnǎi', 'n.', 'sữa bò', 'milk', '我每天早上喝一杯牛奶。', 'Wǒ měitiān zǎoshang hē yì bēi niúnǎi.', 'Mỗi sáng tôi uống một cốc sữa bò.'],
+      ['出租车', 'chūzūchē', 'n.', 'xe taxi', 'taxi', '我们坐出租车去超市吧。', 'Wǒmen zuò chūzūchē qù chāoshì ba.', 'Chúng ta bắt taxi đi siêu thị đi.'],
+      ['怎么', 'zěnme', 'pron.', 'như thế nào, làm sao', 'how', '我们怎么去医院？', 'Wǒmen zěnme qù yīyuàn?', 'Chúng ta đi bệnh viện bằng cách nào?'],
+      ['非常', 'fēicháng', 'adv.', 'vô cùng, rất', 'very; extremely', '谢谢你，非常感谢！', 'Xièxie nǐ, fēicháng gǎnxiè!', 'Cảm ơn bạn, vô cùng cảm ơn!']
+    ],
+    levelUpWords: [
+      ['加微信', 'jiā Wēixìn', 'v.', 'kết bạn WeChat', 'to add on WeChat', '方便加个微信吗？', 'Fāngbiàn jiā ge Wēixìn ma?', 'Tiện kết bạn WeChat không?', 'Ở Trung Quốc ngày nay, câu này thậm chí còn phổ biến hơn cả hỏi số điện thoại.'],
+      ['扫一扫', 'sǎo yì sǎo', 'v.', 'quét mã QR', 'to scan a QR code', '你扫一扫我的二维码吧。', 'Nǐ sǎo yì sǎo wǒ de èrwéimǎ ba.', 'Bạn quét mã QR của tôi đi.', 'Câu nói cửa miệng khi kết bạn WeChat hoặc thanh toán Alipay/WeChat Pay.'],
+      ['发消息', 'fā xiāoxi', 'v.', 'nhắn tin', 'to send a message', '我到家了给你发消息。', 'Wǒ dào jiā le gěi nǐ fā xiāoxi.', 'Tôi về đến nhà sẽ nhắn tin cho bạn.', 'Dùng hàng ngày thay cho gọi điện thoại khi việc không quá gấp.'],
+      ['打车', 'dǎchē', 'v.', 'bắt taxi / đặt xe (Didi)', 'to hail a taxi / ride-share', '下雨了，我们打车回去吧。', 'Xiàyǔ le, wǒmen dǎchē huíqù ba.', 'Mưa rồi, chúng ta đặt xe về đi.', 'Cách nói ngắn gọn, hiện đại hơn 坐出租车, dùng cả khi đặt xe trên Didi (滴滴).'],
+      ['购物', 'gòuwù', 'v.', 'mua sắm', 'to go shopping', '周末很多人在超市购物。', 'Zhōumò hěn duō rén zài chāoshì gòuwù.', 'Cuối tuần rất nhiều người mua sắm ở siêu thị.', 'Dùng cả khi mua trực tiếp lẫn mua online (网购 wǎnggòu).'],
+      ['接电话', 'jiē diànhuà', 'v.', 'nghe máy, nhận cuộc gọi', 'to answer the phone', '他在开会，不方便接电话。', 'Tā zài kāihuì, bù fāngbiàn jiē diànhuà.', 'Anh ấy đang họp, không tiện nghe máy.', 'Cặp đối xứng hoàn hảo với 打电话 (gọi điện).'],
+      ['存', 'cún', 'v.', 'lưu (số điện thoại, danh bạ)', 'to save (a number/contact)', '我把你的手机号存好了。', 'Wǒ bǎ nǐ de shǒujīhào cúnhǎo le.', 'Tôi lưu xong số điện thoại của bạn rồi.', 'Dùng rất nhiều khi trao đổi thông tin liên lạc lần đầu.'],
+      ['方便', 'fāngbiàn', 'adj.', 'tiện, thuận tiện', 'convenient', '你现在方便接电话吗？', 'Nǐ xiànzài fāngbiàn jiē diànhuà ma?', 'Bây giờ bạn có tiện nghe máy không?', 'Từ đệm lịch sự kinh điển của người Trung Quốc trước khi nhờ vả hoặc hỏi thông tin.']
+    ],
+    grammar: [
+      {
+        title: '1. Động từ năng nguyện 想 (xiǎng) và Cách đọc số điện thoại',
+        titleEn: '1. Modal Verb 想 and Reading Phone Numbers',
+        formula: 'S + 想 / 不想 + V (+ O)  |  Số 1 trong SĐT đọc là yāo',
+        desc: 'Động từ năng nguyện 想 diễn tả mong muốn, dự định nhẹ nhàng và lịch sự ("muốn làm gì"). Khi đọc số điện thoại, số phòng, số xe buýt trong tiếng Trung, người bản xứ đọc từng chữ số riêng lẻ và số 1 (一) thường đọc thành "yāo" để tránh nhầm với số 7 (七 qī).',
+        descEn: '想 expresses a polite wish or intention. Phone numbers are read digit by digit, with 1 usually pronounced yāo.',
+        tip: 'Mẹo phát âm cực chuẩn: Khi đọc số điện thoại 138-0013-8000, đọc từng số: yāo sān bā líng líng yāo sān bā líng líng líng. Tuyệt đối KHÔNG đọc thành hàng trăm/nghìn!',
+        examples: [
+          ['我想去超市买些牛奶。', 'Wǒ xiǎng qù chāoshì mǎi xiē niúnǎi.', 'Tôi muốn đi siêu thị mua một ít sữa bò.'],
+          ['我今天不想出门，想在家休息。', 'Wǒ jīntiān bù xiǎng chūmén, xiǎng zài jiā xiūxi.', 'Hôm nay tôi không muốn ra ngoài, muốn ở nhà nghỉ.'],
+          ['我的手机号是 139-1025-8801。', 'Wǒ de shǒujīhào shì yāo sān jiǔ yāo líng èr wǔ bā bā líng yāo.', 'Số điện thoại của tôi là 139-1025-8801.']
+        ],
+        drills: [
+          {
+            q: 'Trong số điện thoại 186-0102-7719, chữ số "1" được người Trung Quốc đọc là gì để tránh nhầm với "7"?',
+            opts: ['yī', 'yāo', 'qī', 'liǎng'],
+            ans: 1,
+            exp: 'Trong dãy số điện thoại/mã số/số phòng, số 1 (一) thường đọc là yāo để phân biệt rõ ràng với 七 (qī).'
+          },
+          {
+            q: 'Chọn câu đúng nghĩa "Tôi không muốn gọi điện thoại cho anh ấy":',
+            opts: ['我不给想他打电话。', '我没想给他打电话。', '我不想给他打电话。', '我想不给他打电话。'],
+            ans: 2,
+            exp: 'Cấu trúc phủ định của 想 là 不想 + V → 我不想给他打电话。'
+          },
+          {
+            q: 'Điền từ thích hợp: "请问你的手机号码是______？"',
+            opts: ['几', '怎么', '哪儿', '多少'],
+            ans: 3,
+            exp: 'Hỏi số điện thoại, mã số có nhiều chữ số luôn dùng 多少: 你的手机号码是多少？'
+          }
+        ]
+      },
+      {
+        title: '2. Câu liên động cơ bản (去 + Địa điểm + V)',
+        titleEn: '2. Basic Serial Verb Sentences (Go to + Place + Do Something)',
+        formula: 'S + 去 + Địa điểm (N) + V (+ O)',
+        desc: 'Câu liên động là câu có hai động từ liền nhau cùng chia sẻ một chủ ngữ, trong đó hành động thứ nhất (thường là 去 / 来) chỉ phương hướng di chuyển đến một địa điểm để thực hiện hành động thứ hai (mục đích).',
+        descEn: 'Serial verb sentences place two verbs consecutively under one subject: going to a place to perform an action.',
+        tip: '❌ Sai: 我去买牛奶超市。 ✅ Đúng: 我去超市买牛奶。(Luôn đặt ĐỊA ĐIỂM ngay sau 去, trước động từ mục đích 买!).',
+        examples: [
+          ['我想去超市买点儿东西。', 'Wǒ xiǎng qù chāoshì mǎi diǎnr dōngxi.', 'Tôi muốn đi siêu thị mua chút đồ.'],
+          ['他每天去医院工作。', 'Tā měitiān qù yīyuàn gōngzuò.', 'Anh ấy mỗi ngày đi bệnh viện làm việc.'],
+          ['我们周末去朋友家吃饺子。', 'Wǒmen zhōumò qù péngyou jiā chī jiǎozi.', 'Cuối tuần chúng tôi đến nhà bạn ăn sủi cảo.']
+        ],
+        drills: [
+          {
+            q: 'Sắp xếp các từ thành câu liên động đúng: 去 / 我 / 牛奶 / 超市 / 买',
+            opts: ['我去买牛奶超市。', '我买牛奶去超市。', '我去超市买牛奶。', '超市我去买牛奶。'],
+            ans: 2,
+            exp: 'Cấu trúc chuẩn: S (我) + 去 + Địa điểm (超市) + V (买) + O (牛奶).'
+          },
+          {
+            q: 'Khi muốn phủ định "Tôi không đi siêu thị mua đồ", đặt chữ 不 ở đâu?',
+            opts: ['我去超市不买东西。', '我不去超市买东西。', '我去不超市买东西。', '我买东西不去超市。'],
+            ans: 1,
+            exp: 'Trong câu liên động, từ phủ định 不 đặt trước động từ thứ nhất (去): 我不去超市买东西。'
+          },
+          {
+            q: 'Chọn câu diễn tả đúng mục đích di chuyển:',
+            opts: ['我去医院看医生。', '我医院去看医生。', '我看医生医院去。', '去我医院看医生。'],
+            ans: 0,
+            exp: 'Động từ thứ nhất 去 + địa điểm 医院 + hành động mục đích 看医生.'
+          }
+        ]
+      },
+      {
+        title: '3. Đại từ nghi vấn 怎么 (zěnme)',
+        titleEn: '3. Interrogative Pronoun 怎么 (How)',
+        formula: 'S + 怎么 + V (+ O)?',
+        desc: 'Đại từ nghi vấn 怎么 đứng ngay trước động từ chính để hỏi về cách thức, phương tiện hoặc phương pháp thực hiện hành động ("như thế nào / bằng cách nào").',
+        descEn: '怎么 goes right before the verb to ask how or by what means an action is done.',
+        tip: 'Mẹo nhớ: Trả lời cho câu hỏi 怎么去 (đi bằng cách nào) thường dùng 坐 + phương tiện (坐出租车) hoặc 打车 / 走路.',
+        examples: [
+          ['我们怎么去超市？坐出租车吧。', 'Wǒmen zěnme qù chāoshì? Zuò chūzūchē ba.', 'Chúng ta đi siêu thị bằng cách nào? Bắt taxi đi.'],
+          ['这个汉字怎么写？', 'Zhège Hànzì zěnme xiě?', 'Chữ Hán này viết như thế nào?'],
+          ['我怎么给你打电话？', 'Wǒ zěnme gěi nǐ dǎ diànhuà?', 'Tôi gọi điện cho bạn bằng cách nào?']
+        ],
+        drills: [
+          {
+            q: 'A hỏi: "你______去公司？" — B đáp: "我坐出租车去。"',
+            opts: ['什么', '多少', '怎么', '谁'],
+            ans: 2,
+            exp: 'B trả lời bằng phương tiện đi lại (đi taxi) nên câu hỏi phải dùng 怎么 (bằng cách nào).'
+          },
+          {
+            q: 'Chọn câu hỏi đúng nghĩa "Từ này đọc như thế nào?":',
+            opts: ['这个词怎么读？', '这个词读怎么？', '怎么这个词读？', '这个词是什么读？'],
+            ans: 0,
+            exp: 'Đại từ 怎么 luôn đứng TRƯỚC động từ 读: 这个词怎么读？'
+          },
+          {
+            q: 'Đặt câu đúng với 怎么 khi muốn hỏi đường đến bệnh viện:',
+            opts: ['去医院哪儿怎么？', '医院去怎么？', '怎么去医院？', '去怎么医院？'],
+            ans: 2,
+            exp: 'Mẫu chuẩn: 怎么 + 去 + Địa điểm → 怎么去医院？'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['请问你的手机号是多少？方便加个微信吗？', 'Qǐngwèn nǐ de shǒujīhào shì duōshao? Fāngbiàn jiā ge Wēixìn ma?', 'Xin hỏi số điện thoại của bạn là bao nhiêu? Tiện kết bạn WeChat không?', 'May I ask your phone number? Is it convenient to add you on WeChat?', 'Lần đầu gặp đối tác hoặc bạn mới ở Trung Quốc', ['手机号', '多少', '加微信', '方便'], 'Hỏi thông tin liên lạc'],
+      ['我把你的号码存好了，晚点给你发消息。', 'Wǒ bǎ nǐ de hàomǎ cúnhǎo le, wǎndiǎn gěi nǐ fā xiāoxi.', 'Tôi lưu xong số của bạn rồi, lát nữa tôi nhắn tin cho bạn.', 'I\'ve saved your number; I\'ll text you later.', 'Kết thúc cuộc gặp mặt', ['号码', '存', '发消息'], 'Giao tiếp đời thường'],
+      ['我想去超市买些牛奶和水果，你去不去？', 'Wǒ xiǎng qù chāoshì mǎi xiē niúnǎi hé shuǐguǒ, nǐ qù bu qù?', 'Tôi muốn đi siêu thị mua ít sữa và trái cây, bạn có đi không?', 'I want to go to the supermarket to buy some milk and fruit; wanna come?', 'Rủ bạn cùng phòng đi mua đồ', ['想', '超市', '买', '些', '牛奶'], 'Câu liên động'],
+      ['外面下雨了，我们怎么去？打车吧！', 'Wàimian xiàyǔ le, wǒmen zěnme qù? Dǎchē ba!', 'Ngoài trời mưa rồi, chúng ta đi bằng cách nào? Đặt xe đi!', 'It\'s raining outside—how should we go? Let\'s call a ride!', 'Chuẩn bị ra ngoài cùng bạn', ['怎么', '打车'], 'Đại từ nghi vấn 怎么'],
+      ['我现在不方便接电话，有事请发微信。', 'Wǒ xiànzài bù fāngbiàn jiē diànhuà, yǒu shì qǐng fā Wēixìn.', 'Bây giờ tôi không tiện nghe máy, có việc vui lòng nhắn WeChat nhé.', 'I can\'t take a call right now; please message me on WeChat.', 'Tin nhắn tự động khi bận họp', ['方便', '接电话'], 'Giao tiếp công sở'],
+      ['这个超市的东西非常多，也很便宜。', 'Zhège chāoshì de dōngxi fēicháng duō, yě hěn piányi.', 'Đồ ở siêu thị này vô cùng nhiều, mà cũng rất rẻ.', 'This supermarket has tons of things and is very cheap too.', 'Nhận xét cửa hàng gần nhà', ['超市', '东西', '非常'], 'Phó từ mức độ 非常'],
+      ['你扫一扫我的二维码，就可以加我好友了。', 'Nǐ sǎo yì sǎo wǒ de èrwéimǎ, jiù kěyǐ jiā wǒ hǎoyǒu le.', 'Bạn quét mã QR của tôi là có thể kết bạn được ngay.', 'Just scan my QR code and you can add me as a friend.', 'Hướng dẫn bạn mới kết nối WeChat', ['扫一扫', '加微信'], 'Khẩu ngữ hiện đại'],
+      ['明天我想坐出租车去学校，非常快。', 'Míngtiān wǒ xiǎng zuò chūzūchē qù xuéxiào, fēicháng kuài.', 'Ngày mai tôi muốn đi taxi đến trường, rất nhanh.', 'Tomorrow I want to take a taxi to school; it\'s super fast.', 'Nói về kế hoạch đi lại ngày mai', ['想', '出租车', '非常'], 'Câu liên động']
+    ],
+    dialogue: {
+      scene: 'Dương Đồng Lạc hỏi số điện thoại Vương Nhất Tuyết để tiện liên lạc rủ đi siêu thị',
+      lines: [
+        { spk: 'A', name: '杨同乐', zh: '王一雪，明天你想去哪儿？', py: 'Wáng Yīxuě, míngtiān nǐ xiǎng qù nǎr?', vi: 'Vương Nhất Tuyết, ngày mai bạn muốn đi đâu?' },
+        { spk: 'B', name: '王一雪', zh: '我想去超市买些牛奶和东西。', py: 'Wǒ xiǎng qù chāoshì mǎi xiē niúnǎi hé dōngxi.', vi: 'Tôi muốn đi siêu thị mua ít sữa bò và đồ đạc.' },
+        { spk: 'A', name: '杨同乐', zh: '我也想去！我们怎么去？坐出租车吗？', py: 'Wǒ yě xiǎng qù! Wǒmen zěnme qù? Zuò chūzūchē ma?', vi: 'Tôi cũng muốn đi! Chúng ta đi bằng cách nào? Bắt taxi nhé?' },
+        { spk: 'B', name: '王一雪', zh: '好啊，打车非常快。', py: 'Hǎo a, dǎchē fēicháng kuài.', vi: 'Được chứ, đặt xe rất nhanh.' },
+        { spk: 'A', name: '杨同乐', zh: '对了，你的手机号是多少？我明天给你打电话。', py: 'Duì le, nǐ de shǒujīhào shì duōshao? Wǒ míngtiān gěi nǐ dǎ diànhuà.', vi: 'À đúng rồi, số điện thoại của bạn là bao nhiêu? Mai tôi gọi cho bạn.' },
+        { spk: 'B', name: '王一雪', zh: '138-1002-5918。你也可以扫一扫加我微信！', py: 'Yāo sān bā yāo líng líng èr wǔ jiǔ yāo bā. Nǐ yě kěyǐ sǎo yì sǎo jiā wǒ Wēixìn!', vi: '138-1002-5918. Bạn cũng có thể quét mã kết bạn WeChat với tôi!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: "你的手机号码是多少？" — Cách trả lời đúng quy tắc phát âm số 1:',
+        opts: ['139-0182 (yāo sān jiǔ líng yāo bā èr)', 'một trăm ba chín', '一三九 (yī bǎi sān shí jiǔ)', '今天五月一号'],
+        ans: 0,
+        exp: 'Đọc số điện thoại từng chữ số một và số 1 (一) đọc là yāo.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu liên động đúng ngữ pháp:',
+        opts: ['我去买牛奶超市。', '我去超市买牛奶。', '我买超市去牛奶。', '超市买我去牛奶。'],
+        ans: 1,
+        exp: 'Mẫu chuẩn câu liên động: S + 去 + Địa điểm + V + O → 我去超市买牛奶。'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt "打电话" và "接电话": câu nào dùng ĐÚNG?',
+        opts: ['我在开会，不方便打电话。', '我在开会，不方便接电话。', '我给他接电话了。', '手机号码打电话是多少？'],
+        ans: 1,
+        exp: 'Khi đang họp không tiện nghe máy thì dùng 接电话 (nhận cuộc gọi).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Ở Trung Quốc hiện nay, ngoài hỏi số điện thoại, câu "方便加个微信吗？" dùng để làm gì?',
+        opts: ['Hỏi giá tiền món đồ', 'Xin kết bạn WeChat để liên lạc', 'Gọi xe taxi', 'Hỏi giờ tan làm'],
+        ans: 1,
+        exp: '加微信 (jiā Wēixìn) là kết bạn trên WeChat — phương thức liên lạc phổ biến nhất tại Trung Quốc.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn:\n"杨同乐：我今天不想做饭，想去超市买些东西和牛奶。你要不要我帮你买？"\nHỏi: Dương Đồng Lạc định làm gì?',
+        opts: ['Nấu cơm ở nhà', 'Đi siêu thị mua đồ và sữa', 'Gọi điện cho bác sĩ', 'Đi làm thêm giờ'],
+        ans: 1,
+        exp: 'Câu nói rõ anh ấy không muốn nấu cơm mà muốn đi siêu thị mua chút đồ và sữa (想去超市买些东西和牛奶).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền đại từ nghi vấn phù hợp: "我们______去那个超市？——打车去吧。"',
+        opts: ['谁', '什么', '多少', '怎么'],
+        ans: 3,
+        exp: 'Trả lời bằng cách thức/phương tiện (打车去吧) nên câu hỏi phải dùng 怎么.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Trong câu "我想买些东西", lượng từ "些" mang ý nghĩa gì?',
+        opts: ['Chỉ đúng 1 cái', 'Một vài, một ít (số lượng không xác định)', 'Hàng trăm cái', 'Không có cái nào'],
+        ans: 1,
+        exp: '些 (xiē) là lượng từ chỉ số lượng không xác định ("một vài, một ít").'
+      },
+      {
+        cat: 'levelup',
+        q: 'Từ "打车" trong khẩu ngữ hiện đại Trung Quốc có nghĩa tương đương với:',
+        opts: ['Đi bộ', 'Bắt taxi / đặt xe công nghệ (Didi)', 'Gọi điện thoại', 'Mua sữa bò'],
+        ans: 1,
+        exp: '打车 (dǎchē) nghĩa là bắt taxi hoặc đặt xe qua ứng dụng như Didi.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Khi bạn mới đưa màn hình mã QR WeChat ra và nói "你扫一扫吧", họ muốn bạn làm gì?',
+        opts: ['Quét mã QR để kết bạn/thanh toán', 'Tắt điện thoại đi', 'Đọc to số điện thoại', 'Gọi xe出租车'],
+        ans: 0,
+        exp: '扫一扫 (sǎo yì sǎo) nghĩa là quét mã QR.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào thể hiện đúng cách phủ định của "想"?',
+        opts: ['我没想去超市。', '我不想去超市。', '我想不去超市。', '不去我想超市。'],
+        ans: 1,
+        exp: 'Phủ định của động từ năng nguyện 想 là 不想 + V.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc hội thoại:\nA: 你电话多少？\nB: 135-1102-7709。\nA: 好，我存好了，晚上给你发消息！\nHỏi: Tối nay A sẽ làm gì?',
+        opts: ['Đến nhà B ăn tối', 'Nhắn tin cho B', 'Đi siêu thị với B', 'Không liên lạc với B nữa'],
+        ans: 1,
+        exp: '"晚上给你发消息" nghĩa là tối nay sẽ nhắn tin cho bạn.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phó từ "非常" có mức độ như thế nào so với "很"?',
+        opts: ['Nhẹ hơn "很"', 'Mạnh hơn "很" (vô cùng, cực kỳ)', 'Dùng để phủ định', 'Chỉ dùng trong câu hỏi'],
+        ans: 1,
+        exp: '非常 (fēicháng) biểu thị mức độ cao hơn 很, nghĩa là vô cùng, rất.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Hành động "把你的手机号存好了" nghĩa là gì?',
+        opts: ['Đã xóa số điện thoại của bạn', 'Đã lưu số điện thoại của bạn vào máy', 'Đã quên số điện thoại của bạn', 'Đã đọc sai số điện thoại của bạn'],
+        ans: 1,
+        exp: '存 (cún) trong ngữ cảnh điện thoại nghĩa là lưu số / lưu danh bạ.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Phát hiện lỗi sai trong câu: "他去买东西超市，怎么他去？"',
+        opts: ['Câu hoàn toàn đúng', 'Phải sửa thành "他去超市买东西，他怎么去？"', 'Chỉ cần bỏ chữ "去"', 'Phải thay "怎么" bằng "多少"'],
+        ans: 1,
+        exp: 'Hai lỗi trật tự từ: 1) địa điểm 超市 phải đứng trước 买东西; 2) 怎么 phải đứng sau chủ ngữ 他, trước động từ 去.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Bạn đang bận không nghe máy được, câu nhắn lại lịch sự nhất là:',
+        opts: ['你别打电话了。', '我不知道你是谁。', '我现在不方便接电话，晚点给你回。', '我的手机没有号。'],
+        ans: 2,
+        exp: 'Sử dụng cụm lịch sự "我现在不方便接电话" (bây giờ tôi không tiện nghe máy) rất chuyên nghiệp và thân thiện.'
+      }
+    ]
+  },
+  {
+    id: 7,
+    level: 'hsk1',
+    titleZh: '我晚上六点半下班',
+    titleVi: 'Tôi tan làm lúc sáu giờ rưỡi tối',
+    titleEn: 'I get off work at 6:30 PM',
+    pages: '043–050',
+    topic: 'Thời gian và lịch làm việc',
+    objectives: [
+      'Nói chính xác giờ, phút và "rưỡi" (点 / 分 / 半)',
+      'Sử dụng thành thạo các buổi trong ngày (早上/上午/中午/下午/晚上)',
+      'Đặt trạng ngữ thời gian đúng vị trí trong câu tiếng Trung',
+      'Hỏi đáp lịch đi làm, lên lớp, hẹn đi xem phim bằng trợ từ 吧'
+    ],
+    words: [
+      ['早上', 'zǎoshang', 'n.', 'buổi sáng sớm', 'early morning', '我每天早上七点起床。', 'Wǒ měitiān zǎoshang qī diǎn qǐchuáng.', 'Mỗi sáng sớm tôi thức dậy lúc 7 giờ.'],
+      ['上午', 'shàngwǔ', 'n.', 'buổi sáng', 'morning (before noon)', '我上午有两节汉语课。', 'Wǒ shàngwǔ yǒu liǎng jié Hànyǔ kè.', 'Buổi sáng tôi có hai tiết tiếng Trung.'],
+      ['中午', 'zhōngwǔ', 'n.', 'buổi trưa', 'noon', '中午十二点我们去吃午饭。', 'Zhōngwǔ shí\'èr diǎn wǒmen qù chī wǔfàn.', 'Mười hai giờ trưa chúng tôi đi ăn trưa.'],
+      ['下午', 'xiàwǔ', 'n.', 'buổi chiều', 'afternoon', '下午三点半我有事。', 'Xiàwǔ sān diǎn bàn wǒ yǒu shì.', 'Ba giờ rưỡi chiều tôi có việc.'],
+      ['晚上', 'wǎnshang', 'n.', 'buổi tối', 'evening; night', '我晚上六点半下班。', 'Wǒ wǎnshang liù diǎn bàn xiàbān.', 'Tôi tan làm lúc sáu giờ rưỡi tối.'],
+      ['点', 'diǎn', 'm.', 'giờ (mốc thời gian)', 'o\'clock', '现在是上午九点。', 'Xiànzài shì shàngwǔ jiǔ diǎn.', 'Bây giờ là 9 giờ sáng.'],
+      ['半', 'bàn', 'num.', 'rưỡi, một nửa', 'half', '我们七点半在电影院见。', 'Wǒmen qī diǎn bàn zài diànyǐngyuàn jiàn.', 'Chúng ta gặp nhau lúc 7 giờ rưỡi ở rạp chiếu phim.'],
+      ['分钟', 'fēnzhōng', 'n.', 'phút (khoảng thời gian)', 'minute (duration)', '我等了你十分钟。', 'Wǒ děng le nǐ shí fēnzhōng.', 'Tôi đợi bạn mười phút rồi.'],
+      ['每天', 'měitiān', 'n./adv.', 'mỗi ngày, hằng ngày', 'every day', '他每天都去公司上班。', 'Tā měitiān dōu qù gōngsī shàngbān.', 'Anh ấy mỗi ngày đều đến công ty đi làm.'],
+      ['时候', 'shíhou', 'n.', 'lúc, thời điểm', 'time; moment', '你什么时候下班？', 'Nǐ shénme shíhou xiàbān?', 'Khi nào bạn tan làm?'],
+      ['现在', 'xiànzài', 'n.', 'bây giờ, hiện tại', 'now', '请问现在几点？', 'Qǐngwèn xiànzài jǐ diǎn?', 'Xin hỏi bây giờ là mấy giờ?'],
+      ['分', 'fēn', 'm.', 'phút (mốc giờ)', 'minute (clock time)', '现在八点二十分。', 'Xiànzài bā diǎn èrshí fēn.', 'Bây giờ là 8 giờ 20 phút.'],
+      ['课', 'kè', 'n.', 'bài học, tiết học, lớp', 'class; lesson', '今天的汉语课很有意思。', 'Jīntiān de Hànyǔ kè hěn yǒu yìsi.', 'Tiết tiếng Trung hôm nay rất thú vị.'],
+      ['上课', 'shàngkè', 'v.', 'lên lớp, vào học', 'to attend class', '我们上午八点上课。', 'Wǒmen shàngwǔ bā diǎn shàngkè.', 'Buổi sáng chúng tôi vào học lúc 8 giờ.'],
+      ['见', 'jiàn', 'v.', 'gặp (mặt)', 'to meet; see', '好，明天见！', 'Hǎo, míngtiān jiàn!', 'Được, ngày mai gặp nhé!'],
+      ['吧', 'ba', 'part.', 'nhé, đi, nào (gợi ý)', 'suggestion particle', '我们晚上去看电影吧。', 'Wǒmen wǎnshang qù kàn diànyǐng ba.', 'Tối nay chúng ta đi xem phim nhé.'],
+      ['看', 'kàn', 'v.', 'xem, nhìn, đọc', 'to watch; look; read', '我晚上喜欢看书。', 'Wǒ wǎnshang xǐhuan kànshū.', 'Buổi tối tôi thích đọc sách.'],
+      ['电影', 'diànyǐng', 'n.', 'phim, điện ảnh', 'movie', '这个中国电影非常好看。', 'Zhège Zhōngguó diànyǐng fēicháng hǎokàn.', 'Bộ phim Trung Quốc này rất hay.'],
+      ['电影院', 'diànyǐngyuàn', 'n.', 'rạp chiếu phim', 'cinema', '电影院在超市旁边。', 'Diànyǐngyuàn zài chāoshì pángbiān.', 'Rạp chiếu phim ở cạnh siêu thị.'],
+      ['事', 'shì', 'n.', 'việc, chuyện', 'matter; thing; business', '不好意思，我下午有点儿事。', 'Bù hǎoyìsi, wǒ xiàwǔ yǒu diǎnr shì.', 'Xin lỗi, buổi chiều tôi có chút việc.']
+    ],
+    levelUpWords: [
+      ['准时', 'zhǔnshí', 'adj./adv.', 'đúng giờ', 'on time; punctual', '他每天都准时上班。', 'Tā měitiān dōu zhǔnshí shàngbān.', 'Anh ấy mỗi ngày đều đi làm đúng giờ.', 'Phẩm chất cực kỳ được đánh giá cao trong môi trường làm việc và hẹn hò ở Trung Quốc.'],
+      ['迟到', 'chídào', 'v.', 'đến muộn, trễ giờ', 'to be late', '不好意思，我迟到了五分钟。', 'Bù hǎoyìsi, wǒ chídào le wǔ fēnzhōng.', 'Xin lỗi, tôi đến muộn mất năm phút.', 'Trái nghĩa với 准时, luôn đi với khoảng thời gian phút (分钟) chứ không phải 分.'],
+      ['起床', 'qǐchuáng', 'v.', 'thức dậy', 'to get up', '你周末几点起床？', 'Nǐ zhōumò jǐ diǎn qǐchuáng?', 'Cuối tuần bạn mấy giờ thức dậy?', 'Từ thiết yếu khi miêu tả thói quen sinh hoạt hằng ngày.'],
+      ['睡觉', 'shuìjiào', 'v.', 'đi ngủ', 'to go to sleep', '我每天晚上十一点半睡觉。', 'Wǒ měitiān wǎnshang shíyī diǎn bàn shuìjiào.', 'Mỗi tối tôi đi ngủ lúc 11 giờ rưỡi.', 'Cặp từ đối xứng hoàn hảo với 起床.'],
+      ['赶时间', 'gǎn shíjiān', 'v.', 'vội, gấp thời gian', 'to be in a rush', '我现在赶时间，先走了！', 'Wǒ xiànzài gǎn shíjiān, xiān zǒu le!', 'Bây giờ tôi đang vội, đi trước đây!', 'Khẩu ngữ cực tự nhiên khi đang vội đi làm hoặc kịp giờ tàu/xe.'],
+      ['刻', 'kè', 'm.', '15 phút (một khắc)', 'quarter hour (15 min)', '现在八点一刻（8:15）。', 'Xiànzài bā diǎn yí kè.', 'Bây giờ là 8 giờ 15 phút.', 'Người bản xứ rất hay nói 一刻 (15 phút) và 三刻 (45 phút) khi báo giờ.'],
+      ['差', 'chà', 'v.', 'kém (khi nói giờ)', 'to be short of / to', '差十分九点（8:50）。', 'Chà shí fēn jiǔ diǎn.', 'Chín giờ kém mười (8:50).', 'Cách nói giờ "kém" chuẩn xác trong khẩu ngữ Trung Quốc.'],
+      ['熬夜', 'áoyè', 'v.', 'thức khuya', 'to stay up late', '别熬夜了，明天还要早起上课呢！', 'Bié áoyè le, míngtiān hái yào zǎoqǐ shàngkè ne!', 'Đừng thức khuya nữa, mai còn phải dậy sớm lên lớp đấy!', 'Từ tần suất siêu cao với sinh viên và dân văn phòng Trung Quốc.']
+    ],
+    grammar: [
+      {
+        title: '1. Cách biểu đạt giờ giấc (点 / 分 / 半)',
+        titleEn: '1. Telling Time (点 / 分 / 半)',
+        formula: '(Buổi) + Số giờ + 点 (+ Số phút + 分 / 半)',
+        desc: 'Khi nói giờ trong tiếng Trung, luôn đặt buổi trong ngày (早上/上午/中午/下午/晚上) TRƯỚC giờ (点), rồi mới đến phút (分) hoặc 半 (rưỡi). Lưu ý: số giờ là "2 giờ" phải nói 两点 (không nói 二点!). Nếu phút dưới 10 thì thêm 零 (líng), ví dụ 9:05 là 九点零五分.',
+        descEn: 'Place the part of day before the hour, followed by minutes or 半. Always use 两点 for 2:00.',
+        tip: '❌ Sai: 二点半 / 六点半晚上。 ✅ Đúng: 两点半 / 晚上六点半。Phân biệt 分 (mốc giờ: 六点十分) và 分钟 (khoảng thời gian kéo dài: 等十分钟).',
+        examples: [
+          ['现在早上七点零五分。', 'Xiànzài zǎoshang qī diǎn líng wǔ fēn.', 'Bây giờ là 7 giờ 05 phút sáng.'],
+          ['我下午两点半上课。', 'Wǒ xiàwǔ liǎng diǎn bàn shàngkè.', 'Buổi chiều tôi vào học lúc 2 giờ rưỡi.'],
+          ['我们晚上七点在电影院见。', 'Wǒmen wǎnshang qī diǎn zài diànyǐngyuàn jiàn.', 'Tối nay 7 giờ chúng ta gặp ở rạp chiếu phim.']
+        ],
+        drills: [
+          {
+            q: 'Cách nói ĐÚNG của "2 giờ 30 phút chiều" là:',
+            opts: ['二点半下午', '下午二点半', '下午两点半', '两点半下午'],
+            ans: 2,
+            exp: 'Buổi (下午) đặt trước giờ, và số 2 giờ bắt buộc nói là 两点 → 下午两点半.'
+          },
+          {
+            q: 'Chọn câu đúng nghĩa "Bây giờ là 8 giờ 05 phút sáng":',
+            opts: ['现在上午八点零五分。', '现在上午八点五分钟。', '现在八点五分上午。', '现在上午八零五点。'],
+            ans: 0,
+            exp: 'Mốc giờ dưới 10 phút thêm 零 và dùng đơn vị 分 (không dùng 分钟).'
+          },
+          {
+            q: 'Phân biệt đúng "分" và "分钟": "我迟到了五______。"',
+            opts: ['点', '分', '分钟', '半'],
+            ans: 2,
+            exp: 'Nói về khoảng thời gian kéo dài (muộn mất 5 phút) bắt buộc dùng 分钟.'
+          }
+        ]
+      },
+      {
+        title: '2. Cách sử dụng 半 (bàn)',
+        titleEn: '2. Using 半 (Half)',
+        formula: 'Số giờ + 点 + 半  |  Số + 量词 + 半  (nửa...) ',
+        desc: 'Khi đứng sau 点, 半 có nghĩa là "rưỡi / 30 phút" (ví dụ 六点半 = 6:30). Khi nói khoảng thời gian "một tiếng rưỡi" hoặc "nửa tiếng", cấu trúc khác đi một chút: 一个半小时 (1 tiếng rưỡi) và 半个小时 (nửa tiếng).',
+        descEn: 'After 点, 半 means 30 minutes past the hour. For duration, place 半 around the measure word: 半个小时 or 一个半小时.',
+        tip: 'Mẹo nhớ dễ cực kỳ: "Nửa giờ" là 半个小时 (nửa + lượng từ + danh từ). "1 tiếng rưỡi" là 一个半小时 (số + lượng từ + 半 + danh từ).',
+        examples: [
+          ['我每天晚上六点半下班。', 'Wǒ měitiān wǎnshang liù diǎn bàn xiàbān.', 'Mỗi tối tôi tan làm lúc 6 giờ rưỡi.'],
+          ['电影九点半开始。', 'Diànyǐng jiǔ diǎn bàn kāishǐ.', 'Bộ phim bắt đầu lúc 9 giờ rưỡi.'],
+          ['我等了他半个小时。', 'Wǒ děng le tā bàn ge xiǎoshí.', 'Tôi đã đợi anh ấy nửa tiếng đồng hồ.']
+        ],
+        drills: [
+          {
+            q: 'Cách nói đúng của "10 giờ rưỡi tối" là:',
+            opts: ['十点半晚上', '晚上十点半', '晚上十半点', '十半晚上点'],
+            ans: 1,
+            exp: 'Buổi tối (晚上) + giờ (十点) + rưỡi (半).'
+          },
+          {
+            q: 'Cách nói đúng của "nửa tiếng đồng hồ" là:',
+            opts: ['一点半', '半个小时', '一个半点', '半点钟'],
+            ans: 1,
+            exp: 'Khoảng thời gian "nửa tiếng" nói là 半个小时.'
+          },
+          {
+            q: 'Câu "我每天中午十二点半吃午饭" nghĩa là:',
+            opts: ['Tôi ăn trưa lúc 12 giờ kém 30', 'Tôi ăn trưa lúc 12 giờ rưỡi trưa', 'Tôi ăn trưa trong nửa tiếng', 'Tôi không ăn trưa'],
+            ans: 1,
+            exp: '中午十二点半 = 12:30 trưa.'
+          }
+        ]
+      },
+      {
+        title: '3. Trật tự trạng ngữ thời gian trong câu',
+        titleEn: '3. Word Order of Time Expressions',
+        formula: 'S + Thời gian + (Địa điểm) + V  HOẶC  Thời gian + S + V',
+        desc: 'Khác với tiếng Việt (hay để thời gian cuối câu như "Tôi tan làm lúc 6 giờ rưỡi tối"), trong tiếng Trung cụm thời gian LUÔN đứng TRƯỚC động từ (có thể đứng trước hoặc sau chủ ngữ), tuyệt đối KHÔNG đặt cuối câu!',
+        descEn: 'Time expressions always precede the verb in Chinese—either right after or before the subject, never at the end of the sentence.',
+        tip: '❌ Sai: 我下班晚上六点半。 ✅ Đúng: 我晚上六点半下班。 / 晚上六点半我下班。',
+        examples: [
+          ['我晚上六点半下班。', 'Wǒ wǎnshang liù diǎn bàn xiàbān.', 'Tôi tan làm lúc 6 giờ rưỡi tối.'],
+          ['明天上午九点我们上课。', 'Míngtiān shàngwǔ jiǔ diǎn wǒmen shàngkè.', 'Chín giờ sáng mai chúng tôi lên lớp.'],
+          ['你什么时候去看电影？', 'Nǐ shénme shíhou qù kàn diànyǐng?', 'Khi nào bạn đi xem phim?']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu dịch ĐÚNG nhất của "Tôi lên lớp lúc 8 giờ sáng mỗi ngày":',
+            opts: ['我上课每天早上八点。', '我每天早上八点上课。', '每天我上课早上八点。', '上课我每天早上八点。'],
+            ans: 1,
+            exp: 'Trạng ngữ thời gian (每天早上八点) bắt buộc đứng trước động từ 上课.'
+          },
+          {
+            q: 'Trong câu hỏi "你______下班？", cụm từ nào điền vào để hỏi "khi nào"?',
+            opts: ['什么时候', '什么地方', '几号人', '多少个'],
+            ans: 0,
+            exp: '什么时候 (shénme shíhou) nghĩa là "khi nào / lúc nào", luôn đặt trước động từ 下班.'
+          },
+          {
+            q: 'Câu nào sau đây SAI trật tự từ?',
+            opts: ['明天下午三点见。', '我下午四点去超市。', '我们去看电影晚上七点。', '早上八点半他上班。'],
+            ans: 2,
+            exp: 'Đặt thời gian "晚上七点" ở cuối câu là lỗi tiếng Việt điển hình; phải sửa thành "我们晚上七点去看电影。"'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['我每天早上七点起床，晚上六点半下班。', 'Wǒ měitiān zǎoshang qī diǎn qǐchuáng, wǎnshang liù diǎn bàn xiàbān.', 'Mỗi ngày tôi dậy lúc 7 giờ sáng, tan làm lúc 6 giờ rưỡi tối.', 'I wake up at 7 AM and get off work at 6:30 PM every day.', 'Giới thiệu lịch sinh hoạt hằng ngày', ['每天', '早上', '起床', '晚上', '下班'], 'Trạng ngữ thời gian'],
+      ['不好意思，我迟到了十分钟！', 'Bù hǎoyìsi, wǒ chídào le shí fēnzhōng!', 'Xin lỗi, tôi đến muộn mất mười phút rồi!', 'Sorry, I\'m ten minutes late!', 'Khi chạy vội đến chỗ hẹn', ['迟到', '分钟'], 'Phân biệt 分 / 分钟'],
+      ['我们晚上七点半在电影院门口见吧。', 'Wǒmen wǎnshang qī diǎn bàn zài diànyǐngyuàn ménkǒu jiàn ba.', 'Tối nay 7 giờ rưỡi chúng ta gặp nhau trước cổng rạp phim nhé.', 'Let\'s meet in front of the cinema at 7:30 PM.', 'Chốt lịch hẹn xem phim qua WeChat', ['晚上', '半', '电影院', '见', '吧'], 'Gợi ý với 吧'],
+      ['我现在赶时间，下午有空再给你发消息。', 'Wǒ xiànzài gǎn shíjiān, xiàwǔ yǒukòng zài gěi nǐ fā xiāoxi.', 'Bây giờ tôi đang vội, chiều rảnh tôi nhắn lại cho bạn nhé.', 'I\'m in a rush right now; I\'ll message you when I\'m free this afternoon.', 'Trả lời nhanh khi đang chạy việc', ['现在', '赶时间', '下午'], 'Khẩu ngữ công sở'],
+      ['你上午什么时候上课？准时到吗？', 'Nǐ shàngwǔ shénme shíhou shàngkè? Zhǔnshí dào ma?', 'Sáng nay mấy giờ bạn vào lớp? Có đến đúng giờ không?', 'What time is your class this morning? Will you arrive on time?', 'Hỏi thăm bạn cùng lớp', ['上午', '时候', '上课', '准时'], 'Câu hỏi 什么时候'],
+      ['别熬夜了，明天还要早上八点上班呢！', 'Bié áoyè le, míngtiān hái yào zǎoshang bā diǎn shàngbān ne!', 'Đừng thức khuya nữa, mai còn phải đi làm lúc 8 giờ sáng đấy!', 'Don\'t stay up late—you have work at 8 AM tomorrow!', 'Nhắc nhở bạn thân hoặc người yêu', ['熬夜', '早上'], 'Lời khuyên đời thường'],
+      ['差十分九点，我们快点走吧。', 'Chà shí fēn jiǔ diǎn, wǒmen kuài diǎn zǒu ba.', 'Chín giờ kém mười rồi, chúng ta đi nhanh lên thôi.', 'It\'s ten to nine; let\'s hurry up!', 'Khi sợ trễ giờ họp/học', ['差', '分', '点', '吧'], 'Cách nói giờ kém'],
+      ['不好意思，我今天下午有点儿事，不能去看电影了。', 'Bù hǎoyìsi, wǒ jīntiān xiàwǔ yǒu diǎnr shì, bù néng qù kàn diànyǐng le.', 'Xin lỗi, chiều nay tôi có chút việc, không đi xem phim được rồi.', 'Sorry, something came up this afternoon so I can\'t make it to the movie.', 'Hủy hẹn lịch sự', ['下午', '事', '看', '电影'], 'Giao tiếp lịch sự']
+    ],
+    dialogue: {
+      scene: 'Lưu Minh rủ Dương Đồng Lạc tối nay đi xem phim sau giờ tan làm',
+      lines: [
+        { spk: 'A', name: '刘明', zh: '请问，现在几点？', py: 'Qǐngwèn, xiànzài jǐ diǎn?', vi: 'Cho hỏi, bây giờ là mấy giờ rồi?' },
+        { spk: 'B', name: '杨同乐', zh: '现在下午五点一刻。你今天几点下班？', py: 'Xiànzài xiàwǔ wǔ diǎn yí kè. Nǐ jīntiān jǐ diǎn xiàbān?', vi: 'Bây giờ là 5 giờ 15 phút chiều. Hôm nay mấy giờ bạn tan làm?' },
+        { spk: 'A', name: '刘明', zh: '我晚上六点半下班。你呢？', py: 'Wǒ wǎnshang liù diǎn bàn xiàbān. Nǐ ne?', vi: 'Tôi tan làm lúc 6 giờ rưỡi tối. Còn bạn?' },
+        { spk: 'B', name: '杨同乐', zh: '我六点下班。晚上你有事吗？我们去看电影吧！', py: 'Wǒ liù diǎn xiàbān. Wǎnshang nǐ yǒu shì ma? Wǒmen qù kàn diànyǐng ba!', vi: 'Tôi tan làm lúc 6 giờ. Tối nay bạn có bận gì không? Mình đi xem phim đi!' },
+        { spk: 'A', name: '刘明', zh: '太好了！电影七点半开始，我们七点在电影院见。', py: 'Tài hǎo le! Diànyǐng qī diǎn bàn kāishǐ, wǒmen qī diǎn zài diànyǐngyuàn jiàn.', vi: 'Tuyệt quá! Phim bắt đầu lúc 7 giờ rưỡi, 7 giờ mình gặp ở rạp nhé.' },
+        { spk: 'B', name: '杨同乐', zh: '好，别迟到啊！', py: 'Hǎo, bié chídào a!', vi: 'Được, đừng đến muộn đấy!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: "你每天什么时候下班？" — Câu trả lời đúng trật tự từ là:',
+        opts: ['我下班每天晚上六点半。', '我每天晚上六点半下班。', '每天我下班晚上六点半。', '我六点半下班晚上。'],
+        ans: 1,
+        exp: 'Trạng ngữ thời gian (每天晚上六点半) luôn đặt trước động từ 下班.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn cách nói ĐÚNG của "2 giờ 15 phút chiều":',
+        opts: ['下午二点一刻', '二点一刻下午', '下午两点一刻', '两点十五分下午'],
+        ans: 2,
+        exp: 'Số 2 giờ phải nói là 两点, và 15 phút có thể nói 一刻 hoặc 十五分 → 下午两点一刻.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Điền "分" hoặc "分钟" vào chỗ trống: "电影九点十______开始，我等了他五______。"',
+        opts: ['分钟 / 分', '分 / 分钟', '分 / 分', '分钟 / 分钟'],
+        ans: 1,
+        exp: 'Mốc giờ (9:10) dùng 分; khoảng thời gian (đợi 5 phút) dùng 分钟.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Câu "差十分八点" tương ứng với đồng hồ đang chỉ mấy giờ?',
+        opts: ['8:10', '7:50', '10:08', '8:50'],
+        ans: 1,
+        exp: '差十分八点 = 8 giờ kém 10 = 7:50.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc lịch học của Bạch Gia Nguyệt:\n"上午：8:00–10:00 汉语课\n下午：2:30–4:00 去超市\n晚上：7:00 看电影"\nHỏi: Buổi chiều Bạch Gia Nguyệt làm gì?',
+        opts: ['Học tiếng Trung', 'Đi siêu thị lúc 2 giờ rưỡi', 'Xem phim lúc 7 giờ', 'Đi làm thêm'],
+        ans: 1,
+        exp: 'Lịch ghi rõ 下午 2:30–4:00 là đi siêu thị (去超市).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Trong câu "我晚上有事，不能去看电影了", từ "事" nghĩa là gì?',
+        opts: ['Giờ giấc', 'Việc bận, chuyện riêng', 'Bài học', 'Rạp chiếu phim'],
+        ans: 1,
+        exp: '有事 (yǒu shì) là "có việc bận".'
+      },
+      {
+        cat: 'levelup',
+        q: 'Bạn bè nhắn: "快睡吧，别熬夜了！" Họ đang khuyên bạn điều gì?',
+        opts: ['Đừng dậy sớm', 'Đừng thức khuya nữa', 'Đừng đến muộn', 'Đừng xem phim'],
+        ans: 1,
+        exp: '熬夜 (áoyè) nghĩa là thức khuya.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Cặp từ nào diễn tả thứ tự thời gian trong ngày ĐÚNG từ sáng đến tối?',
+        opts: ['早上 → 中午 → 上午 → 晚上', '早上 → 上午 → 中午 → 下午 → 晚上', '上午 → 早上 → 下午 → 中午', '晚上 → 下午 → 上午'],
+        ans: 1,
+        exp: 'Thứ tự chuẩn: 早上 (sáng sớm) → 上午 (sáng) → 中午 (trưa) → 下午 (chiều) → 晚上 (tối).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A rủ: "我们晚上一起看电影吧！" — B đồng ý và hẹn giờ:',
+        opts: ['好啊，晚上七点半电影院见！', '不，我今天上午上课。', '现在五点钟。', '我没有手机。'],
+        ans: 0,
+        exp: 'Câu đáp vui vẻ đồng ý và chốt giờ + địa điểm hẹn tự nhiên.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Cách nói ĐÚNG của "nửa tiếng đồng hồ" trong tiếng Trung là:',
+        opts: ['半点', '半个小时', '一个半点', '分半'],
+        ans: 1,
+        exp: 'Khoảng thời gian nửa tiếng nói là 半个小时 (bàn ge xiǎoshí).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn:\n"王一飞：我今天赶时间，中午十二点半不能一起吃午饭了，晚上见吧！"\nHỏi: Vương Nhất Phi sẽ gặp bạn khi nào?',
+        opts: ['Buổi sáng', 'Buổi trưa', 'Buổi tối', 'Ngày mai'],
+        ans: 2,
+        exp: 'Cô ấy không ăn trưa được nhưng hẹn "晚上见吧" (tối gặp nhé).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trái nghĩa với "准时" (đúng giờ) là:',
+        opts: ['起床', '迟到', '上课', '半'],
+        ans: 1,
+        exp: '迟到 (chídào) nghĩa là đến muộn, trễ giờ.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Phát hiện lỗi sai trong câu: "我们上午二点十分上课。"',
+        opts: ['Không có lỗi', 'Đang buổi sáng nhưng nói 二点 — vừa sai số 2 giờ (phải là 两点) vừa không hợp buổi (nên là 下午)', 'Chỉ sai chữ 分', 'Chỉ sai vị trí 我们'],
+        ans: 1,
+        exp: 'Nói giờ phải dùng 两点 (không dùng 二点); 2:10 thường là 下午两点十分.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Trợ từ ngữ khí "吧" đặt cuối câu "我们去吃饭吧。" biểu thị ý gì?',
+        opts: ['Hỏi thông tin chính xác', 'Đề nghị, rủ rê, thương lượng nhẹ nhàng', 'Phủ định mạnh mẽ', 'Nói về quá khứ'],
+        ans: 1,
+        exp: '吧 (ba) ở cuối câu mang sắc thái rủ rê, đề xuất rất lịch sự và tự nhiên.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Khi bạn đang gấp đi làm và muốn nói "Tôi đang vội, tôi đi trước nhé!", câu nào chuẩn nhất?',
+        opts: ['我现在赶时间，先走了！', '我现在睡觉，明天见。', '我昨天迟到了。', '我每天上午八点。'],
+        ans: 0,
+        exp: '赶时间 (đang vội) + 先走了 (đi trước nhé) là câu cửa miệng cực chuẩn của người Trung Quốc.'
+      }
+    ]
+  },
+  {
+    id: 8,
+    level: 'hsk1',
+    titleZh: '我爸爸也在医院工作',
+    titleVi: 'Bố tôi cũng làm việc ở bệnh viện',
+    titleEn: 'My dad also works at a hospital',
+    pages: '051–058',
+    topic: 'Nghề nghiệp và nơi làm việc',
+    objectives: [
+      'Dùng phó từ 也 để diễn đạt sự tương đồng ("cũng")',
+      'Sử dụng giới từ 在 để nói nơi diễn ra hành động (S + 在 + Địa điểm + V)',
+      'Dùng động từ năng nguyện 能 để nói khả năng/sự cho phép',
+      'Nhận diện và mô tả vị trí đơn giản với phương vị từ (前/外/下)'
+    ],
+    words: [
+      ['爸爸', 'bàba', 'n.', 'bố', 'father', '我爸爸是医生。', 'Wǒ bàba shì yīshēng.', 'Bố tôi là bác sĩ.'],
+      ['妈妈', 'māma', 'n.', 'mẹ', 'mother', '我妈妈在学校工作。', 'Wǒ māma zài xuéxiào gōngzuò.', 'Mẹ tôi làm việc ở trường học.'],
+      ['医院', 'yīyuàn', 'n.', 'bệnh viện', 'hospital', '我爸爸也在医院工作。', 'Wǒ bàba yě zài yīyuàn gōngzuò.', 'Bố tôi cũng làm việc ở bệnh viện.'],
+      ['医生', 'yīshēng', 'n.', 'bác sĩ', 'doctor', '李医生每天都很忙。', 'Lǐ yīshēng měitiān dōu hěn máng.', 'Bác sĩ Lý mỗi ngày đều rất bận.'],
+      ['护士', 'hùshi', 'n.', 'y tá', 'nurse', '她姐姐是医院的护士。', 'Tā jiějie shì yīyuàn de hùshi.', 'Chị gái cô ấy là y tá của bệnh viện.'],
+      ['工作', 'gōngzuò', 'v./n.', 'làm việc; công việc', 'to work; job', '你在哪儿工作？', 'Nǐ zài nǎr gōngzuò?', 'Bạn làm việc ở đâu?'],
+      ['学校', 'xuéxiào', 'n.', 'trường học', 'school', '我弟弟在那个学校学习。', 'Wǒ dìdi zài nàge xuéxiào xuéxí.', 'Em trai tôi học ở trường đó.'],
+      ['公司', 'gōngsī', 'n.', 'công ty', 'company', '他在一家大公司工作。', 'Tā zài yì jiā dà gōngsī gōngzuò.', 'Anh ấy làm việc ở một công ty lớn.'],
+      ['在', 'zài', 'prep./v.', 'ở, tại', 'at; in; to be at', '我的手机在桌子上。', 'Wǒ de shǒujī zài zhuōzi shàng.', 'Điện thoại của tôi ở trên bàn.'],
+      ['也', 'yě', 'adv.', 'cũng', 'also; too', '我是学生，他也是学生。', 'Wǒ shì xuésheng, tā yě shì xuésheng.', 'Tôi là học sinh, anh ấy cũng là học sinh.'],
+      ['书店', 'shūdiàn', 'n.', 'hiệu sách', 'bookstore', '学校旁边有一个书店。', 'Xuéxiào pángbiān yǒu yí ge shūdiàn.', 'Bên cạnh trường học có một hiệu sách.'],
+      ['房间', 'fángjiān', 'n.', 'căn phòng', 'room', '我的房间很大，也很漂亮。', 'Wǒ de fángjiān hěn dà, yě hěn piàoliang.', 'Phòng của tôi rất rộng và cũng rất đẹp.'],
+      ['桌子', 'zhuōzi', 'n.', 'cái bàn', 'table; desk', '桌子下面有一只小猫。', 'Zhuōzi xiàmian yǒu yì zhī xiǎo māo.', 'Dưới cái bàn có một chú mèo nhỏ.'],
+      ['猫', 'māo', 'n.', 'con mèo', 'cat', '我很喜欢小猫。', 'Wǒ hěn xǐhuan xiǎo māo.', 'Tôi rất thích mèo con.'],
+      ['只', 'zhī', 'm.', 'con (lượng từ động vật)', 'measure word for animals', '她家有两只猫。', 'Tā jiā yǒu liǎng zhī māo.', 'Nhà cô ấy có hai con mèo.'],
+      ['前', 'qián', 'n.', 'phía trước', 'front', '医院前面有一个超市。', 'Yīyuàn qiánmian yǒu yí ge chāoshì.', 'Phía trước bệnh viện có một siêu thị.'],
+      ['外', 'wài', 'n.', 'bên ngoài', 'outside', '房间外面有一只小猫。', 'Fángjiān wàimian yǒu yì zhī xiǎo māo.', 'Bên ngoài phòng có một chú mèo nhỏ.'],
+      ['下', 'xià', 'n.', 'phía dưới', 'under; below', '电脑在桌子下面。', 'Diànnǎo zài zhuōzi xiàmian.', 'Máy tính ở phía dưới bàn.'],
+      ['能', 'néng', 'aux.', 'có thể', 'can; be able to', '我能看见那只小猫。', 'Wǒ néng kànjiàn nà zhī xiǎo māo.', 'Tôi có thể nhìn thấy chú mèo nhỏ đó.'],
+      ['看见', 'kànjiàn', 'v.', 'nhìn thấy', 'to see', '你看见我的手机了吗？', 'Nǐ kànjiàn wǒ de shǒujī le ma?', 'Bạn có nhìn thấy điện thoại của tôi không?'],
+      ['没', 'méi', 'adv.', 'không, chưa (phủ định 有/看见)', 'not; did not', '我没看见王医生。', 'Wǒ méi kànjiàn Wáng yīshēng.', 'Tôi không nhìn thấy bác sĩ Vương.']
+    ],
+    levelUpWords: [
+      ['同事', 'tóngshì', 'n.', 'đồng nghiệp', 'colleague', '他是我公司的同事。', 'Tā shì wǒ gōngsī de tóngshì.', 'Anh ấy là đồng nghiệp ở công ty tôi.', 'Từ cực kỳ hay dùng khi giới thiệu môi trường làm việc.'],
+      ['上班族', 'shàngbānzú', 'n.', 'dân văn phòng', 'office worker', '大城市的上班族每天都很忙。', 'Dà chéngshì de shàngbānzú měitiān dōu hěn máng.', 'Dân văn phòng ở thành phố lớn ngày nào cũng bận.', 'Cụm từ văn hóa rất phổ biến trên mạng xã hội Trung Quốc.'],
+      ['职业', 'zhíyè', 'n.', 'nghề nghiệp', 'occupation; profession', '请问你的职业是什么？', 'Qǐngwèn nǐ de zhíyè shì shénme?', 'Xin hỏi nghề nghiệp của bạn là gì?', 'Cách hỏi lịch sự khi phỏng vấn hoặc điền hồ sơ.'],
+      ['附近', 'fùjìn', 'n.', 'gần đây, lân cận', 'nearby', '医院附近有咖啡店吗？', 'Yīyuàn fùjìn yǒu kāfēidiàn ma?', 'Gần bệnh viện có quán cà phê không?', 'Từ định vị tiện ích hàng đầu khi hỏi đường ở Trung Quốc.'],
+      ['办公室', 'bàngōngshì', 'n.', 'văn phòng', 'office', '王老师在办公室工作呢。', 'Wáng lǎoshī zài bàngōngshì gōngzuò ne.', 'Cô Vương đang làm việc trong văn phòng.', 'Dùng khi chỉ cụ thể phòng làm việc bên trong công ty hay trường học.'],
+      ['老板', 'lǎobǎn', 'n.', 'sếp, ông chủ', 'boss', '我们老板非常不错。', 'Wǒmen lǎobǎn fēicháng búcuò.', 'Sếp của chúng tôi vô cùng tốt.', 'Cách gọi tự nhiên nhất ở công ty tư nhân và quán ăn/cửa hàng.'],
+      ['养猫', 'yǎng māo', 'v.', 'nuôi mèo', 'to keep/raise a cat', '现在很多年轻人喜欢养猫。', 'Xiànzài hěn duō niánqīngrén xǐhuan yǎng māo.', 'Hiện nay rất nhiều người trẻ thích nuôi mèo.', 'Từ khóa hot trong lối sống giới trẻ Trung Quốc (吸猫 / 养猫).'],
+      ['远程办公', 'yuǎnchéng bàngōng', 'phrase', 'làm việc từ xa (WFH)', 'remote work / WFH', '星期五我们可以在家远程办公。', 'Xīngqīwǔ wǒmen kěyǐ zài jiā yuǎnchéng bàngōng.', 'Thứ sáu chúng tôi có thể làm việc từ xa ở nhà.', 'Cách nói hiện đại cực hữu ích sau thời kỳ làm việc linh hoạt.']
+    ],
+    grammar: [
+      {
+        title: '1. Phó từ 也 (yě - cũng)',
+        titleEn: '1. Adverb 也 (Also / Too)',
+        formula: 'S + 也 + (不/没) + V / Adj',
+        desc: 'Phó từ 也 biểu thị sự tương đồng với thông tin đã nêu trước đó. Vị trí của 也 RẤT nghiêm ngặt: luôn đứng SAU chủ ngữ và TRƯỚC động từ hoặc tính từ (hoặc trước 不 / 没 / 在). Không bao giờ đặt 也 ở đầu câu trước chủ ngữ như tiếng Việt "Cũng tôi..."!',
+        descEn: 'The adverb 也 always comes after the subject and before the verb, adjective, negation, or preposition 在.',
+        tip: '❌ Sai: 也我爸爸在医院工作。 / 我爸爸在医院也工作。 ✅ Đúng: 我爸爸也在医院工作。(Nhớ: 也 luôn đứng TRƯỚC 在!).',
+        examples: [
+          ['我爸爸也在医院工作。', 'Wǒ bàba yě zài yīyuàn gōngzuò.', 'Bố tôi cũng làm việc ở bệnh viện.'],
+          ['李文是学生，白家月也是学生。', 'Lǐ Wén shì xuésheng, Bái Jiāyuè yě shì xuésheng.', 'Lý Văn là học sinh, Bạch Gia Nguyệt cũng là học sinh.'],
+          ['我今天不上班，明天也不上班。', 'Wǒ jīntiān bú shàngbān, míngtiān yě bú shàngbān.', 'Hôm nay tôi không đi làm, ngày mai cũng không đi làm.']
+        ],
+        drills: [
+          {
+            q: 'Chọn vị trí ĐÚNG của chữ "也" trong câu "Mẹ tôi cũng làm việc ở công ty":',
+            opts: ['也我妈妈在公司工作。', '我妈妈在公司也工作。', '我妈妈也在公司工作。', '我妈妈在公司工作也。'],
+            ans: 2,
+            exp: '也 phải đứng sau chủ ngữ (我妈妈) và trước giới từ 在 (在公司工作).'
+          },
+          {
+            q: 'Chọn câu đúng nghĩa "Hôm nay tôi cũng không rảnh":',
+            opts: ['我今天不也有空。', '我今天也没有空。', '我今天没也有空。', '也我今天没有空。'],
+            ans: 1,
+            exp: '也 luôn đứng TRƯỚC từ phủ định 没有 / 不: 我今天也没有空。'
+          },
+          {
+            q: 'Điền từ thích hợp: "他是医生，他妹妹______是护士。"',
+            opts: ['很', '也', '在', '没'],
+            ans: 1,
+            exp: 'Hai vế song song về nghề nghiệp y tế nên dùng 也.'
+          }
+        ]
+      },
+      {
+        title: '2. Giới từ 在 (zài) chỉ địa điểm thực hiện hành động',
+        titleEn: '2. Preposition 在 for Location of Actions',
+        formula: 'S + 在 + Địa điểm + V (+ O)',
+        desc: 'Khi muốn nói "ai đó làm gì ở đâu", tiếng Trung BẮT BUỘC đưa cụm "在 + địa điểm" lên TRƯỚC động từ chính (khác với tiếng Việt hay nói "làm việc ở bệnh viện").',
+        descEn: 'When stating where an action happens, 在 + location must precede the verb in Chinese.',
+        tip: '❌ Sai: 我工作在医院。 / 他学习在学校。 ✅ Đúng: 我在医院工作。 / 他在学校学习。',
+        examples: [
+          ['我妈妈在医院工作。', 'Wǒ māma zài yīyuàn gōngzuò.', 'Mẹ tôi làm việc ở bệnh viện.'],
+          ['他每天都在办公室看电脑。', 'Tā měitiān dōu zài bàngōngshì kàn diànnǎo.', 'Anh ấy mỗi ngày đều xem máy tính ở văn phòng.'],
+          ['你在哪儿工作？我在公司工作。', 'Nǐ zài nǎr gōngzuò? Wǒ zài gōngsī gōngzuò.', 'Bạn làm việc ở đâu? Tôi làm việc ở công ty.']
+        ],
+        drills: [
+          {
+            q: 'Sắp xếp thành câu đúng: 工作 / 我姐姐 / 学校 / 在',
+            opts: ['我姐姐工作在学校。', '在学校工作我姐姐。', '我姐姐在学校工作。', '我姐姐学校工作在。'],
+            ans: 2,
+            exp: 'Cấu trúc chuẩn: S (我姐姐) + 在 + Địa điểm (学校) + V (工作).'
+          },
+          {
+            q: 'Chọn câu hỏi đúng nghĩa "Bố bạn làm việc ở đâu?":',
+            opts: ['你爸爸工作在哪儿？', '你爸爸在哪儿工作？', '在哪儿你爸爸工作？', '你爸爸哪儿工作在？'],
+            ans: 1,
+            exp: 'Từ nghi vấn 在哪儿 đứng trước động từ 工作: 你爸爸在哪儿工作？'
+          },
+          {
+            q: 'Khi muốn nói "Cô ấy KHÔNG làm việc ở công ty", chữ 不 đặt ở đâu?',
+            opts: ['她在公司不工作。', '她不在公司工作。', '她工作不在公司。', '不她在公司工作。'],
+            ans: 1,
+            exp: 'Từ phủ định 不 đặt ngay trước giới từ 在: 她不在公司工作。'
+          }
+        ]
+      },
+      {
+        title: '3. Động từ năng nguyện 能 (néng) & Phương vị từ (前/外/下)',
+        titleEn: '3. Modal Verb 能 and Location Nouns (Front/Outside/Under)',
+        formula: 'S + 能 / 不能 + V  |  Danh từ + 前面 / 外面 / 下面',
+        desc: 'Động từ năng nguyện 能 diễn tả khả năng hoặc điều kiện khách quan cho phép ("có thể nhìn thấy / có thể vào"). Các phương vị từ đơn (前/外/下) trong khẩu ngữ thường thêm 面 thành 双音节 (前面/外面/下面) và đặt SAU danh từ để chỉ vị trí.',
+        descEn: '能 expresses ability or objective possibility. Location words like 前面, 外面, 下面 follow the reference noun.',
+        tip: 'Mẹo nhớ vị trí: Tiếng Việt nói "dưới bàn" (phương vị trước), tiếng Trung nói ngược lại "桌子下面" (bàn + phía dưới)!',
+        examples: [
+          ['桌子下面有一只小猫。', 'Zhuōzi xiàmian yǒu yì zhī xiǎo māo.', 'Dưới gầm bàn có một chú mèo nhỏ.'],
+          ['你能看见我吗？', 'Nǐ néng kànjiàn wǒ ma?', 'Bạn có nhìn thấy tôi không?'],
+          ['房间外面很冷。', 'Fángjiān wàimian hěn lěng.', 'Bên ngoài phòng rất lạnh.']
+        ],
+        drills: [
+          {
+            q: 'Cách nói đúng của "dưới cái bàn có một con mèo" là:',
+            opts: ['下面桌子有一只猫。', '桌子下面有一只猫。', '桌子有一个猫下面。', '猫在下面桌子。'],
+            ans: 1,
+            exp: 'Danh từ 桌子 đặt trước phương vị từ 下面; lượng từ cho mèo là 只 → 桌子下面有一只猫。'
+          },
+          {
+            q: 'Điền lượng từ đúng cho mèo: "我家里有两______小猫。"',
+            opts: ['个', '只', '口', '号'],
+            ans: 1,
+            exp: 'Lượng từ chuẩn xác cho mèo và các loài động vật nhỏ là 只 (zhī).'
+          },
+          {
+            q: 'Chọn câu phủ định đúng cho "我看见那只猫了":',
+            opts: ['我不看见那只猫。', '我没看见那只猫。', '我不是看见那只猫。', '我不会看见那只猫。'],
+            ans: 1,
+            exp: 'Phủ định việc đã xảy ra / kết quả nhìn thấy 看见 bắt buộc dùng 没 → 我没看见那只猫。'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['我爸爸是医生，我妈妈也在医院工作。', 'Wǒ bàba shì yīshēng, wǒ māma yě zài yīyuàn gōngzuò.', 'Bố tôi là bác sĩ, mẹ tôi cũng làm việc ở bệnh viện.', 'My dad is a doctor, and my mom also works at a hospital.', 'Giới thiệu nghề nghiệp gia đình', ['爸爸', '医生', '妈妈', '也', '医院', '工作'], 'Phó từ 也 + Giới từ 在'],
+      ['你在哪儿工作？我在医院附近的一家公司工作。', 'Nǐ zài nǎr gōngzuò? Wǒ zài yīyuàn fùjìn de yì jiā gōngsī gōngzuò.', 'Bạn làm việc ở đâu? Tôi làm việc ở một công ty gần bệnh viện.', 'Where do you work? I work at a company near the hospital.', 'Trò chuyện làm quen với người mới', ['在', '工作', '医院', '附近', '公司'], 'S + 在 + Địa điểm + V'],
+      ['他是我办公室的同事，我们老板非常不错。', 'Tā shì wǒ bàngōngshì de tóngshì, wǒmen lǎobǎn fēicháng búcuò.', 'Anh ấy là đồng nghiệp văn phòng tôi, sếp chúng tôi rất tốt.', 'He\'s my office colleague; our boss is really nice.', 'Giới thiệu đồng nghiệp mới', ['办公室', '同事', '老板'], 'Trợ từ kết cấu 的'],
+      ['你看见我的手机了吗？——在桌子下面呢。', 'Nǐ kànjiàn wǒ de shǒujī le ma? —Zài zhuōzi xiàmian ne.', 'Bạn có thấy điện thoại tôi không? —Ở dưới gầm bàn đấy.', 'Have you seen my phone? —It\'s under the table.', 'Tìm đồ trong phòng', ['看见', '在', '桌子', '下'], 'Phương vị từ'],
+      ['我没看见那只小猫，可能在房间外面。', 'Wǒ méi kànjiàn nà zhī xiǎo māo, kěnéng zài fángjiān wàimian.', 'Tôi không thấy chú mèo nhỏ đó, có lẽ đang ở ngoài phòng.', 'I didn\'t see the kitten; maybe it\'s outside the room.', 'Tìm thú cưng trong nhà', ['没', '看见', '只', '猫', '房间', '外'], 'Phủ định 没看见'],
+      ['学校前面有一个书店，我也常去买书。', 'Xuéxiào qiánmian yǒu yí ge shūdiàn, wǒ yě cháng qù mǎi shū.', 'Phía trước trường học có một hiệu sách, tôi cũng hay qua mua sách.', 'There\'s a bookstore in front of the school; I often buy books there too.', 'Chỉ đường quanh khu trường học', ['学校', '前', '书店', '也'], 'Phương vị từ + 也'],
+      ['现在很多上班族喜欢在家养猫。', 'Xiànzài hěn duō shàngbānzú xǐhuan zài jiā yǎng māo.', 'Hiện nay rất nhiều dân văn phòng thích nuôi mèo ở nhà.', 'Many office workers nowadays like keeping cats at home.', 'Tán gẫu về sở thích giới trẻ', ['上班族', '在', '养猫'], 'Văn hóa đời sống'],
+      ['星期五我们能远程办公，不用去办公室。', 'Xīngqīwǔ wǒmen néng yuǎnchéng bàngōng, bú yòng qù bàngōngshì.', 'Thứ sáu chúng tôi có thể làm việc từ xa, không cần đến văn phòng.', 'On Fridays we can work remotely and don\'t have to go to the office.', 'Chia sẻ chính sách công ty', ['能', '远程办公', '办公室'], 'Động từ năng nguyện 能']
+    ],
+    dialogue: {
+      scene: 'Bạch Gia Nguyệt và Lý Văn trò chuyện về nghề nghiệp bố mẹ và chú mèo nhỏ trong phòng',
+      lines: [
+        { spk: 'A', name: '李文', zh: '白家月，你爸爸妈妈在哪儿工作？', py: 'Bái Jiāyuè, nǐ bàba māma zài nǎr gōngzuò?', vi: 'Bạch Gia Nguyệt, bố mẹ bạn làm việc ở đâu?' },
+        { spk: 'B', name: '白家月', zh: '我妈妈是护士，我爸爸也在医院工作，他是医生。', py: 'Wǒ māma shì hùshi, wǒ bàba yě zài yīyuàn gōngzuò, tā shì yīshēng.', vi: 'Mẹ tôi là y tá, bố tôi cũng làm việc ở bệnh viện, bố là bác sĩ.' },
+        { spk: 'A', name: '李文', zh: '哇，他们的工作真棒！你今天看见我那只小猫了吗？', py: 'Wa, tāmen de gōngzuò zhēn bàng! Nǐ jīntiān kànjiàn wǒ nà zhī xiǎo māo le ma?', vi: 'Oa, công việc của họ tuyệt quá! Hôm nay bạn có thấy con mèo nhỏ của tôi không?' },
+        { spk: 'B', name: '白家月', zh: '我没看见，房间外面也没有。', py: 'Wǒ méi kànjiàn, fángjiān wàimian yě méiyǒu.', vi: 'Tôi không thấy, bên ngoài phòng cũng không có.' },
+        { spk: 'A', name: '李文', zh: '啊，我能看见了！它在书店前面的桌子下面呢！', py: 'A, wǒ néng kànjiàn le! Tā zài shūdiàn qiánmian de zhuōzi xiàmian ne!', vi: 'À, tôi thấy rồi! Nó ở dưới cái bàn phía trước hiệu sách kìa!' },
+        { spk: 'B', name: '白家月', zh: '哈哈，它真可爱！', py: 'Hāhā, tā zhēn kě\'ài!', vi: 'Haha, nó dễ thương thật đấy!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: "你在哪儿工作？" — Cách trả lời ĐÚNG ngữ pháp tiếng Trung là:',
+        opts: ['我工作在公司。', '我在公司工作。', '在公司我工作了。', '公司我在工作。'],
+        ans: 1,
+        exp: 'Trong tiếng Trung, cụm giới từ chỉ nơi chốn (在公司) luôn đứng trước động từ 工作.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn vị trí ĐÚNG của phó từ "也":',
+        opts: ['也我哥哥是医生。', '我哥哥是医生也。', '我哥哥也在医院工作。', '我哥哥在医院也工作。'],
+        ans: 2,
+        exp: '也 luôn đứng sau chủ ngữ và trước giới từ 在 / động từ chính: 我哥哥也在医院工作。'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Điền lượng từ đúng cho câu: "椅子下面有两______小猫。"',
+        opts: ['个', '口', '只', '点'],
+        ans: 2,
+        exp: 'Lượng từ dùng cho mèo (và động vật nhỏ) là 只 (zhī).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi đồng nghiệp mới hỏi "请问你的职业是什么？", họ đang hỏi về điều gì?',
+        opts: ['Số điện thoại của bạn', 'Nghề nghiệp của bạn', 'Giờ tan làm của bạn', 'Nhà bạn có nuôi mèo không'],
+        ans: 1,
+        exp: '职业 (zhíyè) nghĩa là nghề nghiệp.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn giới thiệu:\n"我爸爸在医院工作，他是医生。我妈妈也在医院工作，她是护士。我弟弟在学校学习。"\nHỏi: Ai đang làm việc ở bệnh viện?',
+        opts: ['Chỉ có bố', 'Chỉ có mẹ', 'Cả bố và mẹ', 'Cả bố, mẹ và em trai'],
+        ans: 2,
+        exp: 'Bố là bác sĩ ở bệnh viện, mẹ cũng làm việc ở bệnh viện (y tá), còn em trai đang học ở trường.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu dịch ĐÚNG của "Phía trước trường học có một hiệu sách":',
+        opts: ['前面学校有一个书店。', '学校前面有一个书店。', '一个书店学校前面。', '有书店在前面学校。'],
+        ans: 1,
+        exp: 'Phương vị từ (前面) luôn đặt SAU danh từ (学校): 学校前面有一个书店。'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt "没看见" và "不看见": câu nào dùng ĐÚNG khi tìm đồ mà không thấy?',
+        opts: ['我不看见你的电脑。', '我没看见你的电脑。', '我不是看见你的电脑。', '我没有会看见。'],
+        ans: 1,
+        exp: 'Phủ định kết quả quan sát 看见 luôn dùng 没: 我没看见你的电脑。'
+      },
+      {
+        cat: 'levelup',
+        q: 'Thuật ngữ "远程办公" chỉ hình thức làm việc nào?',
+        opts: ['Làm thêm giờ buổi tối', 'Làm việc từ xa / làm việc tại nhà', 'Làm việc ở bệnh viện', 'Nghỉ phép không lương'],
+        ans: 1,
+        exp: '远程办公 (yuǎnchéng bàngōng) là làm việc từ xa (remote work / WFH).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A hỏi: "你能看见桌子下面的小猫吗？" — Cách đáp khẳng định tự nhiên là:',
+        opts: ['能，我看见了。', '没有，我上班。', '我不会猫。', '现在六点半。'],
+        ans: 0,
+        exp: 'Hỏi bằng 能 thì đáp khẳng định bằng 能 (能，我看见了).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Tìm lỗi sai trong câu: "我妈妈不也在公司工作。"',
+        opts: ['Câu hoàn toàn đúng', 'Thứ tự sai — "也" phải đứng TRƯỚC "不", sửa thành "我妈妈也不在公司工作。"', 'Phải bỏ chữ "在"', 'Phải thay "不" bằng "没"'],
+        ans: 1,
+        exp: 'Phó từ 也 luôn đứng trước từ phủ định 不: 我妈妈也不在公司工作。'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc hội thoại:\nA: 你好，王医生在吗？\nB: 他在办公室工作呢。\nA: 好，我去办公室找他。\nHỏi: Bác sĩ Vương đang ở đâu?',
+        opts: ['Ở hiệu sách', 'Ở văn phòng', 'Ở ngoài phòng', 'Ở siêu thị'],
+        ans: 1,
+        exp: 'B trả lời rõ "他在办公室工作呢" (Ông ấy đang làm việc trong văn phòng).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Cụm từ "办公室的同事" có nghĩa là:',
+        opts: ['Sếp của công ty', 'Đồng nghiệp trong văn phòng', 'Bệnh nhân ở bệnh viện', 'Bạn học cùng trường'],
+        ans: 1,
+        exp: '同事 (tóngshì) là đồng nghiệp, 办公室 là văn phòng.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn cặp nghề nghiệp và nơi làm việc hợp lý nhất:',
+        opts: ['医生 / 书店', '护士 / 医院', '学生 / 桌子', '猫 / 办公室'],
+        ans: 1,
+        exp: '护士 (y tá) làm việc ở 医院 (bệnh viện).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Trong câu "桌子下面有一只猫", trật tự các thành phần diễn đạt vị trí là:',
+        opts: ['Phương vị từ + Danh từ', 'Danh từ + Phương vị từ', 'Động từ + Số lượng', 'Trợ từ + Đại từ'],
+        ans: 1,
+        exp: 'Luôn là Danh từ (桌子) + Phương vị từ (下面).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Khi bạn bè hỏi đường "请问附近有书店吗？", câu trả lời rõ ràng nhất là:',
+        opts: ['有，医院前面就有一个书店。', '我爸爸是医生。', '我今天不上班。', '我的手机号码是138...'],
+        ans: 0,
+        exp: 'Chỉ vị trí rõ ràng bằng phương vị từ: "医院前面就有一个书店" (Có, ngay phía trước bệnh viện có một hiệu sách).'
+      }
+    ]
   }
 ];

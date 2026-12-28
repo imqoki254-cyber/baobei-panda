@@ -1793,5 +1793,468 @@ window.BAOBEI_SHARDS['hsk4b_p2'] = [
         exp: 'Đáp án B chuẩn xác cấu trúc “把 + Tân ngữ xác định (教室) + Trạng ngữ + Động từ (布置了) + Bổ ngữ thời lượng (一下午)”.'
       }
     ]
+  },
+  {
+    id: 20,
+    level: 'hsk4b',
+    titleZh: '看不完也读不完',
+    titleVi: 'Xem mãi không hết, đọc mãi không xong',
+    titleEn: 'So much to see, so much to read',
+    pages: '111–123',
+    topic: 'Đọc sách, tiếp nhận thông tin và học tập',
+    objectives: [
+      'Nói về sở thích đọc sách, trải nghiệm du lịch và lượng thông tin phong phú cần tiếp nhận.',
+      'Sử dụng thành thạo câu hỏi tu từ với “难道” và đại từ nghi vấn để nhấn mạnh quan điểm.',
+      'Vận dụng cấu trúc nhượng bộ “×就×（点儿）吧” và câu giả thiết “要是……，（就）……，否则……” trong giao tiếp thực tế.'
+    ],
+    words: [
+      ['看完', 'kànwán', 'v.', 'Xem xong, đọc xong', 'finish watching or reading', '这部有趣的电影我昨天晚上已经看完了。', 'Zhè bù yǒuqù de diànyǐng wǒ zuótiān wǎnshang yǐjīng kànwán le.', 'Bộ phim thú vị này tối qua tôi đã xem xong rồi.'],
+      ['读完', 'dúwán', 'v.', 'Đọc xong', 'finish reading', '这本长篇小说太厚了，我这周肯定读不完。', 'Zhè běn chángpiān xiǎoshuō tài hòu le, wǒ zhè zhōu kěndìng dú bu wán.', 'Cuốn tiểu thuyết dài này dày quá, tuần này tôi chắc chắn đọc không xong.'],
+      ['阅读', 'yuèdú', 'v./n.', 'Đọc, việc đọc', 'read; reading', '每天坚持阅读半个小时，能学到很多新知识。', 'Měitiān jiānchí yuèdú bàn ge xiǎoshí, néng xuédào hěn duō xīn zhīshi.', 'Mỗi ngày kiên trì đọc nửa tiếng có thể học được rất nhiều kiến thức mới.'],
+      ['书籍', 'shūjí', 'n.', 'Sách vở, ấn phẩm sách', 'books', '图书馆里收藏着各种历史和文化书籍。', 'Túshūguǎn lǐ shōucángzhe gèzhǒng lìshǐ hé wénhuà shūjí.', 'Trong thư viện lưu giữ đủ loại sách lịch sử và văn hóa.'],
+      ['内容', 'nèiróng', 'n.', 'Nội dung', 'content', '这篇文章的内容非常丰富，值得仔细读一遍。', 'Zhè piān wénzhāng de nèiróng fēicháng fēngfù, zhíde zǐxì dú yí biàn.', 'Nội dung bài viết này vô cùng phong phú, đáng để đọc kỹ một lượt.'],
+      ['知识', 'zhīshi', 'n.', 'Kiến thức', 'knowledge', '旅行不仅能看风景，还能让我们增长知识。', 'Lǚxíng bùjǐn néng kàn fēngjǐng, hái néng ràng wǒmen zēngzhǎng zhīshi.', 'Du lịch không chỉ giúp ngắm phong cảnh mà còn giúp chúng ta mở mang kiến thức.'],
+      ['信息', 'xìnxī', 'n.', 'Thông tin', 'information', '出发前请核对一下航班号和登机信息。', 'Chūfā qián qǐng héduì yíxià hángbānhào hé dēngjī xìnxī.', 'Trước khi xuất phát vui lòng đối chiếu lại số hiệu chuyến bay và thông tin lên máy bay.'],
+      ['丰富', 'fēngfù', 'adj./v.', 'Phong phú; làm phong phú', 'rich; enrich', '少数民族的传统节日和艺术形式非常丰富。', 'Shǎoshù mínzú de chuántǒng jiérì hé yìshù xíngshì fēicháng fēngfù.', 'Lễ hội truyền thống và hình thức nghệ thuật của các dân tộc thiểu số rất phong phú.'],
+      ['有趣', 'yǒuqù', 'adj.', 'Thú vị', 'interesting', '导游讲的历史故事又生动又有趣。', 'Dǎoyóu jiǎng de lìshǐ gùshi yòu shēngdòng yòu yǒuqù.', 'Câu chuyện lịch sử hướng dẫn viên kể vừa sinh động vừa thú vị.'],
+      ['难道', 'nándào', 'adv.', 'Chẳng lẽ, lẽ nào', 'could it be that; surely not', '这么简单的道理，难道你真的不明白吗？', 'Zhème jiǎndān de dàolǐ, nándào nǐ zhēn de bù míngbai ma?', 'Đạo lý đơn giản thế này, chẳng lẽ bạn thật sự không hiểu sao?'],
+      ['否则', 'fǒuzé', 'conj.', 'Nếu không thì', 'otherwise', '我们得提前出门，否则路上堵车会赶不上飞机。', 'Wǒmen děi tíqián chūmén, fǒuzé lùshang dǔchē huì gǎn bu shàng fēijī.', 'Chúng ta phải ra khỏi nhà sớm, nếu không tắc đường sẽ lỡ chuyến bay.'],
+      ['堵车', 'dǔchē', 'v.', 'Tắc đường, kẹt xe', 'traffic jam; get stuck in traffic', '下班高峰期市区经常堵车，还是坐地铁快。', 'Xiàbān gāofēngqī shìqū jīngcháng dǔchē, háishi zuò dìtiě kuài.', 'Giờ cao điểm tan tầm trong nội thành hay tắc đường, đi tàu điện ngầm vẫn nhanh hơn.'],
+      ['乘', 'chéng', 'v.', 'Đi, ngồi (phương tiện)', 'ride; take (transport)', '旅客可以乘机场大巴直接前往市中心。', 'Lǚkè kěyǐ chéng jīchǎng dàbā zhíjiē qiánwǎng shìzhōngxīn.', 'Hành khách có thể đi xe buýt sân bay thẳng tới trung tâm thành phố.'],
+      ['无', 'wú', 'v.', 'Không, không có', 'without; have no', '世界这么大，书海无边，谁也读不完。', 'Shìjiè zhème dà, shūhǎi wúbiān, shéi yě dú bu wán.', 'Thế giới rộng lớn thế này, biển sách vô biên, ai cũng không thể đọc hết.'],
+      ['动车', 'dòngchē', 'n.', 'Tàu động lực, tàu cao tốc', 'bullet train; EMU train', '从这里乘动车去邻市只需要两个小时。', 'Cóng zhèlǐ chéng dòngchē qù línshì zhǐ xūyào liǎng ge xiǎoshí.', 'Từ đây đi tàu cao tốc sang thành phố bên cạnh chỉ mất hai tiếng.'],
+      ['车速', 'chēsù', 'n.', 'Tốc độ xe', 'vehicle speed', '这趟动车的车速非常快，窗外的风景一闪而过。', 'Zhè tàng dòngchē de chēsù fēicháng kuài, chuāngwài de fēngjǐng yì shǎn ér guò.', 'Tốc độ chuyến tàu cao tốc này rất nhanh, phong cảnh ngoài cửa sổ lướt qua trong chớp mắt.'],
+      ['晚餐', 'wǎncān', 'n.', 'Bữa tối, cơm tối', 'dinner; supper', '我们打算登机前先在机场简单吃顿晚餐。', 'Wǒmen dǎsuàn dēngjī qián xiān zài jīchǎng jiǎndān chī dùn wǎncān.', 'Chúng tôi định trước khi lên máy bay sẽ ăn tạm bữa tối ở sân bay.'],
+      ['大巴', 'dàbā', 'n.', 'Xe khách lớn, xe buýt lớn', 'coach; large bus', '旅行团的大巴已经停在酒店门口等大家了。', 'Lǚxíngtuán de dàbā yǐjīng tíng zài jiǔdiàn ménkǒu děng dàjiā le.', 'Xe khách của đoàn du lịch đã đỗ trước cửa khách sạn đợi mọi người rồi.'],
+      ['安检', 'ānjiǎn', 'n./v.', 'Kiểm tra an ninh', 'security check', '节假日旅客多，过安检至少需要半小时。', 'Jiéjiàrì lǚkè duō, guò ānjiǎn zhìshǎo xūyào bàn xiǎoshí.', 'Dịp lễ tết hành khách đông, qua cửa an ninh ít nhất cần nửa tiếng.'],
+      ['登机', 'dēngjī', 'v.', 'Lên máy bay', 'board a plane', '请带好证件和登机牌，马上就要开始登机了。', 'Qǐng dàihǎo zhèngjiàn hé dēngjīpái, mǎshàng jiù yào kāishǐ dēngjī le.', 'Vui lòng cầm sẵn giấy tờ và thẻ lên máy bay, sắp bắt đầu lên máy bay rồi.'],
+      ['小说', 'xiǎoshuō', 'n.', 'Tiểu thuyết', 'novel; fiction', '她在飞机上带着一本中国现代小说慢慢看。', 'Tā zài fēijī shang dàizhe yì běn Zhōngguó xiàndài xiǎoshuō mànmàn kàn.', 'Cô ấy mang theo một cuốn tiểu thuyết hiện đại Trung Quốc để đọc từ từ trên máy bay.'],
+      ['航班', 'hángbān', 'n.', 'Chuyến bay', 'flight', '因为天气原因，我们那趟航班推迟了一个小时。', 'Yīnwèi tiānqì yuányīn, wǒmen nà tàng hángbān tuīchí le yí ge xiǎoshí.', 'Do thời tiết nên chuyến bay đó của chúng tôi bị hoãn một tiếng.'],
+      ['旅客', 'lǚkè', 'n.', 'Hành khách, du khách', 'passenger; traveler', '请各位旅客把行李放在指定的位置上。', 'Qǐng gèwèi lǚkè bǎ xíngli fàng zài zhǐdìng de wèizhi shang.', 'Xin mời quý hành khách để hành lý vào đúng vị trí quy định.'],
+      ['窗户', 'chuānghu', 'n.', 'Cửa sổ', 'window', '我喜欢靠窗户的座位，这样可以看外面的云海。', 'Wǒ xǐhuan kào chuānghu de zuòwèi, zhèyàng kěyǐ kàn wàimian de yúnhǎi.', 'Tôi thích chỗ ngồi cạnh cửa sổ, như vậy có thể ngắm biển mây bên ngoài.'],
+      ['道路', 'dàolù', 'n.', 'Đường sá, con đường', 'road; path', '雨天道路比较滑，司机师傅开车很小心。', 'Yǔtiān dàolù bǐjiào huá, sījī shīfu kāichē hěn xiǎoxīn.', 'Ngày mưa đường khá trơn, bác tài xế lái xe rất cẩn thận.'],
+      ['特点', 'tèdiǎn', 'n.', 'Đặc điểm', 'characteristic; feature', '每个地方的饮食和建筑都有自己独特的特点。', 'Měi ge dìfang de yǐnshí hé jiànzhù dōu yǒu zìjǐ dútè de tèdiǎn.', 'Ẩm thực và kiến trúc của mỗi nơi đều có đặc điểm độc đáo riêng.'],
+      ['所有', 'suǒyǒu', 'adj.', 'Tất cả, toàn bộ', 'all; every', '一个人不可能把世界上所有的书都读完。', 'Yí ge rén bù kěnéng bǎ shìjiè shang suǒyǒu de shū dōu dúwán.', 'Một người không thể nào đọc hết tất cả sách trên thế giới.'],
+      ['烦恼', 'fánnǎo', 'n./adj.', 'Phiền não, buồn phiền', 'worry; annoyance; troubled', '当你感到烦恼的时候，读一本好书会让心情平静下来。', 'Dāng nǐ gǎndào fánnǎo de shíhou, dú yì běn hǎoshū huì ràng xīnqíng píngjìng xiàlái.', 'Khi bạn thấy phiền não, đọc một cuốn sách hay sẽ giúp tâm trạng bình tĩnh lại.'],
+      ['少数', 'shǎoshù', 'n.', 'Số ít, thiểu số', 'minority; small number', '这个古城里住着不少热情好客的少数民族朋友。', 'Zhè ge gǔchéng lǐ zhùzhe bùshǎo rèqíng hàokè de shǎoshù mínzú péngyou.', 'Trong cổ trấn này có không ít bạn bè dân tộc thiểu số nhiệt tình hiếu khách.'],
+      ['民族', 'mínzú', 'n.', 'Dân tộc', 'ethnic group; nation', '不同民族的音乐和服装都各有魅力。', 'Bùtóng mínzú de yīnyuè hé fúzhuāng dōu gè yǒu mèilì.', 'Âm nhạc và trang phục của các dân tộc khác nhau đều có nét quyến rũ riêng.'],
+      ['百分之', 'bǎi fēn zhī', 'num.', 'Phần trăm (%)', 'percent', '这个景区百分之八十以上的游客都是第一次来。', 'Zhè ge jǐngqū bǎi fēn zhī bāshí yǐshàng de yóukè dōu shì dì-yī cì lái.', 'Hơn 80% du khách ở khu danh thắng này đều là lần đầu tiên đến.'],
+      ['从中', 'cóngzhōng', 'adv.', 'Từ trong đó, qua đó', 'from it; from among them', '多阅读经典作品，我们一定能从中得到启发。', 'Duō yuèdú jīngdiǎn zuòpǐn, wǒmen yídìng néng cóngzhōng dédào qǐfā.', 'Đọc nhiều tác phẩm kinh điển, chúng ta nhất định sẽ nhận được cảm hứng từ trong đó.'],
+      ['导游', 'dǎoyóu', 'n.', 'Hướng dẫn viên du lịch', 'tour guide', '这位导游对当地历史非常熟悉，讲解很清楚。', 'Zhè wèi dǎoyóu duì dāngdì lìshǐ fēicháng shúxī, jiǎngjiě hěn qīngchu.', 'Hướng dẫn viên này rất am hiểu lịch sử địa phương, thuyết minh rất rõ ràng.'],
+      ['流利', 'liúlì', 'adj.', 'Lưu loát, trôi chảy', 'fluent', '经过两年努力，他的汉语已经说得非常流利了。', 'Jīngguò liǎng nián nǔlì, tā de Hànyǔ yǐjīng shuō de fēicháng liúlì le.', 'Sau hai năm nỗ lực, tiếng Trung của anh ấy đã nói rất lưu loát rồi.'],
+      ['要是', 'yàoshi', 'conj.', 'Nếu, nếu như', 'if', '要是明天天气好，我们就早点出发去爬山。', 'Yàoshi míngtiān tiānqì hǎo, wǒmen jiù zǎodiǎn chūfā qù páshān.', 'Nếu ngày mai thời tiết đẹp thì chúng ta xuất phát sớm đi leo núi.'],
+      ['出发', 'chūfā', 'v.', 'Xuất phát, khởi hành', 'set out; depart', '我们明天早上六点准时从学校门口出发。', 'Wǒmen míngtiān zǎoshang liù diǎn zhǔnshí cóng xuéxiào ménkǒu chūfā.', 'Sáng mai 6 giờ đúng chúng ta xuất phát từ cổng trường.'],
+      ['推迟', 'tuīchí', 'v.', 'Hoãn lại, trì hoãn', 'postpone; delay', '原定周三的读书分享会推迟到了周五晚上。', 'Yuándìng zhōusān de dúshū fēnxiǎnghuì tuīchí dào le zhōuwǔ wǎnshang.', 'Buổi chia sẻ sách dự kiến thứ Tư đã được hoãn sang tối thứ Sáu.'],
+      ['风景', 'fēngjǐng', 'n.', 'Phong cảnh', 'scenery; landscape', '沿途的风景美极了，看不完也拍不完。', 'Yántú de fēngjǐng měi jí le, kàn bu wán yě pāi bu wán.', 'Phong cảnh dọc đường đẹp tuyệt vời, xem mãi không hết mà chụp cũng không xuể.']
+    ],
+    levelUpWords: [
+      ['碎片化阅读', 'suìpiànhuà yuèdú', 'n.', 'Đọc phân mảnh (đọc nhanh tin ngắn)', 'fragmented reading', '刷手机带来的碎片化阅读很难让人深入思考。', 'Shuā shǒujī dàilái de suìpiànhuà yuèdú hěn nán ràng rén shēnrù sīkǎo.', 'Kiểu đọc phân mảnh do lướt điện thoại rất khó giúp người ta suy nghĩ sâu.', 'Từ cực phổ biến trong đời sống số Trung Quốc khi nói về thói quen đọc bài ngắn trên WeChat/Xiaohongshu thay vì đọc trọn một cuốn sách.'],
+      ['信息过载', 'xìnxī guòzài', 'n.', 'Quá tải thông tin', 'information overload', '每天推送的新闻太多，很容易让人产生信息过载的烦恼。', 'Měitiān tuīsòng de xīnwén tài duō, hěn róngyì ràng rén chǎnshēng xìnxī guòzài de fánnǎo.', 'Mỗi ngày tin tức đẩy về quá nhiều, rất dễ khiến người ta bị phiền não vì quá tải thông tin.', 'Nâng cấp tự nhiên cho câu “信息太多看不完”, thường dùng trong học tập, công việc và truyền thông.'],
+      ['晚点', 'wǎndiǎn', 'v.', 'Trễ giờ, trễ chuyến (tàu/máy bay)', 'be delayed (flight/train)', '不好意思，我坐的这趟航班晚点了四十分钟。', 'Bùhǎoyìsi, wǒ zuò de zhè tàng hángbān wǎndiǎn le sìshí fēnzhōng.', 'Xin lỗi nhé, chuyến bay tôi đi bị trễ 40 phút rồi.', 'Khẩu ngữ cực chuẩn thay cho “推迟” khi báo tình trạng chuyến bay hoặc tàu cao tốc bị delay.'],
+      ['电子书', 'diànzǐshū', 'n.', 'Sách điện tử (e-book)', 'e-book', '出门旅行带纸质书太沉，我一般都看电子书。', 'Chūmén lǚxíng dài zhǐzhìshū tài chén, wǒ yìbān dōu kàn diànzǐshū.', 'Đi du lịch mang sách giấy nặng quá, tôi thường đọc sách điện tử.', 'Từ vựng thiết yếu của giới trẻ hiện đại khi bàn về cách tiếp nhận sách trong lúc di chuyển.'],
+      ['听书', 'tīngshū', 'v.', 'Nghe sách nói', 'listen to audiobooks', '上下班路上堵车的时候，我喜欢听书打发时间。', 'Shàngxiàbān lùshang dǔchē de shíhou, wǒ xǐhuan tīngshū dǎfa shíjiān.', 'Lúc đi làm tan tầm bị tắc đường, tôi thích nghe sách nói để giết thời gian.', 'Cực phổ biến với các ứng dụng như 微信读书, 喜马拉雅, nâng cấp tự nhiên hơn so với nói “听录音书”.'],
+      ['书单', 'shūdān', 'n.', 'Danh sách sách', 'reading list', '老师给我推荐了一份适合留学生看的汉语书单。', 'Lǎoshī gěi wǒ tuījiàn le yí fèn shìhé liúxuéshēng kàn de Hànyǔ shūdān.', 'Cô giáo đã gợi ý cho tôi một danh sách sách tiếng Trung phù hợp cho du học sinh.', 'Lượng từ hay đi kèm là 一份; rất hay gặp trên mạng xã hội khi xin gợi ý sách hay.'],
+      ['走马观花', 'zǒumǎ guānhuā', 'idiom.', 'Cưỡi ngựa xem hoa (xem qua loa)', 'gain a superficial understanding', '阅读不能走马观花，否则很难真正记住里面的知识。', 'Yuèdú bù néng zǒumǎ guānhuā, fǒuzé hěn nán zhēnzhèng jìzhù lǐmiàn de zhīshi.', 'Đọc sách không thể cưỡi ngựa xem hoa, nếu không sẽ khó nhớ thật sự kiến thức bên trong.', 'Thành ngữ 4 chữ HSK 5 rất đắt giá khi nói về cả đọc sách lẫn du lịch vội vàng.'],
+      ['取舍', 'qǔshě', 'v./n.', 'Chọn lọc, giữ lại hay bỏ đi', 'pick and choose; trade-off', '面对看不完的书籍和信息，我们必须学会取舍。', 'Miànduì kàn bu wán de shūjí hé xìnxī, wǒmen bìxū xuéhuì qǔshě.', 'Đứng trước sách vở và thông tin xem không hết, chúng ta bắt buộc phải học cách chọn lọc.', 'Từ nối ý cực sắc sảo để thể hiện tư duy trưởng thành khi quản lý thời gian và việc đọc.'],
+      ['充电', 'chōngdiàn', 'v.', 'Nạp năng lượng, tự trau dồi kiến thức', 'recharge; upgrade one\'s skills', '周末去图书馆读几本书，就当给自己充充电。', 'Zhōumò qù túshūguǎn dú jǐ běn shū, jiù dāng gěi zìjǐ chōngchong diàn.', 'Cuối tuần ra thư viện đọc vài cuốn sách, coi như tự nạp thêm năng lượng kiến thức cho bản thân.', 'Nghĩa bóng rất được người Trung Quốc ưa dùng khi nói về việc đọc sách, học khóa mới để tiến bộ.']
+    ],
+    grammar: [
+      {
+        title: '1. Phó từ ngữ khí “难道” (Chẳng lẽ / Lẽ nào)',
+        titleEn: '1. Rhetorical adverb “难道” (could it be that...)',
+        formula: '(Chủ ngữ +) 难道 (+ Chủ ngữ) + Cụm động/tính từ (+ 吗 / 不成)？',
+        desc: '“难道” dùng trong câu hỏi tu từ để nhấn mạnh sự nghi ngờ, bất ngờ hoặc phản bác, ngầm khẳng định điều ngược lại với bề mặt câu hỏi. Nếu phần sau ở thể khẳng định thì ý ngầm là phủ định; nếu ở thể phủ định thì ý ngầm là khẳng định. Cuối câu thường đi kèm “吗” hoặc để trống với dấu hỏi chấm.',
+        descEn: '“难道” strengthens a rhetorical question to express disbelief or push back, implying the opposite polarity of the clause.',
+        tip: 'Mẹo nhớ cực nhanh: “难道……吗？” = đảo cực nghĩa! “难道他不知道吗？” (= 他应该知道 — chắc chắn anh ấy biết). Tránh dùng “难道” cho câu hỏi lấy thông tin thật (ví dụ ❌ “难道几点出发？”).',
+        examples: [
+          ['这么多好书，难道你一本都不想看吗？', 'Zhème duō hǎoshū, nándào nǐ yì běn dōu bù xiǎng kàn ma?', 'Nhiều sách hay thế này, chẳng lẽ bạn không muốn đọc cuốn nào sao?'],
+          ['已经快登机了，难道他还堵在路上吗？', 'Yǐjīng kuài dēngjī le, nándào tā hái dǔ zài lùshang ma?', 'Sắp lên máy bay rồi, lẽ nào anh ấy vẫn còn kẹt trên đường sao?'],
+          ['我们学了这么久，难道这点内容都记不住？', 'Wǒmen xué le zhème jiǔ, nándào zhè diǎn nèiróng dōu jì bu zhù?', 'Chúng ta học lâu như vậy rồi, chẳng lẽ chút nội dung này cũng không nhớ nổi?']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt ĐÚNG ý “Chắc chắn anh ấy biết lịch trình rồi, sao còn hỏi tôi?”:',
+            opts: [
+              '他难道知道安排吗？',
+              '难道他不知道今天的航班时间吗？',
+              '他不知道难道吗？',
+              '难道几点过安检？'
+            ],
+            ans: 1,
+            exp: 'Ý ngầm là khẳng định “anh ấy biết rồi” nên trong câu hỏi tu từ với 难道 phải dùng thể phủ định “不知道” (đảo cực nghĩa).'
+          },
+          {
+            q: 'Điền từ thích hợp nhất: “我提前一小时出发，______还怕赶不上动车吗？”',
+            opts: [
+              '否则',
+              '从中',
+              '难道',
+              '所有'
+            ],
+            ans: 2,
+            exp: 'Câu mang sắc thái phản bác tu từ (“Tôi ra sớm cả tiếng rồi, chẳng lẽ còn sợ lỡ tàu sao?”) nên dùng phó từ ngữ khí 难道.'
+          },
+          {
+            q: 'Câu nào dùng “难道” KHÔNG đúng ngữ pháp hoặc sai ngữ cảnh?',
+            opts: [
+              '难道你连这么简单的特点都没发现吗？',
+              '难道我们明天早上八点在大巴门口见面吗？',
+              '这本小说这么有趣，难道你不打算读完它吗？',
+              '难道只看标题就能学到丰富的知识？'
+            ],
+            ans: 1,
+            exp: 'Hỏi xác nhận giờ giấc/lịch trình bình thường thì dùng “……吗？” hoặc “是不是……？”, không dùng “难道” vì không mang sắc thái phản bác.'
+          }
+        ]
+      },
+      {
+        title: '2. Câu hỏi tu từ dùng đại từ nghi vấn (反问句)',
+        titleEn: '2. Rhetorical questions formed with interrogative pronouns',
+        formula: '谁 / 什么 / 哪儿 / 怎么 / 为什么 …… (+ 呢 / 啊)？',
+        desc: 'Ngoài “难道”, tiếng Trung rất hay dùng đại từ nghi vấn (谁, 什么, 哪儿, 怎么...) để đặt câu hỏi tu từ nhằm nhấn mạnh ý khẳng định hoặc phủ định mà không cần câu trả lời thật. Ví dụ: “谁能把所有书都读完呢？” (= 没有人能 — không ai đọc hết được). Ngữ khí nghe tự nhiên và giàu cảm xúc hơn nhiều so với câu trần thuật khô khan.',
+        descEn: 'Interrogative pronouns like 谁, 什么, 哪儿, and 怎么 can express emphatic negation or affirmation rhetorically without asking for real information.',
+        tip: 'Phân biệt nhanh: “谁不想进步呢？” (Ai mà chẳng muốn tiến bộ = 都想), “我哪儿有时间看完呀？” (Tôi làm gì có thời gian xem hết = 没有时间). Đừng trả lời theo nghĩa đen khi gặp dạng câu này!',
+        examples: [
+          ['书海这么大，谁能把所有的知识都学完呢？', 'Shūhǎi zhème dà, shéi néng bǎ suǒyǒu de zhīshi dōu xuéwán ne?', 'Biển sách rộng thế này, ai mà học hết được tất cả kiến thức chứ?'],
+          ['这么堵车，我怎么可能准时到机场呢？', 'Zhème dǔchē, wǒ zěnme kěnéng zhǔnshí dào jīchǎng ne?', 'Tắc đường thế này, tôi làm sao có thể đến sân bay đúng giờ được chứ?'],
+          ['天天刷手机，哪儿有时间静下心来阅读呀？', 'Tiāntiān shuā shǒujī, nǎr yǒu shíjiān jìng xià xīn lái yuèdú ya?', 'Ngày nào cũng lướt điện thoại, làm gì có thời gian tĩnh tâm đọc sách chứ?']
+        ],
+        drills: [
+          {
+            q: 'Câu “这本厚小说，两天哪儿读得完呢？” có ý nghĩa thực sự là gì?',
+            opts: [
+              'Hỏi xem nên đọc cuốn tiểu thuyết này ở đâu.',
+              'Hỏi mượn cuốn tiểu thuyết dày ở thư viện nào.',
+              'Khen cuốn tiểu thuyết rất dễ đọc trong hai ngày.',
+              'Nhấn mạnh trong hai ngày chắc chắn không thể đọc xong.'
+            ],
+            ans: 3,
+            exp: '“哪儿……呢？” trong câu hỏi tu từ biểu thị phủ định mạnh: “làm sao mà đọc xong được trong hai ngày (= 读不完)”.'
+          },
+          {
+            q: 'Chọn đại từ nghi vấn phù hợp: “只要有好内容，______会不喜欢这样的书籍呢？”',
+            opts: [
+              '谁',
+              '哪儿',
+              '什么时候',
+              '几'
+            ],
+            ans: 0,
+            exp: '“谁会不喜欢……呢？” = ai mà chẳng thích (tức là mọi người đều thích).'
+          },
+          {
+            q: 'Chuyển câu trần thuật “我不害怕这些小烦恼。” sang câu hỏi tu từ tự nhiên nhất:',
+            opts: [
+              '我怕什么呢？这些小烦恼算什么！',
+              '谁是这些小烦恼呢？',
+              '我什么时候有这些小烦恼？',
+              '这些小烦恼在哪儿呢？'
+            ],
+            ans: 0,
+            exp: '“什么” dùng trong câu hỏi tu từ biểu thị phủ định mạnh (“Tôi sợ gì chứ / Chẳng đáng gì cả”).'
+          }
+        ]
+      },
+      {
+        title: '3. Cấu trúc cố định “×就×（点儿）吧”',
+        titleEn: '3. Fixed pattern “×就×（点儿）吧” (so be it / just go ahead and...)',
+        formula: 'Tính từ / Động từ + 就 + Tính từ / Động từ + （点儿）吧',
+        desc: 'Cấu trúc “×就×（点儿）吧” lặp lại cùng một tính từ hoặc động từ ở hai bên chữ “就”, đi kèm “点儿” và trợ từ “吧”, dùng để biểu thị sự chấp nhận tình thế, thỏa hiệp nhẹ nhàng hoặc cho phép (“...thì ... (một chút) cũng được, đành vậy”). Đây là mẫu câu khẩu ngữ rất tự nhiên trong sinh hoạt hàng ngày.',
+        descEn: 'Repeating the verb or adjective around 就 with optional 点儿 and 吧 conveys pragmatic acceptance, mild concession, or a “might as well” attitude.',
+        tip: 'Lưu ý: thường chỉ dùng cho tính từ/động từ đơn âm tiết (慢, 晚, 贵, 读, 等, 累) hoặc một số ít từ 2 âm tiết phổ biến. Không quên “吧” ở cuối để giữ giọng điệu mềm mại, không gắt.',
+        examples: [
+          ['晚就晚点儿吧，安全到达最重要。', 'Wǎn jiù wǎn diǎnr ba, ānquán dàodá zuì zhòngyào.', 'Muộn thì muộn một chút cũng được, đến nơi an toàn là quan trọng nhất.'],
+          ['慢就慢点儿吧，我们可以慢慢欣赏窗外的风景。', 'Màn jiù màn diǎnr ba, wǒmen kěyǐ mànmàn xīnshǎng chuāngwài de fēngjǐng.', 'Chậm thì chậm một chút cũng được, chúng ta có thể từ từ ngắm phong cảnh ngoài cửa sổ.'],
+          ['贵就贵点儿吧，反正这本经典书籍值得收藏。', 'Guì jiù guì diǎnr ba, fǎnzhèng zhè běn jīngdiǎn shūjí zhíde shōucáng.', 'Đắt thì đắt một chút cũng được, đằng nào cuốn sách kinh điển này cũng đáng để sưu tầm.']
+        ],
+        drills: [
+          {
+            q: 'Khi chuyến bay bị hoãn 30 phút, bạn muốn nói “Trễ thì trễ một chút cũng được, miễn là bay an toàn.”:',
+            opts: [
+              '晚点就晚点儿吧，安全飞就行。',
+              '晚点也晚点吗，安全飞就行。',
+              '晚点就晚，不安全飞。',
+              '就晚点儿吧，安全飞就行。'
+            ],
+            ans: 0,
+            exp: 'Đúng mẫu “×就×（点儿）吧” lặp lại thành phần trước và sau “就”, thể hiện thái độ bình tĩnh chấp nhận.'
+          },
+          {
+            q: 'Chọn câu diễn đạt đúng nhất khi đồng ý ngồi ghế hơi xa để cả nhóm ngồi gần nhau:',
+            opts: [
+              '远就是远了，我不坐。',
+              '远也远点儿吗？',
+              '远怎么就远？',
+              '远就远点儿吧，大家坐一起热闹。'
+            ],
+            ans: 3,
+            exp: '“远就远点儿吧” nghĩa là “xa thì xa một chút cũng được”, rất tự nhiên khi nhượng bộ vì không khí vui vẻ của nhóm.'
+          },
+          {
+            q: 'Điền vào chỗ trống: “这本小说虽然有点儿厚，不过______，内容实在太精彩了！”',
+            opts: [
+              '厚吗厚吧',
+              '厚就厚点儿吧',
+              '厚不厚吧',
+              '虽然厚就厚'
+            ],
+            ans: 1,
+            exp: '“厚就厚点儿吧” khớp cả nghĩa lẫn cấu trúc, biểu thị sự chấp nhận vì nội dung quá hấp dẫn.'
+          }
+        ]
+      },
+      {
+        title: '4. Câu phức giả thiết “要是……，（就）……，否则……”',
+        titleEn: '4. Conditional sentence “要是……，（就）……，否则……”',
+        formula: '要是 + Điều kiện giả thiết，(Chủ ngữ +) 就 + Kết quả thuận，否则 + Kết quả ngược lại',
+        desc: 'Cấu trúc kết hợp giữa giả thiết (“要是……就……”) và nêu hậu quả trái ngược (“否则……” = nếu không thì). Vế 1 nêu điều kiện cần có, vế 2 nêu kết quả nếu đáp ứng điều kiện đó, và vế 3 cảnh báo hệ quả tiêu cực nếu không làm theo. Rất hữu ích khi đưa ra lời khuyên, kế hoạch hoặc nhắc nhở.',
+        descEn: 'This three-part conditional states a requirement (要是), its positive outcome (就), and the negative consequence if unmet (否则).',
+        tip: 'Phân biệt “否则” với “要不然”: nghĩa gần như nhau nhưng “否则” trang trọng, gọn gàng hơn một chút và hay đứng đầu vế cuối. Tránh lặp thừa “否则不然” trong cùng một vế.',
+        examples: [
+          ['要是现在出发，我们就能赶上早班动车，否则得等下一趟。', 'Yàoshi xiànzài chūfā, wǒmen jiù néng gǎnshàng zǎobān dòngchē, fǒuzé děi děng xià yí tàng.', 'Nếu xuất phát ngay bây giờ thì chúng ta kịp chuyến tàu cao tốc sớm, nếu không phải đợi chuyến sau.'],
+          ['阅读的时候要是能学会取舍，就更容易抓住重点，否则会觉得信息太多。', 'Yuèdú de shíhou yàoshi néng xuéhuì qǔshě, jiù gèng róngyì zhuāzhù zhòngdiǎn, fǒuzé huì juéde xìnxī tài duō.', 'Khi đọc mà biết chọn lọc thì dễ nắm trọng tâm hơn, nếu không sẽ thấy thông tin quá nhiều.'],
+          ['要是你提前做好准备，面试就能顺利通过，否则可能错失机会。', 'Yàoshi nǐ tíqián zuòhǎo zhǔnbèi, miànshì jiù néng shùnlì tōngguò, fǒuzé kěnéng cuòshī jīhuì.', 'Nếu bạn chuẩn bị trước kỹ càng thì buổi phỏng vấn sẽ thuận lợi vượt qua, nếu không có thể lỡ mất cơ hội.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cặp liên từ phù hợp: “______天气好，我们就乘大巴去景区，______就在酒店看书。”',
+            opts: [
+              '虽然……，但是……',
+              '因为……，所以……',
+              '要是……，否则……',
+              '既然……，并且……'
+            ],
+            ans: 2,
+            exp: 'Vế 1 là giả thiết, vế 2 là kết quả nếu đúng giả thiết, vế 3 là phương án ngược lại nếu giả thiết không xảy ra → dùng “要是……，（就）……，否则……”.'
+          },
+          {
+            q: 'Trong câu “我们得早点儿过安检，否则会耽误登机。” từ “否则” có thể thay bằng từ nào giữ nguyên nghĩa?',
+            opts: [
+              '因此',
+              '要不然',
+              '从中',
+              '难道'
+            ],
+            ans: 1,
+            exp: '“要不然” là cách nói khẩu ngữ tương đương với “否则” (nếu không thì).'
+          },
+          {
+            q: 'Câu nào dưới đây dùng sai cấu trúc “要是……，就……，否则……”?',
+            opts: [
+              '要是每天读二十页，一个月就能读完，否则永远看不完。',
+              '要是提前订票，就能选靠窗座位，否则只能坐中间了。',
+              '要是导游讲解得有趣，大家就听得认真，否则容易走神。',
+              '要是路上不堵车，我就准时到，否则不然我也准时到。'
+            ],
+            ans: 3,
+            exp: 'Đáp án D vừa lặp thừa “否则不然” vừa mâu thuẫn logic (đã có 否则 thì kết quả phải là hệ quả ngược lại, ví dụ “可能迟到”).'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['书海无边，一个人怎么可能把所有的书籍都读完呢？', 'Shūhǎi wúbiān, yí ge rén zěnme kěnéng bǎ suǒyǒu de shūjí dōu dúwán ne?', 'Biển sách vô biên, một người làm sao có thể đọc hết mọi cuốn sách được chứ?', 'The sea of books is boundless; how could one person possibly finish reading every book?', 'Khi tâm sự với bạn về việc muốn đọc thật nhiều sách nhưng không đủ thời gian', ['无', '所有', '书籍', '读完'], '反问句：怎么可能……呢？'],
+      ['要是现在出发，我们就能避开堵车准时过安检，否则可能赶不上登机。', 'Yàoshi xiànzài chūfā, wǒmen jiù néng bìkāi dǔchē zhǔnshí guò ānjiǎn, fǒuzé kěnéng gǎn bu shàng dēngjī.', 'Nếu xuất phát ngay bây giờ thì chúng ta tránh được tắc đường và qua an ninh đúng giờ, nếu không có thể lỡ lên máy bay.', 'If we leave now, we can avoid traffic and clear security on time; otherwise we might miss boarding.', 'Nhắc bạn đồng hành trước giờ ra sân bay', ['要是', '出发', '堵车', '安检', '否则', '登机'], '要是……，就……，否则……'],
+      ['推迟就推迟点儿吧，我们刚好在候机室把这本有趣的小说看完。', 'Tuīchí jiù tuīchí diǎnr ba, wǒmen gānghǎo zài hòujīshì bǎ zhè běn yǒuqù de xiǎoshuō kànwán.', 'Hoãn thì hoãn một chút cũng được, vừa hay chúng ta đọc xong cuốn tiểu thuyết thú vị này ở phòng chờ.', 'If it\'s delayed a bit, so be it; we can just finish this interesting novel at the gate.', 'Tự an ủi khi chuyến bay bị delay', ['推迟', '有趣', '小说', '看完'], '×就×（点儿）吧'],
+      ['难道我们乘动车出门，不就是为了看看窗外美丽的风景吗？', 'Nándào wǒmen chéng dòngchē chūmén, bú jiùshì wèile kànkan chuāngwài měilì de fēngjǐng ma?', 'Chẳng lẽ chúng ta đi tàu cao tốc ra ngoài chẳng phải là để ngắm phong cảnh đẹp ngoài cửa sổ sao?', 'Aren\'t we taking the bullet train precisely to enjoy the beautiful scenery outside the window?', 'Nói với bạn đang cúi đầu lướt điện thoại suốt chuyến tàu', ['难道', '乘', '动车', '窗户', '风景'], '难道……不就是……吗？'],
+      ['面对信息过载的烦恼，学会取舍才能从中真正学到知识。', 'Miànduì xìnxī guòzài de fánnǎo, xuéhuì qǔshě cái néng cóngzhōng zhēnzhèng xuédào zhīshi.', 'Đứng trước phiền não quá tải thông tin, biết chọn lọc mới có thể thật sự học được kiến thức từ trong đó.', 'Facing the stress of information overload, learning to pick and choose lets you gain real knowledge from it.', 'Chia sẻ kinh nghiệm học tập hiệu quả với bạn bè', ['信息过载', '烦恼', '取舍', '从中', '知识'], 'Level-up + 从中'],
+      ['这个地方百分之九十的少数民族都能说非常流利的普通话。', 'Zhè ge dìfang bǎi fēn zhī jiǔshí de shǎoshù mínzú dōu néng shuō fēicháng liúlì de pǔtōnghuà.', '90% người dân tộc thiểu số ở nơi này đều nói tiếng phổ thông rất lưu loát.', 'Ninety percent of the ethnic minority residents here speak very fluent Mandarin.', 'Kể lại trải nghiệm sau chuyến du lịch miền Tây Trung Quốc', ['百分之', '少数', '民族', '流利'], 'Số liệu + 表达'],
+      ['导游介绍的内容很丰富，每个景点独特的特点都讲得很清楚。', 'Dǎoyóu jièshào de nèiróng hěn fēngfù, měi ge jǐngdiǎn dútè de tèdiǎn dōu jiǎng de hěn qīngchu.', 'Nội dung hướng dẫn viên giới thiệu rất phong phú, đặc điểm độc đáo của từng điểm tham quan đều nói rất rõ.', 'The tour guide\'s commentary was rich, clearly explaining the unique features of every site.', 'Viết đánh giá sau tour du lịch cùng gia đình', ['导游', '内容', '丰富', '特点'], 'Đánh giá trải nghiệm'],
+      ['读书千万不能走马观花，否则再好的书单也帮不了你。', 'Dúshū qiānwàn bù néng zǒumǎ guānhuā, fǒuzé zài hǎo de shūdān yě bāng bu liǎo nǐ.', 'Đọc sách tuyệt đối đừng cưỡi ngựa xem hoa, nếu không danh sách sách hay đến mấy cũng không giúp được bạn.', 'Never skim through books superficially; otherwise even the best reading list won\'t help you.', 'Khuyên em khóa dưới cách đọc sách để nâng trình tiếng Trung', ['走马观花', '否则', '书单'], '否则 + 熟语'],
+      ['下班堵车的时候与其烦恼，不如打开电子书听书给自己充充电。', 'Xiàbān dǔchē de shíhou yǔqí fánnǎo, bùrú dǎkāi diànzǐshū tīngshū gěi zìjǐ chōngchong diàn.', 'Lúc tan tầm tắc đường thay vì phiền não, chi bằng mở sách điện tử nghe sách nói để nạp năng lượng cho bản thân.', 'Instead of stressing in rush-hour traffic, open an e-book or audiobook to recharge your mind.', 'Chia sẻ thói quen tận dụng thời gian rảnh trên đường đi làm', ['堵车', '烦恼', '电子书', '听书', '充电'], '与其……不如……']
+    ],
+    dialogue: {
+      scene: 'Tại phòng chờ sân bay: Lý Văn và Bạch Gia Nguyệt trò chuyện khi chuyến bay bị hoãn',
+      lines: [
+        { spk: 'A', name: '李文', zh: '刚收到信息，我们的航班因为天气原因推迟了一个小时，这下又要多等一会儿了。', py: 'Gāng shōudào xìnxī, wǒmen de hángbān yīnwèi tiānqì yuányīn tuīchí le yí ge xiǎoshí, zhèxià yòu yào duō děng yíhuìr le.', vi: 'Vừa nhận được thông báo, chuyến bay của chúng ta vì thời tiết nên hoãn một tiếng, thế này lại phải đợi thêm lát nữa rồi.' },
+        { spk: 'B', name: '白家月', zh: '晚就晚点儿吧，安全最重要。正好我们去旁边吃顿晚餐，顺便看看你带的那本小说。', py: 'Wǎn jiù wǎn diǎnr ba, ānquán zuì zhòngyào. Zhènghǎo wǒmen qù pángbiān chī dùn wǎncān, shùnbiàn kànkan nǐ dài de nà běn xiǎoshuō.', vi: 'Trễ thì trễ một chút cũng được, an toàn là quan trọng nhất. Vừa hay tụi mình qua bên cạnh ăn bữa tối, tiện thể xem cuốn tiểu thuyết cậu mang theo.' },
+        { spk: 'A', name: '李文', zh: '对了，我刚在手机上存了一份书单，想趁旅行的时候多读点儿，可是感觉永远读不完。', py: 'Duì le, wǒ gāng zài shǒujī shang cún le yí fèn shūdān, xiǎng chèn lǚxíng de shíhou duō dú diǎnr, kěshì gǎnjué yǒngyuǎn dú bu wán.', vi: 'À đúng rồi, tớ vừa lưu một danh sách sách trên điện thoại, định nhân lúc du lịch đọc thêm chút mà thấy mãi không đọc hết.' },
+        { spk: 'B', name: '白家月', zh: '世界这么大，谁能把所有的书籍都读完呢？面对丰富的内容，我们要学会取舍。', py: 'Shìjiè zhème dà, shéi néng bǎ suǒyǒu de shūjí dōu dúwán ne? Miànduì fēngfù de nèiróng, wǒmen yào xuéhuì qǔshě.', vi: 'Thế giới rộng thế này, ai mà đọc hết được tất cả sách vở chứ? Đứng trước nội dung phong phú, tụi mình phải học cách chọn lọc.' },
+        { spk: 'A', name: '李文', zh: '你说得对！要是只顾着追求数量，不认真思考，否则读再多也记不住。', py: 'Nǐ shuō de duì! Yàoshi zhǐ gùzhe zhuīqiú shùliàng, bú rènzhēn sīkǎo, fǒuzé dú zài duō yě jì bu zhù.', vi: 'Cậu nói đúng lắm! Nếu chỉ mải chạy theo số lượng mà không nghiêm túc suy nghĩ, thì đọc bao nhiêu cũng không nhớ nổi.' },
+        { spk: 'B', name: '白家月', zh: '没错！难道你忘了我们这次出门，还要跟当地导游学少数民族的历史特点吗？走吧，快去吃饭！', py: 'Méicuò! Nándào nǐ wàng le wǒmen zhè cì chūmén, hái yào gēn dāngdì dǎoyóu xué shǎoshù mínzú de lìshǐ tèdiǎn ma? Zǒu ba, kuài qù chīfàn!', vi: 'Chuẩn rồi! Chẳng lẽ cậu quên chuyến này bọn mình còn định học đặc điểm lịch sử dân tộc thiểu số từ hướng dẫn viên địa phương sao? Đi thôi, mau đi ăn cơm nào!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A: “这本五百页的书，你打算周末两天全部读完吗？”\nB: “______。”',
+        opts: [
+          '当然不是，我已经过完安检了。',
+          '我哪儿有那么多时间呀，慢慢看吧！',
+          '航班推迟了一个小时。',
+          '少数民族的历史非常有趣。'
+        ],
+        ans: 1,
+        exp: 'A hỏi có định đọc hết cuốn sách 500 trang trong 2 ngày cuối tuần không. B đáp bằng câu hỏi tu từ “我哪儿有那么多时间呀，慢慢看吧！” (Tôi làm gì có nhiều thời gian thế, đọc từ từ thôi!) là tự nhiên nhất.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu ĐÚNG nghĩa với “难道这么简单的道理他还不懂吗？”:',
+        opts: [
+          '他根本不知道这个道理。',
+          '这个道理非常难懂。',
+          '他应该明白这个道理。',
+          '没有人懂这个道理。'
+        ],
+        ans: 2,
+        exp: '“难道……还不……吗？” mang ý khẳng định mạnh: “Đạo lý đơn giản thế này anh ấy lẽ nào còn chưa hiểu? (= Anh ấy chắc chắn phải hiểu)”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đoạn tin nhắn WeChat:\n“我们刚下大巴，正在排队过安检。因为今天旅客特别多，要是十分钟内能进去，我们就先去吃晚餐；否则直接去登机口等你。”\nNhóm bạn sẽ làm gì nếu kiểm tra an ninh mất 25 phút?',
+        opts: [
+          'Đi thẳng đến cửa lên máy bay đợi.',
+          'Ở lại quán ăn bữa tối thật kỹ.',
+          'Quay lại lên xe buýt lớn.',
+          'Đổi sang đi tàu cao tốc.'
+        ],
+        ans: 0,
+        exp: '“要是十分钟内能进去……；否则直接去登机口等你” → mất 25 phút (> 10 phút) nên rơi vào trường hợp “否则”, đi thẳng tới cửa lên máy bay.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ thích hợp nhất để điền vào chỗ trống: “这个地区______六十以上的居民都会说两种语言。”',
+        opts: [
+          '从中',
+          '所有',
+          '少数',
+          '百分之'
+        ],
+        ans: 3,
+        exp: 'Cấu trúc chỉ tỉ lệ phần trăm trong tiếng Trung là “百分之 + số” (百分之六十 = 60%).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trên WeChat khi bạn bè nói “每天刷短视频太多，有点信息过载了”, nghĩa là họ đang cảm thấy thế nào?',
+        opts: [
+          'Điện thoại bị hết pin cần sạc.',
+          'Quá tải thông tin vì tiếp nhận quá nhiều tin tức/video.',
+          'Rất hào hứng vì đọc xong cả danh sách sách.',
+          'Bị trễ chuyến bay ở sân bay.'
+        ],
+        ans: 1,
+        exp: '“信息过载” = quá tải thông tin (information overload), một từ thời thượng rất hay dùng trong thời đại số.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “不好意思，因为路上堵车，我可能要晚到十五分钟。”\nB: “______，我刚好在咖啡店多看几页小说。”',
+        opts: [
+          '晚就晚点儿吧',
+          '难道你堵车吗',
+          '否则我走了',
+          '谁让你看书呢'
+        ],
+        ans: 0,
+        exp: 'Cấu trúc “晚就晚点儿吧” thể hiện thái độ thoải mái, thông cảm khi bạn đến muộn một chút.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt ĐÚNG cấu trúc “要是……，（就）……，否则……”:',
+        opts: [
+          '要是你喜欢阅读，或者每天看一点儿，否则忘记。',
+          '你每天坚持听书，要不然就学到丰富知识。',
+          '要是提前买票，就能买到靠窗的座位，否则可能没票了。',
+          '要是堵车，我就坐大巴，否则不然迟到。'
+        ],
+        ans: 2,
+        exp: 'Đáp án C đúng cả ngữ pháp lẫn logic: giả thiết (mua vé sớm) → kết quả thuận (mua được ghế cửa sổ) → hệ quả ngược lại (có thể hết vé).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đoạn văn ngắn:\n“很多人习惯在地铁上进行碎片化阅读，但专家认为，如果只看标题、走马观花，很难真正掌握知识。每周留出两小时深度阅读完整书籍，才能从中获得启发。”\nÝ chính của đoạn văn là gì?',
+        opts: [
+          'Không bao giờ được đi tàu điện ngầm đọc báo.',
+          'Chỉ cần đọc tiêu đề là đủ hiểu kiến thức.',
+          'Nên đọc lướt thật nhanh càng nhiều càng tốt.',
+          'Nên dành thời gian đọc sâu sách trọn vẹn thay vì chỉ đọc lướt phân mảnh.'
+        ],
+        ans: 3,
+        exp: 'Câu cuối nhấn mạnh: “每周留出两小时深度阅读完整书籍，才能从中获得启发” (mỗi tuần dành 2 giờ đọc sâu sách trọn vẹn mới rút ra được cảm hứng).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Trong câu “为了赶早班航班，我们必须在六点前______。” nên điền từ nào?',
+        opts: [
+          '出发',
+          '推迟',
+          '烦恼',
+          '特点'
+        ],
+        ans: 0,
+        exp: '“在六点前出发” = xuất phát trước 6 giờ để kịp chuyến bay sớm.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Câu “周末去图书馆给大脑充充电” có nghĩa gần nhất với câu nào?',
+        opts: [
+          'Cuối tuần mang sạc điện thoại ra thư viện.',
+          'Cuối tuần đi mua máy tính mới ở thư viện.',
+          'Cuối tuần ra thư viện đọc sách, nạp thêm kiến thức mới.',
+          'Cuối tuần ngủ bù ở thư viện cả ngày.'
+        ],
+        ans: 2,
+        exp: '“充电” ở nghĩa bóng chỉ việc tự học, đọc sách, nâng cấp bản thân và nạp lại năng lượng tinh thần.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “这篇报道的语言太难了，我怕自己读不懂。”\nB: “______，遇到生词查一下词典就行了。”',
+        opts: [
+          '你难道不会说话吗',
+          '难就难点儿吧',
+          '谁也买不到',
+          '道路太滑了'
+        ],
+        ans: 1,
+        exp: '“难就难点儿吧” dùng để động viên, chấp nhận độ khó nhẹ nhàng (“khó thì khó một chút cũng được, gặp từ mới tra từ điển là xong”).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu hỏi tu từ “这么多有趣的风景，谁不想多拍几张照片呢？” tương đương với:',
+        opts: [
+          '大家都不想拍照。',
+          '只有导游想拍照。',
+          '没有人觉得风景有趣。',
+          '大家都想多拍几张照片。'
+        ],
+        ans: 3,
+        exp: '“谁不想……呢？” = ai mà chẳng muốn (= 所有人都想 — tất cả mọi người đều muốn).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Cặp từ nào đi với nhau TỰ NHIÊN nhất trong ngữ cảnh “sân bay và du lịch”?',
+        opts: [
+          '阅读航班 / 登机小说',
+          '堵车书籍 / 推迟窗户',
+          '过安检 / 乘动车',
+          '吃知识 / 流利大巴'
+        ],
+        ans: 2,
+        exp: '“过安检” (qua cửa kiểm tra an ninh) và “乘动车” (đi tàu cao tốc) là hai cụm động-tân chuẩn xác trong tiếng Trung.'
+      },
+      {
+        cat: 'levelup',
+        q: '“听书” và “电子书” thường được người đi làm ưa chuộng khi nào?',
+        opts: [
+          'Khi đi làm tắc đường hoặc đi du lịch không tiện mang sách giấy nặng.',
+          'Khi muốn vứt bỏ toàn bộ sách vở trong nhà.',
+          'Chỉ khi đang kiểm tra an ninh sân bay.',
+          'Khi không biết chữ nhưng vẫn muốn xem tranh.'
+        ],
+        ans: 0,
+        exp: 'Hai hình thức này cực tiện lợi khi di chuyển, tắc đường (听书) hoặc đi du lịch tránh mang sách giấy nặng (电子书).'
+      },
+      {
+        cat: 'reading',
+        q: 'Thông báo tại ga tàu:\n“各位旅客请注意，由于前方道路维修，本趟动车车速将有所降低，预计晚点十五分钟。请您耐心等待。”\nHành khách đọc thông báo này sẽ hiểu điều gì?',
+        opts: [
+          'Chuyến tàu đã bị hủy hoàn toàn.',
+          'Tàu cao tốc phải giảm tốc độ và dự kiến trễ 15 phút.',
+          'Hành khách phải xuống tàu đi bộ ngay.',
+          'Tàu sẽ đến sớm hơn 15 phút.'
+        ],
+        ans: 1,
+        exp: 'Thông báo ghi rõ: “车速将有所降低，预计晚点十五分钟” (tốc độ tàu sẽ giảm phần nào, dự kiến trễ 15 phút).'
+      }
+    ]
   }
 ];

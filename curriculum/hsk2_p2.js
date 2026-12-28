@@ -1938,5 +1938,777 @@ window.BAOBEI_SHARDS['hsk2_p2'] = [
         exp: '“特别有收获” (thu hoạch được rất nhiều kiến thức bổ ích) là cách diễn đạt tự nhiên, ấn tượng bậc nhất khi nói về việc học.'
       }
     ]
+  },
+  {
+    id: 14,
+    level: 'hsk2',
+    titleZh: '一个人过年多没意思啊',
+    titleVi: 'Đón năm mới một mình thật chẳng vui chút nào',
+    titleEn: 'Spending New Year alone is no fun',
+    pages: '121–129',
+    topic: 'Tết, gia đình và các hoạt động ngày lễ',
+    objectives: [
+      'Nói về kế hoạch đón Tết và cảm xúc khi ở một mình.',
+      'Sử dụng câu tồn hiện, bổ ngữ xu hướng kép và phó từ mức độ 多.'
+    ],
+    words: [
+      ['过年', 'guònián', 'v.', 'Đón năm mới, ăn Tết', 'celebrate Chinese New Year', '今年春节你打算在哪里过年？', 'Jīnnián Chūnjié nǐ dǎsuàn zài nǎlǐ guònián?', 'Tết năm nay bạn dự định đón năm mới ở đâu?'],
+      ['一个人', 'yí ge rén', 'phr.', 'Một mình', 'alone, by oneself', '一个人过年多没意思啊，来我家吧！', 'Yí ge rén guònián duō méi yìsi a, lái wǒ jiā ba!', 'Đón Tết một mình thật chẳng vui chút nào, đến nhà tớ đi!'],
+      ['春节', 'Chūnjié', 'n.', 'Tết Nguyên đán', 'Spring Festival, Chinese New Year', '春节是中国最重要的传统节日。', 'Chūnjié shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.', 'Tết Nguyên đán là lễ hội truyền thống quan trọng nhất của Trung Quốc.'],
+      ['热闹', 'rènao', 'adj.', 'Náo nhiệt, nhộn nhịp', 'lively, bustling', '过年的时候，商场和街道都非常热闹。', 'Guònián de shíhou, shāngchǎng hé jiēdào dōu fēicháng rènao.', 'Vào dịp Tết, trung tâm thương mại và đường phố đều rất náo nhiệt.'],
+      ['意思', 'yìsi', 'n.', 'Ý nghĩa, thú vị', 'meaning, interest', '这个词语是什么意思？你能告诉我吗？', 'Zhège cíyǔ shì shénme yìsi? Nǐ néng gàosu wǒ ma?', 'Từ này có nghĩa là gì? Bạn có thể nói cho tôi biết không?'],
+      ['家人', 'jiārén', 'n.', 'Người nhà, gia đình', 'family members', '过节的时候，我最想和家人在一起。', 'Guòjié de shíhou, wǒ zuì xiǎng hé jiārén zài yìqǐ.', 'Vào dịp lễ Tết, tôi muốn ở bên người nhà nhất.'],
+      ['团圆', 'tuányuán', 'v.', 'Đoàn tụ, sum họp', 'reunite', '春节是全家团圆的日子。', 'Chūnjié shì quánjiā tuányuán de rìzi.', 'Tết Nguyên đán là ngày cả gia đình sum họp.'],
+      ['回家', 'huíjiā', 'v.', 'Về nhà', 'go home', '你买到回家的火车票了吗？', 'Nǐ mǎidào huíjiā de huǒchēpiào le ma?', 'Bạn đã mua được vé tàu về nhà chưa?'],
+      ['礼物', 'lǐwù', 'n.', 'Quà tặng', 'gift, present', '我给爸爸妈妈准备了新年礼物。', 'Wǒ gěi bàba māma zhǔnbèi le xīnnián lǐwù.', 'Tôi đã chuẩn bị quà năm mới cho bố mẹ.'],
+      ['开心', 'kāixīn', 'adj.', 'Vui vẻ', 'happy, joyful', '和朋友们一起吃饺子，我特别开心。', 'Hé péngyoumen yìqǐ chī jiǎozi, wǒ tèbié kāixīn.', 'Cùng bạn bè ăn sủi cảo, tôi đặc biệt vui vẻ.'],
+      ['没意思', 'méi yìsi', 'adj.', 'Chán, không thú vị', 'boring, dull', '周末一个人在家看电视太没意思了。', 'Zhōumò yí ge rén zài jiā kàn diànshì tài méi yìsi le.', 'Cuối tuần ở nhà xem TV một mình chán quá đi mất.'],
+      ['包', 'bāo', 'v./n.', 'Gói, bọc; cái túi', 'wrap; bag', '除夕晚上我们全家一起包饺子。', 'Chúxī wǎnshang wǒmen quánjiā yìqǐ bāo jiǎozi.', 'Tối giao thừa cả nhà chúng tôi cùng nhau gói sủi cảo.'],
+      ['位', 'wèi', 'm.', 'Vị (lượng từ lịch sự chỉ người)', 'polite measure word for people', '那位老师就是我们班的班主任。', 'Nà wèi lǎoshī jiùshì wǒmen bān de bānzhǔrèn.', 'Vị giáo viên kia chính là giáo viên chủ nhiệm lớp chúng tôi.'],
+      ['前面', 'qiánmiàn', 'n.', 'Phía trước, đằng trước', 'front, ahead', '前面站着一个穿红衣服的女孩儿。', 'Qiánmiàn zhànzhe yí ge chuān hóng yīfu de nǚháir.', 'Phía trước đang có một cô bé mặc áo đỏ đứng.'],
+      ['跳舞', 'tiàowǔ', 'v.', 'Nhảy múa, khiêu vũ', 'dance', '新年晚会上，大家都在开心地跳舞。', 'Xīnnián wǎnhuì shang, dàjiā dōu zài kāixīn de tiàowǔ.', 'Trong đêm tiệc năm mới, mọi người đều vui vẻ nhảy múa.'],
+      ['小孩儿', 'xiǎoháir', 'n.', 'Trẻ con, đứa trẻ', 'child, kid', '过年时小孩儿最喜欢收红包。', 'Guònián shí xiǎoháir zuì xǐhuan shōu hóngbāo.', 'Dịp Tết trẻ con thích nhận bao lì xì nhất.'],
+      ['女孩儿', 'nǚháir', 'n.', 'Bé gái, cô gái', 'girl', '那个女孩儿的眼睛真漂亮！', 'Nàge nǚháir de yǎnjing zhēn piàoliang!', 'Đôi mắt của cô bé kia thật đẹp!'],
+      ['姓', 'xìng', 'v./n.', 'Họ, mang họ', 'surname; be surnamed', '请问，您贵姓？我姓王。', 'Qǐngwèn, nín guìxìng? Wǒ xìng Wáng.', 'Xin hỏi quý danh của ngài là gì? Tôi họ Vương.'],
+      ['眼睛', 'yǎnjing', 'n.', 'Mắt, đôi mắt', 'eye', '弟弟的眼睛大大的，非常可爱。', 'Dìdi de yǎnjing dàdà de, fēicháng kě\'ài.', 'Mắt của em trai to tròn, vô cùng đáng yêu.'],
+      ['站', 'zhàn', 'v./n.', 'Đứng; trạm, bến', 'stand; station/stop', '门口站着两位朋友，他们来找你了。', 'Ménkǒu zhànzhe liǎng wèi péngyou, tāmen lái zhǎo nǐ le.', 'Ngoài cửa đang có hai người bạn đứng, họ đến tìm bạn đấy.'],
+      ['房子', 'fángzi', 'n.', 'Nhà, căn nhà', 'house', '奶奶家的房子很大，院子里种着很多花。', 'Nǎinai jiā de fángzi hěn dà, yuànzi li zhòngzhe hěn duō huā.', 'Căn nhà của bà nội rất lớn, trong sân trồng rất nhiều hoa.'],
+      ['饺子', 'jiǎozi', 'n.', 'Sủi cảo, há cảo', 'dumpling', '北方人过春节一定会吃饺子。', 'Běifāngrén guò Chūnjié yídìng huì chī jiǎozi.', 'Người miền Bắc đón Tết Nguyên đán nhất định sẽ ăn sủi cảo.'],
+      ['进来', 'jìnlái', 'v.', 'Đi vào, bước vào (về phía người nói)', 'come in', '外面太冷了，快进来喝杯热茶吧！', 'Wàimiàn tài lěng le, kuài jìnlái hē bēi rè chá ba!', 'Bên ngoài lạnh quá, mau vào đây uống cốc trà nóng đi!'],
+      ['回去', 'huíqù', 'v.', 'Quay về, trở về', 'go back, return', '时间不早了，我得早点儿回去了。', 'Shíjiān bù zǎo le, wǒ děi zǎodiǎnr huíqù le.', 'Không còn sớm nữa rồi, tôi phải về sớm một chút.']
+    ],
+    levelUpWords: [
+      ['红包', 'hóngbāo', 'n.', 'Bao lì xì', 'red envelope', '过年的时候长辈会给小孩儿发红包。', 'Guònián de shíhou zhǎngbèi huì gěi xiǎoháir fā hóngbāo.', 'Dịp Tết người lớn sẽ phát bao lì xì cho trẻ nhỏ.', 'Ở Trung Quốc hiện đại còn rất phổ biến gửi lì xì điện tử (发微信红包) trên WeChat dịp năm mới.'],
+      ['拜年', 'bàinián', 'v.', 'Chúc Tết', 'pay a New Year call', '大年初一我们去爷爷奶奶家拜年。', 'Dànián chūyī wǒmen qù yéye nǎinai jiā bàinián.', 'Mùng Một Tết chúng tôi sang nhà ông bà nội chúc Tết.', 'Cụm từ cố định cực kỳ hay dùng: 给您拜年了 (Chúc Tết ngài ạ).'],
+      ['贴福字', 'tiē fú zì', 'v-o.', 'Dán chữ Phúc', 'paste the character Fu', '门上倒着贴福字，表示“福到了”。', 'Mén shang dàozhe tiē fú zì, biǎoshì "fú dào le".', 'Trên cửa dán ngược chữ Phúc, ý chỉ "phúc đến rồi".', 'Cách chơi chữ truyền thống: 倒 (dào - ngược) đồng âm với 到 (dào - đến).'],
+      ['年夜饭', 'niányèfàn', 'n.', 'Cơm tất niên', 'New Year\'s Eve dinner', '全家一起吃年夜饭是最幸福的时刻。', 'Quánjiā yìqǐ chī niányèfàn shì zuì xìngfú de shíkè.', 'Cả nhà cùng ăn cơm tất niên là khoảnh khắc hạnh phúc nhất.', 'Bữa cơm quan trọng nhất trong năm của người Trung Quốc và Việt Nam.'],
+      ['除夕', 'Chúxī', 'n.', 'Đêm giao thừa', 'Chinese New Year\'s Eve', '除夕晚上很多人会一起看春晚。', 'Chúxī wǎnshang hěn duō rén huì yìqǐ kàn Chūn wǎn.', 'Tối giao thừa rất nhiều người cùng nhau xem Táo quân/Xuân Vãn.', 'Xuân Vãn (春晚) là chương trình truyền hình đêm giao thừa kinh điển của CCTV.'],
+      ['放鞭炮', 'fàng biānpào', 'v-o.', 'Đốt pháo', 'set off firecrackers', '以前过年的时候大家喜欢放鞭炮。', 'Yǐqián guònián de shíhou dàjiā xǐhuan fàng biānpào.', 'Trước đây dịp Tết mọi người thích đốt pháo.', 'Hiện nay nhiều thành phố lớn cấm đốt pháo để bảo vệ môi trường, người dân thường xem pháo hoa (看烟花).'],
+      ['抢票', 'qiǎngpiào', 'v-o.', 'Săn vé, tranh mua vé', 'scramble for tickets', '春节前一个月就开始抢票回家了。', 'Chūnjié qián yí ge yuè jiù kāishǐ qiǎngpiào huíjiā le.', 'Trước Tết một tháng đã bắt đầu săn vé về quê rồi.', 'Từ lóng đời sống cực phổ biến mỗi dịp Xuân vận (春运) ở Trung Quốc.'],
+      ['孤独', 'gūdú', 'adj.', 'Cô đơn', 'lonely', '一个人在国外过年，心里有点儿孤独。', 'Yí ge rén zài guówài guònián, xīnli yǒudiǎnr gūdú.', 'Đón Tết một mình ở nước ngoài, trong lòng hơi cô đơn.', 'Từ nâng cấp HSK 3/4 giúp diễn tả cảm xúc sâu sắc hơn thay cho chỉ nói 没意思.'],
+      ['祝贺', 'zhùhè', 'v.', 'Chúc mừng', 'congratulate', '祝贺你顺利拿到奖学金！', 'Zhùhè nǐ shùnlì nádào jiǎngxuéjīn!', 'Chúc mừng bạn đã thuận lợi nhận được học bổng!', 'Trang trọng hơn 祝, dùng nhiều trong công việc, học tập và dịp lễ Tết.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu tồn hiện (3): Nơi chốn + V + 着 + (Số lượng) + Danh từ (存在句)',
+        titleEn: '1. Existential Sentences (3): Place + V + 着 + NP',
+        formula: 'Từ chỉ nơi chốn + Động từ + 着 + (Số từ + Lượng từ) + Danh từ',
+        desc: 'Câu tồn hiện dùng để miêu tả ở một địa điểm nào đó đang tồn tại người hoặc sự vật ở trạng thái tĩnh. Trọng tâm ngữ pháp nằm ở trợ từ động thái 着 đi sau động từ chỉ tư thế/vị trí như 站 (đứng), 坐 (ngồi), 放 (đặt), 挂 (treo), 贴 (dán). Danh từ chỉ người/vật xuất hiện sau động từ thường là danh từ không xác định (có số lượng词 như 一个, 两位, 很多).',
+        descEn: 'Used to describe someone or something existing in a continuous state at a specific location, using V + 着 + indefinite noun phrase.',
+        tip: '❌ Sai: 一个女孩儿站在门口着。 ✅ Đúng: 门口站着一个女孩儿。(Từ chỉ nơi chốn đứng đầu câu, trợ từ 着 gắn ngay sau động từ!).',
+        examples: [
+          ['前面站着一个穿红衣服的女孩儿。', 'Qiánmiàn zhànzhe yí ge chuān hóng yīfu de nǚháir.', 'Phía trước đang có một cô bé mặc áo đỏ đứng.'],
+          ['桌子上放着一盘热饺子和新年礼物。', 'Zhuōzi shang fàngzhe yì pán rè jiǎozi hé xīnnián lǐwù.', 'Trên bàn đang đặt một đĩa sủi cảo nóng và quà năm mới.'],
+          ['门上贴着一个大大的“福”字。', 'Mén shang tiēzhe yí ge dàdà de "fú" zì.', 'Trên cửa đang dán một chữ "Phúc" thật to.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu tồn hiện đúng ngữ pháp để miêu tả "Ngoài cửa đang có hai vị khách đứng":',
+            opts: [
+              '门口站着两位客人。',
+              '两位客人站门口着。',
+              '门口两位客人站着。',
+              '站着门口两位客人。'
+            ],
+            ans: 0,
+            exp: 'Cấu trúc chuẩn của câu tồn hiện: Nơi chốn (门口) + Động từ + 着 (站着) + Số lượng + Danh từ (两位客人).'
+          },
+          {
+            q: 'Hoàn thành câu: “房间里______很多红灯笼，特别热闹。”',
+            opts: [
+              '挂了着',
+              '着挂',
+              '挂着',
+              '有挂'
+            ],
+            ans: 2,
+            exp: 'Miêu tả trạng thái treo sẵn, đang tồn tại của đèn lồng dùng “挂着”.'
+          },
+          {
+            q: 'Trong câu tồn hiện “院子里种着很多花”, thành phần nào đứng ở đầu câu?',
+            opts: [
+              'Động từ hành động',
+              'Từ chỉ nơi chốn (院子里)',
+              'Phó từ chỉ mức độ',
+              'Danh từ xác định'
+            ],
+            ans: 1,
+            exp: 'Câu tồn hiện luôn đặt từ/cụm từ chỉ nơi chốn ở đầu câu để làm điểm tựa miêu tả sự vật đang tồn tại.'
+          }
+        ]
+      },
+      {
+        title: '2. Bổ ngữ xu hướng kép (复合趋向补语)',
+        titleEn: '2. Compound Complements of Direction',
+        formula: 'V + (上 / 下 / 进 / 出 / 回 / 过 / 起) + (来 / 去) + (Tân ngữ)',
+        desc: 'Bổ ngữ xu hướng kép được ghép từ động từ chỉ hướng (上, 下, 进, 出, 回, 过, 起) với 来 (hướng về phía người nói) hoặc 去 (rời xa người nói). Nếu có tân ngữ chỉ ĐỊA ĐIỂM (như 教室, 楼, 家), bắt buộc phải đặt tân ngữ giữa phần đầu và 来/去 (Ví dụ: 走进教室去, 跑上楼来).',
+        descEn: 'Combines a directional verb (上/下/进/出/回/过/起) with 来 (toward speaker) or 去 (away from speaker). Place objects must sit before 来/去.',
+        tip: '❌ Sai: 他走进去房间了。 ✅ Đúng: 他走进房间去了。(Tân ngữ nơi chốn 房间 phải kẹp vào giữa 进 và 去!).',
+        examples: [
+          ['外面太冷了，快进来暖和暖和吧！', 'Wàimiàn tài lěng le, kuài jìnlái nuǎnhuo nuǎnhuo ba!', 'Bên ngoài lạnh quá, mau vào đây sưởi ấm chút đi!'],
+          ['小孩儿笑着跑出房间去了。', 'Xiǎoháir xiàozhe pǎochū fángjiān qù le.', 'Đứa trẻ vừa cười vừa chạy ra khỏi phòng rồi.'],
+          ['爸爸从超市买回来很多包饺子的东西。', 'Bàba cóng chāoshì mǎi huílái hěn duō bāo jiǎozi de dōngxi.', 'Bố mua từ siêu thị về rất nhiều đồ gói sủi cảo.']
+        ],
+        drills: [
+          {
+            q: 'Bạn đang ở trong nhà, gọi bạn mình đứng ngoài cửa bước vào. Bạn nói thế nào?',
+            opts: [
+              '外面冷，你快进去吧！',
+              '外面冷，你快出来吧！',
+              '外面冷，你快下去吧！',
+              '外面冷，你快进来吧！'
+            ],
+            ans: 3,
+            exp: 'Người nói đang ở trong nhà, hành động hướng vào trong và hướng về phía người nói nên dùng “进来”.'
+          },
+          {
+            q: 'Chọn câu đặt vị trí tân ngữ nơi chốn ĐÚNG ngữ pháp:',
+            opts: [
+              '她走回去家了。',
+              '她走回家去了。',
+              '她走家回去了。',
+              '她回去走家了。'
+            ],
+            ans: 1,
+            exp: '“家” là tân ngữ chỉ nơi chốn nên bắt buộc đặt giữa “回” và “去”: 走回家去了。'
+          },
+          {
+            q: 'Điền bổ ngữ thích hợp: “老师从包里拿______一份新年礼物来。”',
+            opts: [
+              '上',
+              '下',
+              '出',
+              '起'
+            ],
+            ans: 2,
+            exp: 'Lấy vật từ bên trong túi ra ngoài dùng “拿出…来” (拿出一份新年礼物来).'
+          }
+        ]
+      },
+      {
+        title: '3. Phó từ chỉ mức độ “多” trong câu cảm thán (程度副词 “多”)',
+        titleEn: '3. Exclamatory Degree Adverb “多”',
+        formula: '(S) + 多 + Tính từ / Động từ tâm lý + (啊)！',
+        desc: 'Khi đứng trước tính từ hoặc cụm động từ tâm lý ở cuối câu kèm trợ từ ngữ khí 啊, “多” không dùng để hỏi mà biểu thị mức độ rất cao, mang sắc thái cảm thán mạnh (thật là... biết bao!). Rất hay gặp trong giao tiếp hàng ngày khi khen ngợi, than thở hoặc bày tỏ cảm xúc.',
+        descEn: 'Placed before adjectives or psychological verbs with 啊 to express strong exclamation ("How...!").',
+        tip: 'Mẹo nhớ: “多……啊！” = “Thật là… biết bao!”. Không thêm “很” hay “非常” giữa 多 và tính từ (❌ 多很漂亮啊！).',
+        examples: [
+          ['一个人过年多没意思啊！', 'Yí ge rén guònián duō méi yìsi a!', 'Đón Tết một mình thật chẳng vui chút nào!'],
+          ['今天的年夜饭多丰盛啊！', 'Jīntiān de niányèfàn duō fēngshèng a!', 'Bữa cơm tất niên hôm nay thật thịnh soạn biết bao!'],
+          ['那个女孩儿的眼睛多漂亮啊！', 'Nàge nǚháir de yǎnjing duō piàoliang a!', 'Đôi mắt của cô bé kia đẹp biết bao!']
+        ],
+        drills: [
+          {
+            q: 'Câu nào sau đây sử dụng phó từ cảm thán “多” ĐÚNG ngữ pháp?',
+            opts: [
+              '今天多很冷啊！',
+              '今天多非常热闹啊！',
+              '春节和家人团圆多开心啊！',
+              '他多开心非常啊！'
+            ],
+            ans: 2,
+            exp: 'Trước tính từ đã có “多” thì KHÔNG dùng thêm phó từ mức độ khác như 很, 非常.'
+          },
+          {
+            q: 'Khi thấy cả nhà sum họp gói sủi cảo vui vẻ, câu cảm thán tự nhiên nhất là:',
+            opts: [
+              '大家一起包饺子多热闹啊！',
+              '大家一起包饺子多少热闹？',
+              '大家一起包饺子怎么热闹？',
+              '大家一起包饺子几热闹啊！'
+            ],
+            ans: 0,
+            exp: 'Dùng “多 + 形容词 + 啊！” để cảm thán về không khí náo nhiệt, vui vẻ.'
+          },
+          {
+            q: 'Dịch đúng ý sắc thái của câu “这件礼物多有意思啊！”:',
+            opts: [
+              'Món quà này có ý nghĩa gì vậy?',
+              'Món quà này thật thú vị biết bao!',
+              'Món quà này bao nhiêu tiền thế?',
+              'Bạn mua mấy món quà thú vị?'
+            ],
+            ans: 1,
+            exp: 'Ở đây “多” + “有意思” + “啊！” là câu cảm thán, nhấn mạnh sự thú vị của món quà.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['一个人过年多没意思啊，春节来我家一起团圆吧！', 'Yí ge rén guònián duō méi yìsi a, Chūnjié lái wǒ jiā yìqǐ tuányuán ba!', 'Đón Tết một mình chán biết bao, Tết này đến nhà tớ sum họp cùng đi!', 'Spending New Year alone is no fun, come celebrate together at my house!', 'Mời bạn bè ở xa đến nhà đón Tết', ['一个人', '过年', '没意思', '春节', '团圆'], '程度副词“多”'],
+      ['外面冷死了，快进来跟大家一起包饺子！', 'Wàimiàn lěng sǐ le, kuài jìnlái gēn dàjiā yìqǐ bāo jiǎozi!', 'Bên ngoài lạnh muốn chết, mau vào đây gói sủi cảo cùng mọi người đi!', 'It\'s freezing outside, hurry inside and make dumplings with everyone!', 'Đón khách vào nhà dịp giao thừa', ['进来', '包', '饺子'], '复合趋向补语'],
+      ['门口站着两位朋友，他们手里还拿着新年礼物呢。', 'Ménkǒu zhànzhe liǎng wèi péngyou, tāmen shǒu li hái názhe xīnnián lǐwù ne.', 'Ngoài cửa đang có hai người bạn đứng, trên tay họ còn cầm quà năm mới nữa đấy.', 'Two friends are standing at the door holding New Year gifts.', 'Báo cho người nhà có khách đến', ['站', '位', '礼物'], '存在句“V着”'],
+      ['过年的时候，家里人坐在一起聊天儿，别提多开心了！', 'Guònián de shíhou, jiārén zuò zài yìqǐ liáotiānr, bié tí duō kāixīn le!', 'Dịp Tết người nhà ngồi bên nhau trò chuyện, không phải nói vui biết chừng nào!', 'During New Year, sitting and chatting with family is beyond joyful!', 'Chia sẻ niềm vui đoàn viên trên WeChat', ['过年', '家人', '开心'], '程度副词“多”'],
+      ['前面那个女孩儿正在开心地跳舞，眼睛笑得弯弯的。', 'Qiánmiàn nàge nǚháir zhèngzài kāixīn de tiàowǔ, yǎnjing xiào de wānwān de.', 'Cô bé phía trước đang vui vẻ nhảy múa, đôi mắt cười cong cong.', 'That girl in front is dancing happily with smiling eyes.', 'Kể lại không khí đêm tiệc năm mới', ['前面', '女孩儿', '跳舞', '眼睛'], '存在/状态描写'],
+      ['春节前一个月，大家都忙着抢票回家过年。', 'Chūnjié qián yí ge yuè, dàjiā dōu mángzhe qiǎngpiào huíjiā guònián.', 'Trước Tết một tháng, ai cũng bận rộn săn vé về quê đón Tết.', 'A month before Spring Festival, everyone is busy grabbing tickets to go home.', 'Tâm sự cuối năm với đồng nghiệp', ['春节', '抢票', '回家', '过年'], '生活高频表达'],
+      ['大年初一记得去爷爷奶奶家拜年，顺便陪小孩儿玩儿。', 'Dànián chūyī jìde qù yéye nǎinai jiā bàinián, shùnbiàn péi xiǎoháir wánr.', 'Mùng Một Tết nhớ sang nhà ông bà nội chúc Tết, tiện thể chơi với bọn trẻ.', 'On New Year\'s Day, remember to visit Grandma and Grandpa and play with the kids.', 'Nhắc nhở lịch trình Tết trong nhóm gia đình', ['拜年', '小孩儿'], '春节习俗表达'],
+      ['虽然房子不大，但是贴上福字以后特别热闹温暖。', 'Suīrán fángzi bú dà, dànshì tiē shang fú zì yǐhòu tèbié rènao wēnnuǎn.', 'Tuy căn nhà không lớn nhưng dán chữ Phúc lên rồi thì vô cùng náo nhiệt và ấm áp.', 'Although the house isn\'t big, it feels lively and warm once the Fu character is up.', 'Đăng bài khoe không khí Tết tại nhà', ['房子', '贴福字', '热闹'], '虽然……但是……']
+    ],
+    dialogue: {
+      scene: 'Trò chuyện trước dịp Tết Nguyên đán tại ký túc xá',
+      lines: [
+        { spk: 'A', name: '王一飞', zh: '李文，春节就要到了，你买到回家的票了吗？', py: 'Lǐ Wén, Chūnjié jiùyào dào le, nǐ mǎidào huíjiā de piào le ma?', vi: 'Lý Văn ơi, Tết sắp đến rồi, cậu đã mua được vé về nhà chưa?' },
+        { spk: 'B', name: '李文', zh: '没买到呢，我打算今年一个人留在这儿过年。', py: 'Méi mǎidào ne, wǒ dǎsuàn jīnnián yí ge rén liú zài zhèr guònián.', vi: 'Tớ chưa mua được, tớ định năm nay ở lại đây đón Tết một mình.' },
+        { spk: 'A', name: '王一飞', zh: '一个人过年多没意思啊！不如来我家吧，我们全家一起包饺子、吃年夜饭！', py: 'Yí ge rén guònián duō méi yìsi a! Bùrú lái wǒ jiā ba, wǒmen quánjiā yìqǐ bāo jiǎozi, chī niányèfàn!', vi: 'Đón Tết một mình chán biết bao! Hay là đến nhà tớ đi, cả nhà tớ cùng nhau gói sủi cảo, ăn cơm tất niên!' },
+        { spk: 'B', name: '李文', zh: '真的吗？那太好了！我一定会带点儿新年礼物过去。', py: 'Zhēn de ma? Nà tài hǎo le! Wǒ yídìng huì dài diǎnr xīnnián lǐwù guòqù.', vi: 'Thật sao? Vậy thì tuyệt quá! Tớ nhất định sẽ mang một ít quà năm mới qua.' },
+        { spk: 'A', name: '王一飞', zh: '千万别客气，家里人多才热闹呢，你来大家一定特别开心！', py: 'Qiānwàn bié kèqi, jiāli rén duō cái rènao ne, nǐ lái dàjiā yídìng tèbié kāixīn!', vi: 'Đừng khách sáo nhé, nhà đông người mới náo nhiệt chứ, cậu đến mọi người chắc chắn vui lắm!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'Bạn biết bạn cùng phòng người nước ngoài không về quê đón Tết. Câu mời nào tự nhiên và ấm áp nhất?',
+        opts: [
+          '一个人过年多没意思啊，来我家一起吃年夜饭吧！',
+          '春节你应该回去复习功课。',
+          '门口站着一个穿红衣服的女孩儿。',
+          '请问您贵姓？'
+        ],
+        ans: 0,
+        exp: '“一个人过年多没意思啊，来我家一起吃年夜饭吧！” vừa đúng ngữ pháp bài học vừa rất thân thiện, chân thành.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu tồn hiện viết ĐÚNG ngữ pháp:',
+        opts: [
+          '一盘饺子放在桌子上着。',
+          '桌子上放着一盘热腾腾的饺子。',
+          '桌子上饺子一盘放着。',
+          '放着桌子上饺子一盘。'
+        ],
+        ans: 1,
+        exp: 'Công thức chuẩn của câu tồn hiện: Nơi chốn + V + 着 + (Số lượng) + Danh từ.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu với bổ ngữ xu hướng kép: “听到妈妈的声音，小孩儿马上跑______房间______。”',
+        opts: [
+          '进去 …… 房间',
+          '出来 …… 房间',
+          '进 …… 去',
+          '上 …… 回'
+        ],
+        ans: 2,
+        exp: 'Tân ngữ chỉ địa điểm (房间) phải đặt giữa “进” và “去”: 跑进房间去.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “除夕晚上，王一飞家里特别热闹。客厅的桌子上放着很多水果和礼物，厨房里妈妈正在教李文包饺子。李文说：‘跟大家一起过年多开心啊！’” — Lý Văn đang làm gì?',
+        opts: [
+          'Đang mua quà năm mới ở siêu thị',
+          'Đang ngồi xem TV một mình ở ký túc xá',
+          'Đang múa hát ở phòng khách',
+          'Đang học gói sủi cảo với mẹ của Vương Nhất Phi'
+        ],
+        ans: 3,
+        exp: 'Trong bài nêu rõ: 厨房里妈妈正在教李文包饺子 (trong bếp mẹ đang dạy Lý Văn gói sủi cảo).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ loại nào thích hợp nhất điền vào chỗ trống: “新年晚会上，那______姓陈的老师唱得真好听。”',
+        opts: [
+          '位',
+          '盘',
+          '件',
+          '本'
+        ],
+        ans: 0,
+        exp: '“位” là lượng từ lịch sự chuyên dùng để chỉ người (那位老师 - vị giáo viên kia).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Ở Trung Quốc, hành động dán ngược chữ “福” lên cửa dịp Tết có ý nghĩa gì?',
+        opts: [
+          'Vì dán nhầm không sửa lại',
+          'Vì “倒” (ngược) đồng âm với “到” (đến), ý chỉ phúc khí đến nhà',
+          'Để chúc trẻ con học giỏi',
+          'Để báo hiệu cửa hàng đóng cửa'
+        ],
+        ans: 1,
+        exp: '“福倒了” (chữ Phúc dán ngược) đồng âm với “福到了” (Phúc đến rồi) — nét văn hóa thú vị dịp Tết Trung Quốc.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu cảm thán nào sau đây mắc lỗi ngữ pháp?',
+        opts: [
+          '这件衣服多漂亮啊！',
+          '和家人团圆多幸福啊！',
+          '今天的春节晚会多很热闹啊！',
+          '一个人过年多没意思啊！'
+        ],
+        ans: 2,
+        exp: 'Đã dùng phó từ mức độ “多” thì không được thêm “很” đi kèm.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Khách gõ cửa khi trời bên ngoài đang rất lạnh, chủ nhà ra mở cửa và nói thế nào?',
+        opts: [
+          '快回去吧！',
+          '你站在前面。',
+          '我房子很大。',
+          '外面太冷了，快进来喝杯热茶！'
+        ],
+        ans: 3,
+        exp: 'Chủ nhà ở bên trong mời khách vào nhà nên dùng bổ ngữ xu hướng kép “进来”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn WeChat: “妈，我抢到腊月二十八回家的火车票了！今年终于可以陪您和爸爸一起吃年夜饭了！” — Người nhắn tin có tâm trạng và kế hoạch thế nào?',
+        opts: [
+          'Rất vui vì đã săn được vé về nhà ăn cơm tất niên với bố mẹ',
+          'Buồn vì không mua được vé về quê',
+          'Quyết định ở lại trường đón Tết một mình',
+          'Định rủ bố mẹ đi du lịch nước ngoài'
+        ],
+        ans: 0,
+        exp: '“终于可以陪您和爸爸一起吃年夜饭了” thể hiện niềm vui vì đã mua được vé về đoàn tụ.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “姓” và “名字”: Khi mới gặp một người lớn tuổi, cách hỏi họ lịch sự nhất là:',
+        opts: [
+          '你姓什么名字？',
+          '请问您贵姓？',
+          '你叫什么姓？',
+          '你是谁的姓？'
+        ],
+        ans: 1,
+        exp: '“请问您贵姓？” là mẫu câu hỏi họ lịch sự chuẩn mực nhất trong giao tiếp tiếng Trung.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Vào sáng Mùng Một Tết, khi nhắn tin hoặc đến nhà chúc Tết người lớn, câu nói chuẩn nhất là:',
+        opts: [
+          '我去包饺子了。',
+          '春节太没意思了。',
+          '给您拜年了，祝您新年快乐、身体健康！',
+          '我先回去了。'
+        ],
+        ans: 2,
+        exp: '“给您拜年了” (Con/cháu chúc Tết ngài/bác ạ) là cụm từ chúc Tết chuẩn và tự nhiên.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sắp xếp các từ thành câu đúng: ①女孩儿 ②站着 ③一个 ④门口 ⑤可爱的',
+        opts: [
+          '①②③⑤④',
+          '③⑤①④②',
+          '②④③⑤①',
+          '④②③⑤①'
+        ],
+        ans: 3,
+        exp: 'Trật tự câu tồn hiện đúng: 门口(④) + 站着(②) + 一个(③) + 可爱的(⑤) + 女孩儿(①).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Trong câu “那个小孩儿的______大大的，非常可爱”, điền từ nào hợp lý nhất?',
+        opts: [
+          '眼睛',
+          '房子',
+          '礼物',
+          '饺子'
+        ],
+        ans: 0,
+        exp: 'Miêu tả đặc điểm ngoại hình đáng yêu của em bé: đôi mắt to tròn (眼睛大大的).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Từ nào sau đây chỉ hoạt động “săn vé / tranh mua vé” mỗi dịp lễ Tết về quê?',
+        opts: [
+          '拜年',
+          '抢票',
+          '跳舞',
+          '团圆'
+        ],
+        ans: 1,
+        exp: '“抢票” (qiǎngpiào) nghĩa là săn vé, tranh mua vé tàu/máy bay mùa cao điểm Xuân vận.'
+      }
+    ]
+  },
+  {
+    id: 15,
+    level: 'hsk2',
+    titleZh: '我想再去一次中国',
+    titleVi: 'Tôi muốn đến Trung Quốc thêm một lần nữa',
+    titleEn: 'I want to visit China once more',
+    pages: '130–140',
+    topic: 'Du lịch, trải nghiệm và mong muốn quay lại Trung Quốc',
+    objectives: [
+      'Kể về chuyến đi đã qua và mong muốn du lịch lần nữa.',
+      'Sử dụng bổ ngữ số lần (动量补语) và câu chữ 有.'
+    ],
+    words: [
+      ['再', 'zài', 'adv.', 'Lại, thêm lần nữa (chưa xảy ra)', 'again (future)', '中国的风景太美了，我想再去一次。', 'Zhōngguó de fēngjǐng tài měi le, wǒ xiǎng zài qù yí cì.', 'Phong cảnh Trung Quốc đẹp quá, tôi muốn đi thêm lần nữa.'],
+      ['一次', 'yí cì', 'phr.', 'Một lần', 'once, one time', '去年我去过一次北京和上海。', 'Qùnián wǒ qùguo yí cì Běijīng hé Shànghǎi.', 'Năm ngoái tôi từng đi Bắc Kinh và Thượng Hải một lần.'],
+      ['中国', 'Zhōngguó', 'n.', 'Trung Quốc', 'China', '我想再去一次中国旅行。', 'Wǒ xiǎng zài qù yí cì Zhōngguó lǚxíng.', 'Tôi muốn đi du lịch Trung Quốc thêm một lần nữa.'],
+      ['旅行', 'lǚxíng', 'v./n.', 'Du lịch, chuyến đi', 'travel, trip', '这次去中国旅行是我最难忘的经历。', 'Zhè cì qù Zhōngguó lǚxíng shì wǒ zuì nánwàng de jīnglì.', 'Chuyến du lịch Trung Quốc lần này là trải nghiệm khó quên nhất của tôi.'],
+      ['想', 'xiǎng', 'v.', 'Muốn; nhớ; nghĩ', 'want to; miss; think', '你暑假想去什么地方旅行？', 'Nǐ shǔjià xiǎng qù shénme dìfang lǚxíng?', 'Kỳ nghỉ hè bạn muốn đi du lịch ở đâu?'],
+      ['去', 'qù', 'v.', 'Đi', 'go', '明天我们一起去颐和园吧。', 'Míngtiān wǒmen yìqǐ qù Yíhéyuán ba.', 'Ngày mai chúng ta cùng đi Di Hòa Viên nhé.'],
+      ['回来', 'huílái', 'v.', 'Quay trở lại, về', 'come back, return', '他下个月从中国旅行回来。', 'Tā xià ge yuè cóng Zhōngguó lǚxíng huílái.', 'Tháng sau anh ấy đi du lịch Trung Quốc trở về.'],
+      ['地方', 'dìfang', 'n.', 'Địa điểm, nơi chốn', 'place', '北京有很多值得去的地方。', 'Běijīng yǒu hěn duō zhídé qù de dìfang.', 'Bắc Kinh có rất nhiều nơi đáng để đi.'],
+      ['风景', 'fēngjǐng', 'n.', 'Phong cảnh', 'scenery', '桂林的风景美极了！', 'Guìlín de fēngjǐng měi jíle!', 'Phong cảnh Quế Lâm đẹp vô cùng!'],
+      ['经历', 'jīnglì', 'n./v.', 'Trải nghiệm, kinh nghiệm', 'experience', '这次出国是一次非常特别的经历。', 'Zhè cì chūguó shì yí cì fēicháng tèbié de jīnglì.', 'Chuyến xuất ngoại lần này là một trải nghiệm vô cùng đặc biệt.'],
+      ['姓名', 'xìngmíng', 'n.', 'Họ tên', 'full name', '买机票的时候请填写真实的姓名。', 'Mǎi jīpiào de shíhou qǐng tiánxiě zhēnshí de xìngmíng.', 'Khi mua vé máy bay vui lòng điền đúng họ tên thật.'],
+      ['鸟', 'niǎo', 'n.', 'Con chim', 'bird', '早上公园里有很多小鸟在唱歌。', 'Zǎoshang gōngyuán li yǒu hěn duō xiǎo niǎo zài chànggē.', 'Buổi sáng trong công viên có rất nhiều chú chim nhỏ đang hót.'],
+      ['出国', 'chūguó', 'v.', 'Ra nước ngoài, xuất ngoại', 'go abroad', '这是我第一次出国旅行，既开心又紧张。', 'Zhè shì wǒ dì-yī cì chūguó lǚxíng, jì kāixīn yòu jǐnzhāng.', 'Đây là lần đầu tiên tôi đi du lịch nước ngoài, vừa vui vừa hồi hộp.'],
+      ['门票', 'ménpiào', 'n.', 'Vé vào cửa, vé tham quan', 'entrance ticket', '颐和园的门票需要提前在网上买吗？', 'Yíhéyuán de ménpiào xūyào tíqián zài wǎngshang mǎi ma?', 'Vé vào cửa Di Hòa Viên có cần mua trước trên mạng không?'],
+      ['高中', 'gāozhōng', 'n.', 'Cấp 3, trung học phổ thông', 'high school', '我高中的时候就开始学习中文了。', 'Wǒ gāozhōng de shíhou jiù kāishǐ xuéxí Zhōngwén le.', 'Hồi cấp 3 tôi đã bắt đầu học tiếng Trung rồi.'],
+      ['出门', 'chūmén', 'v.', 'Ra khỏi nhà, đi ra ngoài', 'go out, leave home', '出门旅行前记得检查护照和机票。', 'Chūmén lǚxíng qián jìde jiǎnchá hùzhào hé jīpiào.', 'Trước khi ra ngoài đi du lịch nhớ kiểm tra hộ chiếu và vé máy bay.'],
+      ['路', 'lù', 'n.', 'Đường, con đường', 'road, way', '去机场的路有点儿堵车，我们早点儿出发吧。', 'Qù jīchǎng de lù yǒudiǎnr dǔchē, wǒmen zǎodiǎnr chūfā ba.', 'Đường ra sân bay hơi tắc, chúng ta xuất phát sớm chút đi.'],
+      ['机场', 'jīchǎng', 'n.', 'Sân bay', 'airport', '飞机下午三点起飞，我们一点到机场。', 'Fēijī xiàwǔ sān diǎn qǐfēi, wǒmen yì diǎn dào jīchǎng.', 'Máy bay cất cánh lúc 3 giờ chiều, chúng ta 1 giờ tới sân bay.'],
+      ['机票', 'jīpiào', 'n.', 'Vé máy bay', 'air ticket, flight ticket', '我已经订好去北京的往返机票了。', 'Wǒ yǐjīng dìnghǎo qù Běijīng de wǎngfǎn jīpiào le.', 'Tôi đã đặt xong vé máy bay khứ hồi đi Bắc Kinh rồi.'],
+      ['飞', 'fēi', 'v.', 'Bay', 'fly', '从河内飞北京只要三个多小时。', 'Cóng Hénèi fēi Běijīng zhǐ yào sān ge duō xiǎoshí.', 'Từ Hà Nội bay đi Bắc Kinh chỉ mất hơn 3 tiếng đồng hồ.'],
+      ['次', 'cì', 'm.', 'Lần (bổ ngữ động lượng)', 'time (occurrence)', '长城我去了两次，每次都很震撼。', 'Chángchéng wǒ qù le liǎng cì, měi cì dōu hěn zhènhàn.', 'Vạn Lý Trường Thành tôi đã đi hai lần rồi, lần nào cũng rất ấn tượng.'],
+      ['颐和园', 'Yíhéyuán', 'n.', 'Di Hòa Viên', 'Summer Palace (Beijing)', '颐和园是北京非常有名的历史公园。', 'Yíhéyuán shì Běijīng fēicháng yǒumíng de lìshǐ gōngyuán.', 'Di Hòa Viên là công viên lịch sử vô cùng nổi tiếng ở Bắc Kinh.'],
+      ['旅游', 'lǚyóu', 'v./n.', 'Du lịch (tham quan giải trí)', 'tour, travel for pleasure', '寒假我们全家打算去南方旅游。', 'Hánjià wǒmen quánjiā dǎsuàn qù nánfāng lǚyóu.', 'Kỳ nghỉ đông cả nhà tôi dự định đi du lịch miền Nam.'],
+      ['行李', 'xíngli', 'n.', 'Hành lý', 'luggage, baggage', '去机场前别忘了收拾好自己的行李。', 'Qù jīchǎng qián bié wàng le shōushihǎo zìjǐ de xíngli.', 'Trước khi ra sân bay đừng quên thu dọn gọn gàng hành lý của mình.']
+    ],
+    levelUpWords: [
+      ['护照', 'hùzhào', 'n.', 'Hộ chiếu', 'passport', '出国旅行一定要带好护照和签证。', 'Chūguó lǚxíng yídìng yào dàihǎo hùzhào hé qiānzhèng.', 'Đi du lịch nước ngoài nhất định phải mang theo hộ chiếu và visa.', 'Giấy tờ bắt buộc khi đi 机场 làm thủ tục bay quốc tế.'],
+      ['订票', 'dìngpiào', 'v-o.', 'Đặt vé', 'book tickets', '提前一个月订票通常比较便宜。', 'Tíqián yí ge yuè dìngpiào tōngcháng bǐjiào piányi.', 'Đặt vé trước một tháng thường rẻ hơn.', 'Ở Trung Quốc người ta hay đặt vé máy bay và vé vào cửa qua 携程 (Trip.com) hoặc 飞猪.'],
+      ['起飞', 'qǐfēi', 'v.', 'Cất cánh', 'take off', '飞机还有半个小时就起飞了。', 'Fēijī hái yǒu bàn ge xiǎoshí jiù qǐfēi le.', 'Còn nửa tiếng nữa máy bay cất cánh rồi.', 'Cặp từ đối nghĩa rất thực tế tại sân bay: 起飞 (cất cánh) — 降落 (hạ cánh).'],
+      ['打卡', 'dǎkǎ', 'v.', 'Check-in địa điểm hot', 'check in at a famous spot', '去北京一定要去颐和园和长城打卡。', 'Qù Běijīng yídìng yào qù Yíhéyuán hé Chángchéng dǎkǎ.', 'Đến Bắc Kinh nhất định phải check-in Di Hòa Viên và Trường Thành.', 'Từ vựng mạng xã hội siêu phổ biến ở Trung Quốc khi nói về du lịch.'],
+      ['自由行', 'zìyóuxíng', 'n.', 'Du lịch tự túc', 'independent travel', '比起跟团，年轻人更喜欢自由行。', 'Bǐqǐ gēntuán, niánqīngrén gèng xǐhuan zìyóuxíng.', 'So với đi theo tour, người trẻ thích du lịch tự túc hơn.', 'Giúp bạn nói chuyện du lịch cực "sành" với người bản xứ.'],
+      ['值得', 'zhídé', 'v.', 'Đáng (để làm gì)', 'be worth doing', '那个地方的风景非常值得去看一看。', 'Nàge dìfang de fēngjǐng fēicháng zhídé qù kàn yi kàn.', 'Phong cảnh nơi đó vô cùng đáng để đi xem một lần.', 'Cấu trúc vàng HSK 3: 值得 + V (值得去, 值得买, 值得推荐).'],
+      ['提前', 'tíqián', 'v.', 'Trước thời hạn, sớm hơn', 'in advance', '去机场最好提前两个小时出门。', 'Qù jīchǎng zuìhǎo tíqián liǎng ge xiǎoshí chūmén.', 'Đi sân bay tốt nhất xuất phát sớm hơn 2 tiếng.', 'Từ cực kỳ hay dùng khi lên lịch trình máy bay, tàu cao tốc, đặt khách sạn.'],
+      ['堵车', 'dǔchē', 'v-o.', 'Tắc đường, kẹt xe', 'traffic jam', '上班高峰期去机场很容易堵车。', 'Shàngbān gāofēngqī qù jīchǎng hěn róngyì dǔchē.', 'Giờ cao điểm đi làm đường ra sân bay rất dễ tắc đường.', 'Cách nói đời sống không thể thiếu khi gọi Didi (滴滴) ra sân bay.'],
+      ['攻略', 'gōnglüè', 'n.', 'Cẩm nang / review lịch trình', 'travel guide/tips', '出发前我在网上查了很多旅游攻略。', 'Chūfā qián wǒ zài wǎngshang chá le hěn duō lǚyóu gōnglüè.', 'Trước khi xuất phát tôi đã tra rất nhiều cẩm nang du lịch trên mạng.', 'Từ khóa phổ biến nhất trên Xiaohongshu (小红书) trước mỗi chuyến đi.']
+    ],
+    grammar: [
+      {
+        title: '1. Bổ ngữ số lần (1): Động từ + Số từ + 次 (动量补语)',
+        titleEn: '1. Verbal Measure Complements (1): Action Frequency with 次',
+        formula: 'S + V + (过 / 了) + Số từ + 次 / 遍 / 回',
+        desc: 'Bổ ngữ số lần (动量补语) dùng để nói một hành động xảy ra bao nhiêu lần. “次” dùng chung cho số lần lặp lại của hành động (去一次, 看两次); “遍” nhấn mạnh làm từ đầu đến cuối (读一遍, 听三遍); “回” mang sắc thái khẩu ngữ, hay dùng ở miền Bắc Trung Quốc.',
+        descEn: 'Indicates how many times an action happens: 次 is general frequency, 遍 emphasizes from start to finish.',
+        tip: 'Mẹo phân biệt: 去中国一次 (đến Trung Quốc 1 lần — dùng 次), 把课文读两遍 (đọc bài khóa từ đầu đến cuối 2 lần — dùng 遍).',
+        examples: [
+          ['我想再去一次中国。', 'Wǒ xiǎng zài qù yí cì Zhōngguó.', 'Tôi muốn đi Trung Quốc thêm một lần nữa.'],
+          ['颐和园我已经去过两次了。', 'Yíhéyuán wǒ yǐjīng qùguo liǎng cì le.', 'Di Hòa Viên tôi đã từng đi hai lần rồi.'],
+          ['这个生词请你再写三遍。', 'Zhège shēngcí qǐng nǐ zài xiě sān biàn.', 'Từ mới này mời bạn viết lại từ đầu đến cuối ba lần.']
+        ],
+        drills: [
+          {
+            q: 'Chọn lượng từ đúng: “这个电影特别好看，我已经看了三______了。”',
+            opts: [
+              '次',
+              '本',
+              '位',
+              '口'
+            ],
+            ans: 0,
+            exp: 'Chỉ số lần xem phim dùng bổ ngữ số lần “次” (看了三次了).'
+          },
+          {
+            q: 'Khi muốn nhắc học sinh đọc lại toàn bộ bài khóa từ đầu đến cuối một lượt, giáo viên nói:',
+            opts: [
+              '请大家读一个课文。',
+              '请大家把课文读一遍。',
+              '请大家读一次天。',
+              '请大家把课文读一张。'
+            ],
+            ans: 1,
+            exp: '“遍” nhấn mạnh hoàn thành trọn vẹn một quá trình từ đầu đến cuối (读一遍).'
+          },
+          {
+            q: 'Phân biệt “再” và “又”: “明年我打算______去一次中国。”',
+            opts: [
+              '又',
+              '过',
+              '再',
+              '着'
+            ],
+            ans: 2,
+            exp: 'Hành động chưa xảy ra (dự định năm sau) dùng “再”; hành động đã lặp lại rồi mới dùng “又”.'
+          }
+        ]
+      },
+      {
+        title: '2. Bổ ngữ số lần (2): Vị trí tân ngữ đi kèm (动量补语与宾语)',
+        titleEn: '2. Verbal Measure Complements (2): Object Placement',
+        formula: 'V + 次 + Tân ngữ thường  |  V + Đại từ (他/她/它/这) + 次  |  V + Nơi chốn + 次 / V + 次 + Nơi chốn',
+        desc: 'Vị trí của tân ngữ phụ thuộc vào loại từ: (1) Nếu tân ngữ là danh từ sự vật thông thường, đặt SAU bổ ngữ số lần (看一次电影, 买一张机票). (2) Nếu tân ngữ là ĐẠI TỪ (我, 你, 他, 这), BẮT BUỘC đặt GIỮA động từ và bổ ngữ số lần (找过他两次). (3) Nếu tân ngữ là tên riêng / địa danh (中国, 北京), có thể đặt trước hoặc sau 次.',
+        descEn: 'Regular noun objects follow 次; pronoun objects MUST sit between the verb and 次; place/person names can sit either before or after.',
+        tip: '❌ Sai: 我找过两次他。 ✅ Đúng: 我找过他两次。(Gặp đại từ 我/你/他/她 thì NHÉT VÀO GIỮA!).',
+        examples: [
+          ['昨天我找过他两次，他都不在宿舍。', 'Zuótiān wǒ zhǎoguo tā liǎng cì, tā dōu bú zài sùshè.', 'Hôm qua tôi tìm anh ấy hai lần, anh ấy đều không ở ký túc xá.'],
+          ['我去过中国一次，还想再去一次。', 'Wǒ qùguo Zhōngguó yí cì, hái xiǎng zài qù yí cì.', 'Tôi từng đến Trung Quốc một lần, vẫn muốn đi thêm lần nữa.'],
+          ['来北京以后，我吃过三次烤鸭。', 'Lái Běijīng yǐhòu, wǒ chīguo sān cì kǎoyā.', 'Sau khi đến Bắc Kinh, tôi đã ăn vịt quay ba lần rồi.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu có vị trí tân ngữ đại từ ĐÚNG ngữ pháp:',
+            opts: [
+              '老师叫过两次我。',
+              '老师叫过我两次。',
+              '老师我叫过两次。',
+              '老师两次叫过我。'
+            ],
+            ans: 1,
+            exp: '“我” là đại từ nhân xưng nên bắt buộc đặt giữa động từ (叫过) và bổ ngữ số lần (两次): 叫过我两次.'
+          },
+          {
+            q: 'Chọn câu tự nhiên nhất để nói "Hôm nay tôi ăn 2 lần mì":',
+            opts: [
+              '今天我两次吃了面条。',
+              '今天我吃面条了两次。',
+              '今天我吃了两次面条。',
+              '今天面条两次我吃了。'
+            ],
+            ans: 2,
+            exp: '“面条” là danh từ thông thường nên đặt sau bổ ngữ số lần: 吃了两次面条.'
+          },
+          {
+            q: 'Cặp câu nào sau đây CẢ HAI đều đúng ngữ pháp?',
+            opts: [
+              '我找过两次他。 / 我找过他两次。',
+              '我吃过两次饭。 / 我吃过两饭次。',
+              '我去过一次中国。 / 我去过中国一次。',
+              '我买过两次票。 / 我买两票次过。'
+            ],
+            ans: 2,
+            exp: 'Với địa danh/tên riêng như “中国”, cả hai vị trí (去过一次中国 / 去过中国一次) đều đúng.'
+          }
+        ]
+      },
+      {
+        title: '3. Câu chữ “有” biểu thị đạt tới mức độ, số lượng (“有”字句 2)',
+        titleEn: '3. “有” Sentences Expressing Quantity, Age, or Duration',
+        formula: 'A + 有 + (Số lượng / Cụm chỉ mức độ)  |  A + 没有 + B + (这么/那么) + Adj',
+        desc: 'Ngoài nghĩa "có/sở hữu", động từ 有 còn dùng để biểu thị A đạt tới một số lượng, khoảng thời gian, tuổi tác hoặc chiều cao nào đó (Ví dụ: 我学习中文有两年了 — tôi học tiếng Trung được 2 năm rồi). Phủ định là 没有 (hoặc 没), biểu thị chưa đạt tới mức đó.',
+        descEn: 'Expresses reaching a certain duration, age, height, or degree; negated with 没有.',
+        tip: 'Mẹo nhớ: “学中文有两年了” = Thời gian học đã ĐẠT ĐẾN 2 năm. Khi so sánh không bằng dùng: A + 没有 + B + Adj (坐火车没有坐飞机快).',
+        examples: [
+          ['他来中国旅行有一个星期了。', 'Tā lái Zhōngguó lǚxíng yǒu yí ge xīngqī le.', 'Anh ấy sang Trung Quốc du lịch được một tuần rồi.'],
+          ['从河内飞北京只要三个多小时，没有那么远。', 'Cóng Hénèi fēi Běijīng zhǐ yào sān ge duō xiǎoshí, méiyǒu nàme yuǎn.', 'Từ Hà Nội bay đi Bắc Kinh chỉ mất hơn 3 tiếng, không xa đến thế đâu.'],
+          ['这个小女孩儿有六岁了，很聪明。', 'Zhège xiǎo nǚháir yǒu liù suì le, hěn cōngming.', 'Cô bé này đã 6 tuổi rồi, rất thông minh.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt đúng ý “Tôi đã học tiếng Trung được 1 năm rồi”:',
+            opts: [
+              '我学中文有一年了。',
+              '我学中文在一年了。',
+              '我有一年学了中文。',
+              '我学了中文没有一年。'
+            ],
+            ans: 0,
+            exp: 'Cấu trúc “V + O + 有 + Khoảng thời gian + 了” diễn tả thời gian đã đạt tới mức nhất định.'
+          },
+          {
+            q: 'Dạng phủ định của “去机场有那么远” là:',
+            opts: [
+              '去机场不有那么远。',
+              '去机场没有那么远。',
+              '去机场不没那么远。',
+              '去机场没那么有远。'
+            ],
+            ans: 1,
+            exp: 'Phủ định của “有” luôn là “没有” (TUYỆT ĐỐI KHÔNG nói 不有!).'
+          },
+          {
+            q: 'Hoàn thành câu: “我们高中毕业______五年了，真想见见老同学。”',
+            opts: [
+              '是',
+              '在',
+              '不',
+              '有'
+            ],
+            ans: 3,
+            exp: '“毕业有五年了” biểu thị khoảng thời gian từ lúc tốt nghiệp đến nay đã đạt 5 năm.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['中国的风景太美了，有机会我想再去一次！', 'Zhōngguó de fēngjǐng tài měi le, yǒu jīhuì wǒ xiǎng zài qù yí cì!', 'Phong cảnh Trung Quốc đẹp quá, có cơ hội tôi muốn đi thêm lần nữa!', 'The scenery in China is gorgeous; I want to visit once more when I get the chance!', 'Tâm sự sau chuyến du lịch', ['中国', '风景', '想', '再', '一次'], '动量补语 (1)'],
+      ['买机票的时候记得认真填写自己的姓名和护照号码。', 'Mǎi jīpiào de shíhou jìde rènzhēn tiánxiě zìjǐ de xìngmíng hé hùzhào hàomǎ.', 'Khi mua vé máy bay nhớ điền cẩn thận họ tên và số hộ chiếu của mình.', 'Remember to fill in your name and passport number carefully when buying flight tickets.', 'Nhắc bạn khi đặt vé máy bay', ['机票', '姓名', '护照'], '生活高频表达'],
+      ['从河内飞北京只要三个多小时，没有大家想的那么远。', 'Cóng Hénèi fēi Běijīng zhǐ yào sān ge duō xiǎoshí, méiyǒu dàjiā xiǎng de nàme yuǎn.', 'Từ Hà Nội bay đi Bắc Kinh chỉ mất hơn 3 tiếng, không xa như mọi người nghĩ đâu.', 'Flying from Hanoi to Beijing takes just over three hours, not as far as people think.', 'Chia sẻ kinh nghiệm du lịch Bắc Kinh', ['飞', '没有'], '“有”字句 (2)'],
+      ['我高中的时候就出国旅行过一次，那是非常难忘的经历。', 'Wǒ gāozhōng de shíhou jiù chūguó lǚxíngguo yí cì, nà shì fēicháng nánwàng de jīnglì.', 'Hồi cấp 3 tôi đã từng đi du lịch nước ngoài một lần, đó là trải nghiệm vô cùng khó quên.', 'I traveled abroad once in high school, and it was an unforgettable experience.', 'Kể kỷ niệm với bạn cùng lớp', ['高中', '出国', '旅行', '一次', '经历'], '动量补语 + 过'],
+      ['出门去机场前，最好提前查一下路况，怕堵车。', 'Chūmén qù jīchǎng qián, zuìhǎo tíqián chá yíxià lùkuàng, pà dǔchē.', 'Trước khi ra khỏi nhà đi sân bay, tốt nhất kiểm tra trước tình hình giao thông kẻo tắc đường.', 'Before heading to the airport, it\'s best to check traffic conditions in case of a jam.', 'Nhắn nhau trên WeChat sáng ra sân bay', ['出门', '机场', '提前', '路', '堵车'], '机场出行表达'],
+      ['颐和园非常值得去打卡，不过门票最好提前在网上订。', 'Yíhéyuán fēicháng zhídé qù dǎkǎ, búguò ménpiào zuìhǎo tíqián zài wǎngshang dìng.', 'Di Hòa Viên vô cùng đáng đi check-in, nhưng vé vào cửa tốt nhất nên đặt trước trên mạng.', 'The Summer Palace is well worth checking out, though tickets are best booked online in advance.', 'Viết review du lịch trên Xiaohongshu', ['颐和园', '值得', '打卡', '门票', '提前'], '实用旅游攻略'],
+      ['他来中国工作有三年了，去过好多地方旅行。', 'Tā lái Zhōngguó gōngzuò yǒu sān nián le, qùguo hǎo duō dìfang lǚxíng.', 'Anh ấy sang Trung Quốc làm việc được ba năm rồi, đã đi du lịch rất nhiều nơi.', 'He has been working in China for three years and has traveled to many places.', 'Giới thiệu về một người bạn', ['中国', '地方', '旅行'], '“有”字句 (2)'],
+      ['我已经找过他两次了，他可能是去机场拿行李了。', 'Wǒ yǐjīng zhǎoguo tā liǎng cì le, tā kěnéng shì qù jīchǎng ná xíngli le.', 'Tôi đã tìm anh ấy hai lần rồi, có lẽ anh ấy ra sân bay lấy hành lý rồi.', 'I have already looked for him twice; he probably went to the airport to pick up luggage.', 'Báo cho đồng nghiệp hoặc bạn bè', ['次', '机场', '行李'], '动量补语与代词宾语']
+    ],
+    dialogue: {
+      scene: 'Hai bạn trò chuyện về chuyến du lịch Trung Quốc và kế hoạch quay lại',
+      lines: [
+        { spk: 'A', name: '安妮', zh: '杨同乐，你去过中国吗？', py: 'Yáng Tónglè, nǐ qùguo Zhōngguó ma?', vi: 'Dương Đồng Lạc, cậu từng đi Trung Quốc chưa?' },
+        { spk: 'B', name: '杨同乐', zh: '去过！我高中的时候去过一次北京，参观了颐和园和长城。', py: 'Qùguo! Wǒ gāozhōng de shíhou qùguo yí cì Běijīng, cānguān le Yíhéyuán hé Chángchéng.', vi: 'Đi rồi! Hồi cấp 3 tớ từng đi Bắc Kinh một lần, tham quan Di Hòa Viên và Trường Thành.' },
+        { spk: 'A', name: '安妮', zh: '哇，太羡慕了！你觉得那儿的风景怎么样？', py: 'Wa, tài xiànmù le! Nǐ juéde nàr de fēngjǐng zěnmeyàng?', vi: 'Oa, ngưỡng mộ quá đi! Cậu thấy phong cảnh ở đó thế nào?' },
+        { spk: 'B', name: '杨同乐', zh: '风景美极了，那是一次特别难忘的经历！我想今年暑假再去一次中国。', py: 'Fēngjǐng měi jíle, nà shì yí cì tèbié nánwàng de jīnglì! Wǒ xiǎng jīnnián shǔjià zài qù yí cì Zhōngguó.', vi: 'Phong cảnh đẹp vô cùng, đó là một trải nghiệm đặc biệt khó quên! Tớ muốn hè năm nay lại đi Trung Quốc thêm một lần nữa.' },
+        { spk: 'A', name: '安妮', zh: '太好了！如果确定了时间，我们一起提前订机票吧！', py: 'Tài hǎo le! Rúguǒ quèdìng le shíjiān, wǒmen yìqǐ tíqián dìng jīpiào ba!', vi: 'Tuyệt quá! Nếu chốt được thời gian, chúng mình cùng nhau đặt vé máy bay trước nhé!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn tả đúng ý “Năm sau tôi muốn đến Trung Quốc thêm một lần nữa”:',
+        opts: [
+          '明年我想再去一次中国。',
+          '明年我想又去一次中国。',
+          '明年我想去过一次中国。',
+          '明年我想中国一次再去。'
+        ],
+        ans: 0,
+        exp: 'Hành động chưa xảy ra (kế hoạch tương lai) dùng “再”: 我想再去一次中国.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Khi tân ngữ là đại từ “他”, câu nào đặt bổ ngữ số lần ĐÚNG ngữ pháp?',
+        opts: [
+          '今天早上我找过两次他。',
+          '今天早上我找过他两次。',
+          '今天早上他找过两次我。',
+          '今天早上我两次找他过。'
+        ],
+        ans: 1,
+        exp: 'Đại từ nhân xưng (他) bắt buộc đặt giữa động từ (找过) và bổ ngữ số lần (两次).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Bạn chuẩn bị đi sân bay bằng taxi lúc giờ cao điểm, tài xế nên nhắc thế nào?',
+        opts: [
+          '门票在网上买。',
+          '你的姓名很长。',
+          '这个时间路上容易堵车，最好提前出门。',
+          '鸟在树上唱歌。'
+        ],
+        ans: 2,
+        exp: '“路上容易堵车，最好提前出门” (trên đường dễ kẹt xe, tốt nhất ra khỏi nhà sớm) là câu nói cực thực tế khi đi sân bay.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “安妮去年去过一次中国，北京的颐和园和长城给她留下了很深的印象。她说：‘这次旅行是我高中以来最棒的经历，以后我一定要再去一次！’” — Anni cảm thấy thế nào về chuyến đi?',
+        opts: [
+          'Rất mệt và không muốn đi nữa',
+          'Bình thường vì không thích leo Trường Thành',
+          'Bị lạc đường nên không vui',
+          'Ấn tượng sâu sắc và muốn quay lại thêm lần nữa'
+        ],
+        ans: 3,
+        exp: 'Đoạn văn nêu rõ “最棒的经历，以后我一定要再去一次！” (trải nghiệm tuyệt vời nhất, sau này nhất định muốn đi lại một lần nữa).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “机票” và “门票”: “去北京旅游，我们要先订好往返______，再预约颐和园的______。”',
+        opts: [
+          '机票 …… 门票',
+          '门票 …… 机票',
+          '行李 …… 护照',
+          '姓名 …… 经历'
+        ],
+        ans: 0,
+        exp: 'Đi máy bay khứ hồi cần đặt “机票” (vé máy bay); vào tham quan Di Hòa Viên cần đặt “门票” (vé vào cửa).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi bạn trẻ Trung Quốc nói “我们周末去颐和园打卡吧！”, “打卡” ở đây có nghĩa gì?',
+        opts: [
+          'Đi làm đúng giờ',
+          'Đến tham quan và chụp ảnh check-in địa điểm nổi tiếng',
+          'Đi mua hành lý mới',
+          'Ra sân bay đón bạn'
+        ],
+        ans: 1,
+        exp: 'Trong ngữ cảnh du lịch, “打卡” nghĩa là check-in chụp ảnh tại địa điểm nổi tiếng.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu chữ “有” biểu thị thời gian: “他住在北京______两年多了，很熟悉那里的路。”',
+        opts: [
+          '不',
+          '没',
+          '有',
+          '在'
+        ],
+        ans: 2,
+        exp: '“住在北京有两年多了” diễn đạt khoảng thời gian sống ở Bắc Kinh đã đạt tới hơn 2 năm.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “次” và “遍”: “这个汉字你写错了，请从头到尾再写两______。”',
+        opts: [
+          '本',
+          '位',
+          '口',
+          '遍'
+        ],
+        ans: 3,
+        exp: 'Nhấn mạnh làm trọn vẹn từ đầu đến cuối (从头到尾) dùng “遍”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Nhân viên quầy làm thủ tục sân bay nói: “您好，请出示一下您的______和机票。” — Bạn nên đưa giấy tờ gì?',
+        opts: [
+          '护照',
+          '门票',
+          '菜单',
+          '礼物'
+        ],
+        ans: 0,
+        exp: 'Khi bay quốc tế (出国), cần xuất trình hộ chiếu (护照) và vé máy bay (机票).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc ghi chú du lịch: “下个月自由行去上海，机票已经订好了。记住：提前两个小时到机场，出发前再检查一遍行李！” — Kiểu du lịch được chọn là gì?',
+        opts: [
+          'Đi theo tour đoàn',
+          'Du lịch tự túc',
+          'Đi công tác với công ty',
+          'Đi bằng tàu hỏa cao tốc'
+        ],
+        ans: 1,
+        exp: '“自由行” (zìyóuxíng) có nghĩa là du lịch tự túc.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Muốn khen một điểm du lịch “vô cùng đáng để đi xem một lần”, câu nói tự nhiên nhất là:',
+        opts: [
+          '那里有很多鸟。',
+          '那儿没有那么远。',
+          '那个地方的风景非常值得去看一看！',
+          '我们去机场拿行李吧。'
+        ],
+        ans: 2,
+        exp: 'Cấu trúc “值得 + V” (đáng để làm gì) là cách khen địa điểm du lịch rất tự nhiên và nâng cao.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu phủ định ĐÚNG của “去那里旅行有那么贵”:',
+        opts: [
+          '去那里旅行不有那么贵。',
+          '去那里旅行没那么有贵。',
+          '去那里旅行不那么有贵。',
+          '去那里旅行没有那么贵。'
+        ],
+        ans: 3,
+        exp: 'Phủ định của “有” luôn là “没有”: 去那里旅行没有那么贵.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ nào chỉ “những trải nghiệm đáng nhớ” trong câu: “这次出国旅行是我最难忘的______”?',
+        opts: [
+          '经历',
+          '姓名',
+          '机场',
+          '高中'
+        ],
+        ans: 0,
+        exp: '“难忘的经历” = trải nghiệm khó quên.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trước khi đi du lịch, bạn lên mạng đọc bài review chia sẻ lịch trình ăn chơi. Tiếng Trung gọi những bài này là gì?',
+        opts: [
+          '菜单',
+          '攻略',
+          '作业',
+          '航班'
+        ],
+        ans: 1,
+        exp: '“旅游攻略” (lǚyóu gōnglüè) là cẩm nang / bài review lịch trình du lịch.'
+      }
+    ]
   }
 ];

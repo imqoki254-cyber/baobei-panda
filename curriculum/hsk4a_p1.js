@@ -1673,5 +1673,432 @@ window.BAOBEI_SHARDS['hsk4a_p1'] = [
         exp: 'Các trạm “共享充电宝” (sạc dự phòng chia sẻ) đặt ở hầu khắp nhà hàng, trung tâm thương mại, cửa ga tàu tại Trung Quốc; quét mã mượn sạc xong có thể trả ở bất kỳ trạm nào khác.'
       }
     ]
+  },
+  {
+    id: 5,
+    level: 'hsk4',
+    titleZh: '“不怕辣”和“怕不辣”',
+    titleVi: 'Không sợ cay và sợ không cay',
+    titleEn: '"Not afraid of spice" vs "Afraid of no spice"',
+    pages: '047–058',
+    topic: 'Thói quen ăn uống, món ăn Trung Quốc và phép tắc bàn tiệc',
+    objectives: [
+      'Trao đổi về thói quen ăn uống và các buổi tụ họp',
+      'Diễn đạt sở thích ăn uống và trải nghiệm dùng bữa',
+      'Tìm hiểu văn hóa ẩm thực và cách sắp xếp chỗ ngồi trong tiệc'
+    ],
+    words: [
+      ['中餐', 'zhōngcān', 'n.', 'Món ăn Trung Quốc; bữa trưa kiểu Trung', 'Chinese food', '很多留学生都越来越喜欢吃中餐。', 'Hěn duō liúxuéshēng dōu yuè lái yuè xǐhuan chī zhōngcān.', 'Rất nhiều du học sinh ngày càng thích ăn món Trung Quốc.'],
+      ['辣', 'là', 'adj.', 'Cay', 'spicy, hot', '四川菜通常比较辣，你敢吃吗？', 'Sìchuān cài tōngcháng bǐjiào là, nǐ gǎn chī ma?', 'Món Tứ Xuyên thường khá cay, bạn có dám ăn không?'],
+      ['酸', 'suān', 'adj.', 'Chua', 'sour', '这碗酸汤米线酸酸辣辣的，真开胃。', 'Zhè wǎn suāntāng mǐxiàn suānsuān làlà de, zhēn kāiwèi.', 'Bát bún canh chua này chua chua cay cay, thật kích thích vị giác.'],
+      ['甜', 'tián', 'adj.', 'Ngọt', 'sweet', '糖醋排骨有一点儿甜，孩子们很喜欢。', 'Tángcù páigǔ yǒu yìdiǎnr tián, háizimen hěn xǐhuan.', 'Sườn xào chua ngọt hơi ngọt một chút, trẻ con rất thích.'],
+      ['咸', 'xián', 'adj.', 'Mặn', 'salty', '今天厨师放盐放多了，菜太咸了。', 'Jīntiān chúshī fàng yán fàng duō le, cài tài xián le.', 'Hôm nay đầu bếp cho nhiều muối quá, món ăn mặn quá rồi.'],
+      ['汤', 'tāng', 'n.', 'Canh, súp', 'soup', '吃饭之前先喝一碗热汤，对肚子好。', 'Chīfàn zhīqián xiān hē yì wǎn rètāng, duì dùzi hǎo.', 'Trước khi ăn cơm uống trước một bát canh nóng, tốt cho dạ dày.'],
+      ['油', 'yóu', 'n.', 'Dầu, mỡ', 'oil, grease', '这道菜的油太多了，吃起来有点儿腻。', 'Zhè dào cài de yóu tài duō le, chī qǐlái yǒudiǎnr nì.', 'Món này nhiều dầu quá, ăn vào hơi ngấy.'],
+      ['口味', 'kǒuwèi', 'n.', 'Khẩu vị', 'taste, flavor preference', '每个地区的饮食口味都不太相同。', 'Měi gè dìqū de yǐnshí kǒuwèi dōu bú tài xiāngtóng.', 'Khẩu vị ăn uống của mỗi vùng miền đều không giống nhau lắm.'],
+      ['菜单', 'càidān', 'n.', 'Thực đơn, menu', 'menu', '服务员，麻烦把菜单给我看一下。', 'Fúwùyuán, máfan bǎ càidān gěi wǒ kàn yíxià.', 'Phục vụ ơi, phiền đưa thực đơn cho tôi xem một chút.'],
+      ['凉', 'liáng', 'adj.', 'Nguội, lạnh, mát', 'cool, cold', '菜快凉了，大家趁热赶紧吃吧。', 'Cài kuài liáng le, dàjiā chèn rè gǎnjǐn chī ba.', 'Món ăn sắp nguội rồi, mọi người tranh thủ lúc còn nóng ăn nhanh đi.'],
+      ['熟', 'shú', 'adj.', 'Chín (đồ ăn); quen thuộc', 'cooked; familiar', '羊肉还没完全熟呢，再煮两分钟吧。', 'Yángròu hái méi wánquán shú ne, zài zhǔ liǎng fēnzhōng ba.', 'Thịt dê vẫn chưa chín hẳn đâu, nấu thêm hai phút nữa nhé.'],
+      ['顿', 'dùn', 'm.', 'Bữa (lượng từ cho bữa ăn)', 'meal (measure word)', '我们好久没见面了，晚上一起吃顿饭吧。', 'Wǒmen hǎojiǔ méi jiànmiàn le, wǎnshang yìqǐ chī dùn fàn ba.', 'Lâu rồi chúng ta chưa gặp nhau, tối nay cùng ăn một bữa nhé.'],
+      ['道', 'dào', 'm.', 'Món (lượng từ cho món ăn)', 'dish, course (measure word)', '他最拿手的一道菜就是红烧羊肉。', 'Tā zuì náshǒu de yí dào cài jiùshì hóngshāo yángròu.', 'Món sở trường nhất của anh ấy chính là thịt dê kho tương.'],
+      ['午餐', 'wǔcān', 'n.', 'Bữa trưa', 'lunch', '我今天中午开会，随便吃点儿午餐就行。', 'Wǒ jīntiān zhōngwǔ kāihuì, suíbiàn chī diǎnr wǔcān jiù xíng.', 'Trưa nay tôi họp, ăn tạm chút bữa trưa là được.'],
+      ['肚子', 'dùzi', 'n.', 'Bụng', 'stomach, belly', '早上没来得及吃饭，现在肚子饿得咕咕叫。', 'Zǎoshang méi láidejí chīfàn, xiànzài dùzi è de gūgū jiào.', 'Sáng nay không kịp ăn cơm, giờ bụng đói kêu ùng ục rồi.'],
+      ['至少', 'zhìshǎo', 'adv.', 'Ít nhất', 'at least', '学一门外语至少需要坚持一两年。', 'Xué yì mén wàiyǔ zhìshǎo xūyào jiānchí yìliǎng nián.', 'Học một ngoại ngữ ít nhất cần kiên trì một hai năm.'],
+      ['够', 'gòu', 'v./adv.', 'Đủ; khá, rất', 'enough; quite', '四个人点五个菜已经够吃了，别点多了。', 'Sì gè rén diǎn wǔ gè cài yǐjīng gòu chī le, bié diǎn duō le.', 'Bốn người gọi năm món đã đủ ăn rồi, đừng gọi nhiều quá.'],
+      ['不够', 'búgòu', 'adj./v.', 'Không đủ, chưa đủ', 'not enough', '桌子上的米饭好像不够，再盛两碗吧。', 'Zhuōzi shang de mǐfàn hǎoxiàng búgòu, zài shèng liǎng wǎn ba.', 'Cơm trên bàn hình như không đủ, xới thêm hai bát nữa nhé.'],
+      ['各', 'gè', 'pron.', 'Mỗi, các', 'each, every', '中国各地的美食都有自己的特色。', 'Zhōngguó gè dì de měishí dōu yǒu zìjǐ de tèsè.', 'Ẩm thực mỗi địa phương của Trung Quốc đều có nét đặc sắc riêng.'],
+      ['等', 'děng', 'part./prep.', 'Vân vân (liệt kê); đợi, chờ', 'and so on, etc.; to wait', '中国有很多传统小吃，如饺子、包子、面条等。', 'Zhōngguó yǒu hěn duō chuántǒng xiǎochī, rú jiǎozi, bāozi, miàntiáo děng.', 'Trung Quốc có rất nhiều món ăn vặt truyền thống như sủi cảo, bánh bao, mì sợi, v.v.'],
+      ['敢', 'gǎn', 'v.', 'Dám', 'dare to', '第一次吃辣子鸡时，我有点儿不敢下筷子。', 'Dì-yī cì chī làzǐjī shí, wǒ yǒudiǎnr bù gǎn xià kuàizi.', 'Lần đầu ăn gà xào ớt, tôi hơi không dám gắp đũa.'],
+      ['付', 'fù', 'v.', 'Trả (tiền), thanh toán', 'to pay', '今天的晚饭我们各付各的，谁也别客气。', 'Jīntiān de wǎnfàn wǒmen gè fù gè de, shéi yě bié kèqi.', 'Bữa tối hôm nay chúng ta ai nấy tự trả phần mình, đừng ai khách sáo nhé.'],
+      ['倒', 'dào', 'v.', 'Rót, đổ', 'to pour', '来，我给你倒一杯热茶暖暖胃。', 'Lái, wǒ gěi nǐ dào yì bēi rèchá nuǎnnuǎn wèi.', 'Nào, tôi rót cho bạn một cốc trà nóng làm ấm bụng.'],
+      ['聚', 'jù', 'v.', 'Tụ họp, sum vầy', 'to gather, get together', '春节时全家人都会聚在一起吃年夜饭。', 'Chūnjié shí quánjiārén dōu huì jù zài yìqǐ chī niányèfàn.', 'Dịp Tết cả gia đình đều sẽ tụ họp lại ăn bữa cơm tất niên.'],
+      ['聚餐', 'jùcān', 'v./n.', 'Tụ tập ăn uống, liên hoan', 'dine together, group meal', '周五晚上部门要组织聚餐，你去不去？', 'Zhōuwǔ wǎnshang bùmén yào zǔzhī jùcān, nǐ qù bu qù?', 'Tối thứ Sáu phòng ban tổ chức liên hoan ăn uống, bạn có đi không?'],
+      ['座位', 'zuòwèi', 'n.', 'Chỗ ngồi', 'seat', '正式宴会的座位安排很有讲究。', 'Zhèngshì yànhuì de zuòwèi ānpái hěn yǒu jiǎngjiu.', 'Việc sắp xếp chỗ ngồi trong bữa tiệc trang trọng rất có quy tắc.'],
+      ['正式', 'zhèngshì', 'adj.', 'Trang trọng, chính thức', 'formal, official', '这是一次比较正式的商务聚餐。', 'Zhè shì yí cì bǐjiào zhèngshì de shāngwù jùcān.', 'Đây là một bữa tiệc ăn uống công việc khá trang trọng.'],
+      ['普通', 'pǔtōng', 'adj.', 'Bình thường, phổ thông', 'ordinary, casual', '朋友间的普通聚餐不用太拘束。', 'Péngyou jiān de pǔtōng jùcān búyòng tài jūshù.', 'Buổi ăn uống bình thường giữa bạn bè không cần quá câu nệ.'],
+      ['安排', 'ānpái', 'v./n.', 'Sắp xếp, bố trí', 'to arrange, arrangement', '班长已经提前安排好了聚餐的餐厅。', 'Bānzhǎng yǐjīng tíqián ānpái hǎo le jùcān de cāntīng.', 'Lớp trưởng đã sắp xếp trước nhà hàng cho buổi liên hoan rồi.'],
+      ['按照', 'ànzhào', 'prep.', 'Theo, dựa theo', 'according to', '在中国，正式场合通常按照年龄或职位排座位。', 'Zài Zhōngguó, zhèngshì chǎnghé tōngcháng ànzhào niánlíng huò zhíwèi pái zuòwèi.', 'Ở Trung Quốc, trong dịp trang trọng thường xếp chỗ ngồi theo tuổi tác hoặc chức vụ.'],
+      ['顺序', 'shùnxù', 'n.', 'Thứ tự, trình tự', 'order, sequence', '请大家按照顺序排队点餐。', 'Qǐng dàjiā ànzhào shùnxù páiduì diǎncān.', 'Mọi người vui lòng xếp hàng gọi món theo thứ tự nhé.'],
+      ['年龄', 'niánlíng', 'n.', 'Tuổi tác', 'age', '饭桌上通常让年龄大的长辈先动筷子。', 'Fànzhuō shang tōngcháng ràng niánlíng dà de zhǎngbèi xiān dòng kuàizi.', 'Trên bàn ăn thường nhường người lớn tuổi cầm đũa trước.'],
+      ['重视', 'zhòngshì', 'v.', 'Coi trọng, chú trọng', 'to value, attach importance to', '中国人非常重视家庭聚餐和餐桌礼仪。', 'Zhōngguórén fēicháng zhòngshì jiātíng jùcān hé cānzhuō lǐyí.', 'Người Trung Quốc rất coi trọng bữa cơm gia đình và phép tắc bàn ăn.'],
+      ['尊重', 'zūnzhòng', 'v.', 'Tôn trọng', 'to respect', '了解并尊重不同地方的饮食习惯很重要。', 'Liǎojiě bìng zūnzhòng bùtóng dìfang de yǐnshí xíguàn hěn zhòngyào.', 'Tìm hiểu và tôn trọng thói quen ăn uống của các vùng khác nhau rất quan trọng.'],
+      ['专门', 'zhuānmén', 'adv.', 'Chuyên môn, đặc biệt (để)', 'specially, specifically', '他专门从四川买了几瓶正宗的辣椒油。', 'Tā zhuānmén cóng Sìchuān mǎi le jǐ píng zhèngzōng de làjiāoyóu.', 'Anh ấy đặc biệt mua từ Tứ Xuyên mấy chai dầu ớt chính hiệu.'],
+      ['相同', 'xiāngtóng', 'adj.', 'Giống nhau', 'same, identical', '我们俩对美食的看法几乎完全相同。', 'Wǒmen liǎ duì měishí de kànfǎ jīhū wánquán xiāngtóng.', 'Quan điểm về ẩm thực của hai chúng tôi gần như hoàn toàn giống nhau.'],
+      ['达到', 'dádào', 'v.', 'Đạt tới, đạt được', 'to reach, achieve', '这家餐厅的服务水平达到了五星级标准。', 'Zhè jiā cāntīng de fúwù shuǐpíng dádào le wǔxīngjí biāozhǔn.', 'Chất lượng phục vụ của nhà hàng này đã đạt tiêu chuẩn năm sao.'],
+      ['面对', 'miànduì', 'v.', 'Đối mặt', 'to face', '主宾的座位一般面对着包间的门口。', 'Zhǔbīn de zuòwèi yìbān miànduìzhe bāojiān de ménkǒu.', 'Chỗ ngồi của khách chính thường đối diện với cửa phòng riêng.']
+    ],
+    levelUpWords: [
+      ['AA制', 'AA zhì', 'n.', 'Chia đều tiền (campuchia)', 'going Dutch, split the bill', '同事们平时吃午饭，大家习惯AA制。', 'Tóngshìmen píngshí chī wǔfàn, dàjiā xíguàn AA zhì.', 'Đồng nghiệp bình thường ăn trưa cùng nhau đều quen chia đều tiền.', 'Cụm từ siêu phổ biến tại Trung Quốc khi đi ăn nhóm. Ngoài ra còn có cách nói “各付各的” (ai gọi gì tự trả nấy).'],
+      ['微辣', 'wēilà', 'adj.', 'Cay nhẹ', 'mildly spicy', '我不太能吃辣，火锅锅底只要微辣就行。', 'Wǒ bú tài néng chī là, huǒguō guōdǐ zhǐ yào wēilà jiù xíng.', 'Tôi không ăn cay giỏi lắm, nước lẩu chỉ cần cay nhẹ là được.', 'Khi gọi lẩu hay món Tứ Xuyên ở Trung Quốc, bạn có thể chọn mức: 免辣/不辣 (không cay), 微辣 (cay nhẹ), 中辣 (cay vừa), 特辣 (siêu cay).'],
+      ['重口味', 'zhòngkǒuwèi', 'n./adj.', 'Khẩu vị đậm (cay, mặn, nhiều gia vị)', 'strong/heavy flavor', '我爸爸是湖南人，平时吃饭比较重口味。', 'Wǒ bàba shì Húnánrén, píngshí chīfàn bǐjiào zhòngkǒuwèi.', 'Bố tôi là người Hồ Nam, bình thường ăn uống khẩu vị khá đậm.', 'Dùng mô tả người thích ăn đậm vị (cay, mặn, nhiều dầu/tỏi), trái nghĩa với “清淡”.'],
+      ['清淡', 'qīngdàn', 'adj.', 'Thanh đạm, nhẹ vị', 'light (in flavor/oil)', '最近嗓子不太舒服，还是吃清淡一点儿吧。', 'Zuìjìn sǎngzi bú tài shūfu, háishi chī qīngdàn yìdiǎnr ba.', 'Dạo này cổ họng hơi khó chịu, vẫn nên ăn thanh đạm một chút thôi.', 'Rất hay dùng khi dặn đầu bếp “少油少盐，清淡一点儿” (ít dầu ít muối, nhạt một chút).'],
+      ['公筷', 'gōngkuài', 'n.', 'Đũa chung (dùng để gắp thức ăn)', 'serving chopsticks', '大家聚餐时最好使用公筷，这样更卫生。', 'Dàjiā jùcān shí zuìhǎo shǐyòng gōngkuài, zhèyàng gèng wèishēng.', 'Mọi người khi ăn uống chung tốt nhất nên dùng đũa chung, như vậy vệ sinh hơn.', 'Từ vựng phép tắc bàn ăn hiện đại ở Trung Quốc, thường đi kèm với “公勺” (muỗng chung).'],
+      ['敬酒', 'jìngjiǔ', 'v.', 'Mời rượu, chúc rượu', 'to toast, propose a toast', '晚辈给长辈敬酒时，酒杯要放得低一点儿。', 'Wǎnbèi gěi zhǎngbèi jìngjiǔ shí, jiǔbēi yào fàng de dī yìdiǎnr.', 'Người nhỏ tuổi khi chúc rượu người lớn tuổi, ly rượu phải để thấp hơn một chút.', 'Chi tiết văn hóa rất tinh tế: khi cụng ly “碰杯” (pèngbēi), người nhỏ hơn/cấp dưới đặt miệng ly thấp hơn để thể hiện sự tôn trọng.'],
+      ['主宾', 'zhǔbīn', 'n.', 'Khách chính, khách quý', 'guest of honor', '今天的聚餐专门为您设宴，您就是主宾。', 'Jīntiān de jùcān zhuānmén wèi nín shèyàn, nín jiùshì zhǔbīn.', 'Bữa tiệc hôm nay đặc biệt mở ra vì ngài, ngài chính là khách chính.', 'Trong tiệc bàn tròn Trung Quốc, vị trí đối diện cửa ra vào là của chủ tiệc (主陪), bên tay phải chủ tiệc là chỗ của khách chính (主宾).'],
+      ['光盘', 'guāngpán', 'v./adj.', 'Ăn sạch đĩa (không lãng phí)', 'clean one\'s plate', '这几道菜太香了，我们全都吃光盘了！', 'Zhè jǐ dào cài tài xiāng le, wǒmen quándōu chī guāngpán le!', 'Mấy món này thơm ngon quá, chúng tôi ăn sạch hết cả đĩa rồi!', 'Bắt nguồn từ chiến dịch “光盘行动” (Phong trào đĩa sạch) chống lãng phí thực phẩm rất nổi tiếng ở Trung Quốc.'],
+      ['打包', 'dǎbāo', 'v.', 'Gói đồ ăn thừa mang về', 'to take away / pack leftovers', '还剩这么多没吃完，服务员，麻烦帮我打包。', 'Hái shèng zhème duō méi chīwán, fúwùyuán, máfan bāng wǒ dǎbāo.', 'Vẫn còn thừa nhiều chưa ăn hết thế này, phục vụ ơi, phiền gói mang về giúp tôi.', 'Câu cửa miệng ở quán ăn Trung Quốc; đừng ngại “打包”, đó là hành động tiết kiệm được rất ủng hộ.']
+    ],
+    grammar: [
+      {
+        title: '1. Phó từ phạm vi “至少” (zhìshǎo)',
+        titleEn: '1. Scope adverb “至少” (at least)',
+        formula: '至少 + Số lượng / Cụm động từ / Mệnh đề',
+        desc: '“至少” là phó từ biểu thị mức tối thiểu hoặc giới hạn thấp nhất về số lượng, thời gian, mức độ hoặc điều kiện. Nó thường dùng để đưa ra một ước lượng chắc chắn hoặc một lời khuyên thực tế (trong khi phía đối lập thường là “至多/最多” — nhiều nhất).',
+        descEn: '“至少” is an adverb indicating a minimum amount, degree, or condition ("at least"), often contrasting with “最多” ("at most").',
+        tip: '❌ Sai: 他有十个至少朋友。\n✅ Đúng: 他至少有十个朋友。 (“至少” luôn đứng trước động từ hoặc trước cụm số lượng cần giới hạn tối thiểu, không chèn vào giữa số lượng và danh từ!)',
+        examples: [
+          ['我们六个人聚餐，至少得点七八道菜。', 'Wǒmen liù gè rén jùcān, zhìshǎo děi diǎn qī bā dào cài.', 'Sáu người chúng ta ăn uống chung, ít nhất phải gọi bảy tám món.'],
+          ['从这里坐地铁去那家老字号餐厅至少要四十分钟。', 'Cóng zhèlǐ zuò dìtiě qù nà jiā lǎozìhào cāntīng zhìshǎo yào sìshí fēnzhōng.', 'Từ đây đi tàu điện ngầm đến quán ăn lâu đời đó ít nhất mất bốn mươi phút.'],
+          ['即使你不喜欢辣，也至少尝一口吧。', 'Jíshǐ nǐ bù xǐhuan là, yě zhìshǎo cháng yì kǒu ba.', 'Cho dù bạn không thích cay, ít nhất cũng nếm thử một miếng đi.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu đúng ngữ pháp với phó từ “至少”:',
+            opts: [
+              '这道汤需要煮三十分钟至少。',
+              '这道汤需要至少煮的三十分钟。',
+              '这道汤至少需要煮三十分钟。',
+              '至少这道汤的三十分钟煮需要。'
+            ],
+            ans: 2,
+            exp: '“至少” đứng ngay trước động từ/cụm động từ (“需要煮三十分钟”) để nhấn mạnh mức tối thiểu về thời gian.'
+          },
+          {
+            q: 'Hoàn thành câu: 今天的聚餐是正式场合，大家______得穿得整齐一些。',
+            opts: ['最多', '从来', '已经', '至少'],
+            ans: 3,
+            exp: 'Ngữ cảnh nêu yêu cầu tối thiểu cho buổi tiệc trang trọng → dùng “至少” (ít nhất cũng phải ăn mặc chỉnh tề một chút).'
+          },
+          {
+            q: 'Từ nào có nghĩa TRÁI NGƯỢC trực tiếp với “至少”?',
+            opts: ['最多', '不少', '差不多', '越来越'],
+            ans: 0,
+            exp: '“至少” là ít nhất (giới hạn dưới), trái nghĩa trực tiếp với “最多” (hoặc “至多”) là nhiều nhất (giới hạn trên).'
+          }
+        ]
+      },
+      {
+        title: '2. Phó từ / động từ “够” (gòu)',
+        titleEn: '2. Verb / adverb “够” (enough / quite)',
+        formula: 'V + 够 / 够 + V (hoặc Adj) + 的 / 够 + (Số lượng) + N',
+        desc: '“够” vừa làm động từ (đạt đến mức đủ số lượng/mức độ: “钱够了”, “够吃”), vừa làm phó từ mức độ trước tính từ/động từ tâm lý trong khẩu ngữ mang nghĩa “khá là, thật là, đủ... rồi” (thường đi với “的” ở cuối câu: “今天够冷的”, “这道菜够辣的”).',
+        descEn: '“够” functions as a verb meaning "to be enough" and as a colloquial degree adverb meaning "quite / really" before adjectives (often paired with “的”).',
+        tip: '❌ Sai: 这些菜够我们吃了不？\n✅ Đúng: 这些菜够我们吃了吗？ / 够不够吃？ (Khi dùng dạng phủ định, đặt “不” trước “够” thành “不够”.)',
+        examples: [
+          ['四个菜够两个人吃了，咱们别再点了。', 'Sì gè cài gòu liǎng gè rén chī le, zánmen bié zài diǎn le.', 'Bốn món đủ cho hai người ăn rồi, chúng ta đừng gọi nữa.'],
+          ['哇，这碗辣子鸡真够辣的！快帮我倒杯水。', 'Wa, zhè wǎn làzǐjī zhēn gòu là de! Kuài bāng wǒ dào bēi shuǐ.', 'Chao ôi, bát gà xào ớt này cay thật đấy! Mau rót cho tôi cốc nước với.'],
+          ['汤好像有点儿咸，不过配着米饭吃还算够味。', 'Tāng hǎoxiàng yǒudiǎnr xián, búguò pèizhe mǐfàn chī hái suàn gòuwèi.', 'Canh hình như hơi mặn một chút, nhưng ăn kèm với cơm vẫn khá đậm vị.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt tự nhiên nhất nghĩa “Món cá này thật là chua!”:',
+            opts: [
+              '这道鱼酸够了！',
+              '这道鱼够酸的！',
+              '这道鱼足够了酸！',
+              '够这道鱼的酸！'
+            ],
+            ans: 1,
+            exp: 'Mẫu khẩu ngữ “够 + Tính từ + 的” nhấn mạnh mức độ cao của tính chất (thật là chua, quá là cay...).'
+          },
+          {
+            q: 'Điền vào chỗ trống: 今天的聚餐来了十个人，桌子上的座位好像______，得再加两把椅子。',
+            opts: ['足够', '至少', '不够', '正式'],
+            ans: 2,
+            exp: 'Vì phải kê thêm hai cái ghế nữa (“得再加两把椅子”) nên số chỗ ngồi trên bàn hiện tại là không đủ → “不够”.'
+          },
+          {
+            q: 'Trong câu “我每天睡够八个小时”, từ “够” có chức năng gì?',
+            opts: [
+              'Làm phó từ phủ định',
+              'Làm giới từ chỉ phương hướng',
+              'Làm liên từ chuyển ý',
+              'Làm bổ ngữ/động từ chỉ đạt đến mức độ đủ số lượng'
+            ],
+            ans: 3,
+            exp: '“睡够八个小时” có nghĩa là ngủ đủ tám tiếng — “够” biểu thị đạt tới số lượng cần thiết.'
+          }
+        ]
+      },
+      {
+        title: '3. Cấu trúc “（没）有什么（好）……的”',
+        titleEn: '3. Pattern “（没）有什么（好）……的”',
+        formula: '（没）有什么 + （好） + V + 的',
+        desc: 'Cấu trúc “没有什么好……的” dùng để phủ định sự cần thiết hoặc giá trị của một hành động (“chẳng có gì đáng để... cả”), mang sắc thái trấn an, khuyên giải hoặc khiêm tốn. Dạng khẳng định nghi vấn “有什么好……的？” biểu thị ý phản vấn (“có gì đáng mà... đâu?”).',
+        descEn: '“没有什么（好）……的” means "there is nothing worth doing / nothing to worry about", used to reassure someone or downplay an issue. As a rhetorical question, it expresses disbelief or dismissal.',
+        tip: '❌ Sai: 这只是一件小事，没有什么担心。\n✅ Đúng: 这只是一件小事，没有什么好担心的。 (Đừng quên trợ từ “的” ở cuối cụm để hoàn chỉnh ngữ khí khẩu ngữ!)',
+        examples: [
+          ['咱们都是老朋友了，聚餐时没有什么好客气的。', 'Zánmen dōu shì lǎo péngyou le, jùcān shí méiyǒu shénme hǎo kèqi de.', 'Chúng ta đều là bạn cũ cả rồi, ăn uống chung chẳng có gì phải khách sáo đâu.'],
+          ['不过就是没抢到座位而已，有什么好生气的？', 'Búguò jiùshì méi qiǎngdào zuòwèi éryǐ, yǒu shénme hǎo shēngqì de?', 'Chẳng qua chỉ là không giữ được chỗ ngồi thôi mà, có gì đáng để tức giận đâu?'],
+          ['这道菜做法特别简单，没什么难的，你一学就会。', 'Zhè dào cài zuòfǎ tèbié jiǎndān, méi shénme nán de, nǐ yì xué jiù huì.', 'Món này cách làm cực kỳ đơn giản, chẳng có gì khó cả, bạn học phát biết ngay.']
+        ],
+        drills: [
+          {
+            q: 'Bạn bè lỡ làm đổ nước canh ra bàn và cứ xin lỗi mãi, bạn nên trấn an thế nào cho tự nhiên?',
+            opts: [
+              '没关系，没有什么擦一下好的。',
+              '有什么好擦一下的吗？',
+              '没关系，擦一下就行了，没什么好抱歉的。',
+              '你至少要抱歉十次才够。'
+            ],
+            ans: 2,
+            exp: '“没什么好抱歉的” (chẳng có gì đáng phải áy náy/xin lỗi đâu) là cách dùng chuẩn cấu trúc để an ủi người đối diện.'
+          },
+          {
+            q: 'Hoàn thành câu: 这只是普通聚餐，随便坐就行，______。',
+            opts: [
+              '很有什么好紧张',
+              '有不什么紧张的',
+              '紧张的没有什么好',
+              '没有什么好紧张的'
+            ],
+            ans: 3,
+            exp: 'Trật tự chuẩn là: 没有 + 什么 + 好 + Động từ/Tính từ + 的 → “没有什么好紧张的”.'
+          },
+          {
+            q: 'Sắc thái của câu phản vấn “不就是辣一点儿吗，有什么不敢吃的？” là gì?',
+            opts: [
+              'Cho rằng chỉ hơi cay chút thôi, không có lý do gì phải sợ không dám ăn',
+              'Hỏi xem món này có thực sự tốt cho sức khỏe không',
+              'Khuyên đối phương tuyệt đối đừng ăn cay',
+              'Chê món ăn hôm nay không đủ cay'
+            ],
+            ans: 0,
+            exp: '“有什么不敢吃的？” dùng dạng phản vấn để bày tỏ: có gì mà không dám ăn đâu chứ!'
+          }
+        ]
+      },
+      {
+        title: '4. Trợ từ / giới từ liệt kê “等” (děng)',
+        titleEn: '4. Listing particle “等” (and so on / etc.)',
+        formula: 'A、B、C + 等（+ Danh từ tổng hợp）',
+        desc: 'Ngoài nghĩa động từ “đợi, chờ”, trong văn viết và giao tiếp trang trọng, “等” đặt ngay sau một chuỗi sự vật/ví dụ được liệt kê để biểu thị “vân vân, và các thứ tương tự” (chưa liệt kê hết), hoặc đặt sau danh từ chỉ số lượng cụ thể để chốt lại danh sách (“北京、上海等两个城市”).',
+        descEn: 'Beyond meaning "to wait", “等” is placed after a list of items to mean "etc. / and so on", or right before a summarizing noun phrase.',
+        tip: '❌ Sai: 我喜欢吃苹果、香蕉、西瓜等等等。\n✅ Đúng: 我喜欢吃苹果、香蕉、西瓜等水果。 (Hoặc “等等” — không bao giờ lặp quá hai chữ “等”, và khi phía trước đã có “等” thì KHÔNG dùng dấu câu ngắt giữa “等” và danh từ tổng hợp phía sau.)',
+        examples: [
+          ['中国有很多著名的辣菜，如辣子鸡、麻婆豆腐、水煮鱼等。', 'Zhōngguó yǒu hěn duō zhùmíng de làcài, rú làzǐjī, mápó dòufu, shuǐzhǔyú děng.', 'Trung Quốc có rất nhiều món cay nổi tiếng như gà xào ớt, đậu phụ Ma Bà, cá nấu cay, v.v.'],
+          ['安排正式宴会座位时，通常要考虑年龄、职位、身份等因素。', 'Ānpái zhèngshì yànhuì zuòwèi shí, tōngcháng yào kǎolǜ niánlíng, zhíwèi, shēnfèn děng yīnsù.', 'Khi sắp xếp chỗ ngồi tiệc trang trọng, thường phải cân nhắc các yếu tố như tuổi tác, chức vụ, thân phận, v.v.'],
+          ['我们班有越南、泰国、法国等国家的留学生。', 'Wǒmen bān yǒu Yuènán, Tàiguó, Fǎguó děng guójiā de liúxuéshēng.', 'Lớp chúng tôi có du học sinh của các nước như Việt Nam, Thái Lan, Pháp, v.v.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu sử dụng “等” đúng quy tắc văn viết:',
+            opts: [
+              '超市卖苹果、香蕉、橘子等水果。',
+              '超市卖苹果、香蕉、橘子、等水果。',
+              '等超市卖苹果、香蕉、橘子水果。',
+              '超市卖等苹果、香蕉、橘子水果。'
+            ],
+            ans: 0,
+            exp: 'Giữa mục liệt kê cuối cùng (“橘子”), chữ “等” và danh từ tổng hợp (“水果”) không dùng dấu phẩy hay dấu liệt kê “、”.'
+          },
+          {
+            q: 'Trong câu “他们点了红烧羊肉、松鼠鳜鱼、酸汤米线等四道菜”, chữ “等” có tác dụng gì?',
+            opts: [
+              'Biểu thị còn rất nhiều món chưa kể hết',
+              'Yêu cầu phục vụ đợi một lát hãy mang món lên',
+              'Đóng lại/tổng kết đúng danh sách các món đã nêu',
+              'Biểu thị sự do dự khi gọi món'
+            ],
+            ans: 2,
+            exp: 'Khi phía sau “等” là con số tổng khớp với số mục đã liệt kê (ở đây nếu chỉ kể 3 món mà nói “等四道菜” là hàm ý còn 1 món nữa, chốt tổng số là 4 món).'
+          },
+          {
+            q: 'Hoàn thành câu: 各地的口味差别很大，比如酸、甜、咸、辣______。',
+            opts: ['够', '等', '付', '倒'],
+            ans: 1,
+            exp: 'Đặt sau chuỗi liệt kê “酸、甜、咸、辣” để mang nghĩa “vân vân” → dùng “等”.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['大家各自点一道喜欢的菜，咱们今天聚餐谁也别客气，各付各的！', 'Dàjiā gèzì diǎn yí dào xǐhuan de cài, zánmen jīntiān jùcān shéi yě bié kèqi, gè fù gè de!', 'Mọi người mỗi người tự gọi một món mình thích đi, hôm nay liên hoan đừng ai khách sáo, ai nấy tự trả phần mình nhé!', 'Everyone pick one favorite dish—don\'t be shy today, we\'ll each pay our own share!', 'Rủ nhóm bạn đại học/đồng nghiệp đi ăn liên hoan', ['聚餐', '道', '付', '各'], '各……各的'],
+      ['我不太能吃辣，麻烦老板这道辣子鸡做成微辣，少放一点儿油。', 'Wǒ bú tài néng chī là, máfan lǎobǎn zhè dào làzǐjī zuòchéng wēilà, shǎo fàng yìdiǎnr yóu.', 'Tôi không ăn cay giỏi lắm, phiền ông chủ làm món gà xào ớt này cay nhẹ thôi, cho ít dầu một chút.', 'I can\'t handle much spice—could you make this spicy chicken mildly spicy with less oil?', 'Gọi món trực tiếp tại quán ăn Trung Quốc', ['辣', '微辣', '油', '道'], 'Khẩu ngữ gọi món'],
+      ['四个人点五个菜已经够吃了，不够的话待会儿再加，别浪费。', 'Sì gè rén diǎn wǔ gè cài yǐjīng gòu chī le, búgòu de huà dàihuìr zài jiā, bié làngfèi.', 'Bốn người gọi năm món là đủ ăn rồi, nếu không đủ thì lát nữa gọi thêm, đừng lãng phí.', 'Five dishes for four people is already enough—we can add more later if needed, let\'s not waste food.', 'Nhắc bạn bè khi đang gọi quá nhiều món trên bàn ăn', ['够', '不够'], '够 + V'],
+      ['在正式聚餐中，安排座位时至少要考虑年龄和主宾身份等因素。', 'Zài zhèngshì jùcān zhōng, ānpái zuòwèi shí zhìshǎo yào kǎolǜ niánlíng hé zhǔbīn shēnfèn děng yīnsù.', 'Trong buổi tiệc trang trọng, khi sắp xếp chỗ ngồi ít nhất phải cân nhắc các yếu tố như tuổi tác và thân phận khách chính.', 'At a formal banquet, seating arrangements must at least consider factors like age and guest-of-honor status.', 'Giới thiệu phép tắc bàn tiệc Trung Quốc cho đồng nghiệp nước ngoài', ['正式', '聚餐', '安排', '座位', '至少', '年龄', '主宾', '等'], '至少 + 等'],
+      ['来，我给您倒一杯热茶，这顿饭还没正式开始，您先暖暖肚子。', 'Lái, wǒ gěi nín dào yì bēi rèchá, zhè dùn fàn hái méi zhèngshì kāishǐ, nín xiān nuǎnnuǎn dùzi.', 'Nào, cháu rót cho bác một cốc trà nóng, bữa cơm vẫn chưa chính thức bắt đầu, bác uống trước cho ấm bụng ạ.', 'Here, let me pour you a cup of hot tea to warm your stomach before the meal officially starts.', 'Đón tiếp người lớn tuổi hoặc khách mời khi mới ngồi vào bàn', ['倒', '顿', '正式', '肚子'], 'Phép tắc bàn ăn'],
+      ['咱们都是老熟人了，吃个普通午餐没有什么好客气的，喜欢什么夹什么。', 'Zánmen dōu shì lǎo shúrén le, chī gè pǔtōng wǔcān méiyǒu shénme hǎo kèqi de, xǐhuan shénme jiā shénme.', 'Chúng ta đều là người quen cũ cả rồi, ăn bữa trưa bình thường chẳng có gì phải khách sáo đâu, thích gì cứ gắp nấy.', 'We\'re old friends—no need to stand on ceremony over a casual lunch, just help yourself to whatever you like.', 'Khi mời bạn thân ăn cơm ở nhà hoặc quán ăn', ['普通', '午餐'], '没有什么好……的'],
+      ['他虽然口味偏清淡，但也尊重大家喜欢吃酸、甜、咸、辣等重口味的习惯。', 'Tā suīrán kǒuwèi piān qīngdàn, dàn yě zūnzhòng dàjiā xǐhuan chī suān, tián, xián, là děng zhòngkǒuwèi de xíguàn.', 'Tuy khẩu vị anh ấy thiên về thanh đạm, nhưng vẫn tôn trọng thói quen thích ăn chua, ngọt, mặn, cay đậm vị của mọi người.', 'Although he prefers light flavors, he respects everyone\'s preference for sour, sweet, salty, and spicy dishes.', 'Nhận xét về sự tinh tế của đồng nghiệp khi đi ăn chung', ['口味', '清淡', '尊重', '酸', '甜', '咸', '辣', '等', '重口味'], '等 (liệt kê)'],
+      ['为了更卫生，大家最好用公筷夹菜，吃不完的菜还可以打包带走。', 'Wèile gèng wèishēng, dàjiā zuìhǎo yòng gōngkuài jiā cài, chī bù wán de cài hái kěyǐ dǎbāo dài zǒu.', 'Để vệ sinh hơn, mọi người tốt nhất dùng đũa chung gắp thức ăn, món ăn không hết vẫn có thể gói mang về.', 'For better hygiene, it\'s best to use serving chopsticks, and we can pack up any leftovers to take home.', 'Nhắc nhở văn minh khi đi ăn nhóm ngoài hàng', ['公筷', '打包'], 'Thực tiễn bàn ăn'],
+      ['哇，你们太厉害了，今晚居然把桌上七八道中餐全都吃光盘了！', 'Wa, nǐmen tài lìhai le, jīnwǎn jūrán bǎ zhuō shang qī bā dào zhōngcān quándōu chī guāngpán le!', 'Chao ôi, mọi người đỉnh quá, tối nay thế mà lại ăn sạch cả bảy tám món Trung Quốc trên bàn!', 'Whoa, you guys are amazing—you actually cleared all seven or eight Chinese dishes on the table!', 'Khen ngợi bạn bè sau khi ăn xong không bỏ thừa đồ ăn', ['道', '中餐', '光盘'], 'Cấu trúc 把']
+    ],
+    dialogue: {
+      scene: 'Bốn du học sinh cùng nhau tụ tập ăn món Trung Quốc (Trung tâm thương mại)',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '咱们今天好不容易聚餐一次，先看看菜单吧！我想点一道辣子鸡，够辣的才过瘾。', py: 'Zánmen jīntiān hǎobùróngyì jùcān yí cì, xiān kànkan càidān ba! Wǒ xiǎng diǎn yí dào làzǐjī, gòu là de cái guòyǐn.', vi: 'Hôm nay khó khăn lắm chúng ta mới tụ họp ăn uống một bữa, xem thực đơn trước đi! Tôi muốn gọi một món gà xào ớt, phải đủ cay mới đã.' },
+        { spk: 'B', name: '安妮', zh: '我平时口味比较清淡，太辣的我可不敢吃。不过可以点微辣，咱们再点一个酸甜口味的菜吧！', py: 'Wǒ píngshí kǒuwèi bǐjiào qīngdàn, tài là de wǒ kě bù gǎn chī. Búguò kěyǐ diǎn wēilà, zánmen zài diǎn yí gè suāntián kǒuwèi de cài ba!', vi: 'Bình thường khẩu vị tôi khá thanh đạm, cay quá tôi không dám ăn đâu. Nhưng có thể gọi cay nhẹ, chúng ta gọi thêm một món vị chua ngọt nhé!' },
+        { spk: 'C', name: '李文', zh: '行，我再加一道红烧羊肉和一碗热汤。我们四个人至少得点五道菜，不然不够吃。', py: 'Xíng, wǒ zài jiā yí dào hóngshāo yángròu hé yì wǎn rètāng. Wǒmen sì gè rén zhìshǎo děi diǎn wǔ dào cài, bùrán búgòu chī.', vi: 'Được, tôi gọi thêm món thịt dê kho tương và một bát canh nóng nữa. Bốn người chúng ta ít nhất phải gọi năm món, nếu không sẽ không đủ ăn.' },
+        { spk: 'D', name: '陈天中', zh: '别光顾着点菜啦，先坐吧！咱们这只是普通聚餐，不用像正式宴会那样按照年龄排座位。', py: 'Bié guāng gùzhe diǎncài la, xiān zuò ba! Zánmen zhè zhǐshì pǔtōng jùcān, búyòng xiàng zhèngshì yànhuì nàyàng ànzhào niánlíng pái zuòwèi.', vi: 'Đừng chỉ mải gọi món chứ, ngồi xuống trước đi! Chúng ta chỉ là tụ họp bình thường thôi, không cần giống tiệc trang trọng mà xếp chỗ theo tuổi tác đâu.' },
+        { spk: 'A', name: '白家月', zh: '对，没有什么好客气的！服务员，麻烦拿两双公筷，一会儿吃完我们AA制付钱。', py: 'Duì, méiyǒu shénme hǎo kèqi de! Fúwùyuán, máfan ná liǎng shuāng gōngkuài, yíhuìr chīwán wǒmen AA zhì fùqián.', vi: 'Đúng rồi, chẳng có gì phải khách sáo cả! Phục vụ ơi, phiền lấy hai đôi đũa chung, lát ăn xong chúng tôi chia đều tiền nhé.' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A：服务员，这道菜太辣了，我实在吃不了，能换一道清淡一点儿的吗？\nB：（Phục vụ trả lời thế nào cho lịch sự và chuyên nghiệp nhất？）',
+        opts: [
+          '谁叫你不看菜单，辣不辣跟我没有关系。',
+          '好的先生，马上帮您撤掉，另外给您推荐两道不辣的招牌菜。',
+          '我们店从来不安排正式聚餐的座位。',
+          '这盘菜至少值五十块钱，你必须吃光盘。'
+        ],
+        ans: 1,
+        exp: 'Phục vụ lịch sự sẽ xin phép thu hồi món cũ (“帮您撤掉”) và gợi ý món không cay thay thế (“推荐两道不辣的招牌菜”).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A：今天你专门请我吃中餐，真不好意思，这顿饭我来付吧！\nB：（A/B là bạn thân, B muốn chia đều tiền cho thoải mái thì nói sao？）',
+        opts: [
+          '好的，那你把座位安排在门口吧。',
+          '我不敢吃太咸的东西，所以不付钱。',
+          '别争了，咱们都是老朋友，没有什么好客气的，AA制各付各的吧！',
+          '至少还要再等两个小时才能上汤。'
+        ],
+        ans: 2,
+        exp: 'Câu đáp dùng tự nhiên cả “没有什么好客气的” lẫn “AA制各付各的” để giữ sự thoải mái giữa bạn thân.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A：快坐，快坐！你今天是我们请的主宾，请坐里面面对门口的座位。\nB：（B khiêm tốn đáp lại thế nào？）',
+        opts: [
+          '这个菜的油确实太多了，不够咸。',
+          '麻烦帮我打包一杯热茶带走。',
+          '我的肚子已经饱了，不想喝汤。',
+          '您太客气了，咱们又不是正式宴会，随便坐就行了。'
+        ],
+        ans: 3,
+        exp: 'Khi được nhường vị trí chủ khách (主宾), người được mời thường khiêm tốn nói không cần quá câu nệ (“不用太客气 / 随便坐就行”).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu ĐÚNG ngữ pháp:',
+        opts: [
+          '我们学中文至少已经两年了。',
+          '我们学中文已经两年至少了。',
+          '我们至少学中文两年已经了。',
+          '我们学中文至少的已经两年了。'
+        ],
+        ans: 0,
+        exp: 'Phó từ “至少” đứng trước vị ngữ / cụm thời lượng cần nhấn mạnh tối thiểu (“已经两年了”).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền từ thích hợp nhất: 这碗酸汤米线真______！又酸又辣，我一口气全喝光了。',
+        opts: ['不够', '至少', '够味', '正式'],
+        ans: 2,
+        exp: '“够味” (đủ vị, đậm đà, ngon đúng điệu) phù hợp nhất với vế sau khen ăn hết sạch một hơi.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu sử dụng cấu trúc “没有什么好……的” ĐÚNG nhất:',
+        opts: [
+          '他只是跟你开个玩笑，好生气的没有什么。',
+          '他只是跟你开个玩笑，没有什么生气好。',
+          '他只是跟你开个玩笑，不有什么好生气的。',
+          '他只是跟你开个玩笑，没有什么好生气的。'
+        ],
+        ans: 3,
+        exp: 'Cấu trúc chuẩn là “没有什么好 + Động từ/Tính từ + 的”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào sau đây dùng “等” SAI cách?',
+        opts: [
+          '四川菜有辣子鸡、麻婆豆腐、回锅肉等。',
+          '我们在聚餐前需要安排菜单、座位等工作。',
+          '我很喜欢吃酸的、甜的、辣的、等口味。',
+          '请大家在餐厅门口等我五分钟。'
+        ],
+        ans: 2,
+        exp: 'Trước chữ “等” biểu thị liệt kê không đặt dấu liệt kê “、” (phải viết là “酸的、甜的、辣的等口味”).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Trong câu “羊肉还没完全熟呢，再煮一会儿吧”, chữ “熟” có nghĩa là gì?',
+        opts: [
+          'Quen thuộc (như 熟悉)',
+          'Chín (thức ăn đã nấu chín)',
+          'Ngọt (như 甜)',
+          'Mặn (như 咸)'
+        ],
+        ans: 1,
+        exp: 'Khi nói về thực phẩm/thịt cá, “熟” (shú) mang nghĩa “chín”, trái nghĩa với “生” (sống).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn lượng từ đúng cho cụm “三______拿手中餐” (ba món ăn Trung Quốc sở trường):',
+        opts: ['顿', '道', '双', '瓶'],
+        ans: 1,
+        exp: 'Lượng từ cho từng món ăn là “道” (一道菜). Còn “顿” dùng cho cả bữa ăn (一顿饭).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “倒 (dào)” và “倒 (dǎo)”: Câu nào đọc là “dào”?',
+        opts: [
+          '他不小心摔倒在地上。',
+          '服务员笑着给客人倒了一杯热茶。',
+          '外面风太大，把大树吹倒了。',
+          '这家老餐厅去年就倒闭了。'
+        ],
+        ans: 1,
+        exp: '“倒茶/倒水” (rót trà, rót nước) đọc là thanh 4 “dào”. Các nghĩa ngã, đổ sập, phá sản đều đọc là thanh 3 “dǎo”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn:\n“在中国，不同地方的人对辣的看法不同。四川人说自己‘不怕辣’，湖南人说‘辣不怕’，贵州人却说‘怕不辣’。其实大家都是因为气候和饮食习惯不同，才形成了各具特色的口味。”\nHỏi: Đoạn văn trên chủ yếu nói về điều gì?',
+        opts: [
+          'Người nước ngoài hoàn toàn không ăn được món cay Trung Quốc',
+          'Mỗi địa phương ở Trung Quốc có mức độ thích ăn cay và thói quen khẩu vị đặc sắc riêng',
+          'Món ăn Tứ Xuyên luôn mặn hơn món ăn Hồ Nam',
+          'Đi ăn tiệc ở Quý Châu bắt buộc phải ngồi theo thứ tự tuổi tác'
+        ],
+        ans: 1,
+        exp: 'Đoạn văn nêu câu nói nổi tiếng về độ ăn cay của Tứ Xuyên, Hồ Nam, Quý Châu và giải thích sự hình thành khẩu vị đặc sắc do khí hậu và tập quán.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn:\n“明天晚上公司部门聚餐，地点定在二楼包间。因为有重要客户参加，属于比较正式的场合，所以请大家提前十分钟到达，并按照门口名单上的顺序入座，不要随便换座位。”\nHỏi: Theo thông báo, nhân viên cần lưu ý điều gì?',
+        opts: [
+          'Tự ý đổi chỗ ngồi cho thoải mái khi đến phòng riêng',
+          'Đến sớm 10 phút và ngồi đúng theo thứ tự danh sách vì có khách quan trọng',
+          'Tự mang theo bữa trưa và đũa riêng từ nhà',
+          'Thanh toán kiểu AA制 ngay sau khi ăn xong'
+        ],
+        ans: 1,
+        exp: 'Thông báo ghi rõ: “请大家提前十分钟到达，并按照门口名单上的顺序入座，不要随便换座位。”'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi đi ăn lẩu ở Trung Quốc và bạn chỉ muốn nước lẩu cay nhẹ nhất có thể (có chút vị cay nhưng không bị quá gắt), bạn sẽ chọn mức nào trên thực đơn?',
+        opts: ['特辣', '中辣', '微辣', '重口味'],
+        ans: 2,
+        exp: 'Thứ tự mức cay phổ biến là: 不辣/免辣 (không cay) < 微辣 (cay nhẹ) < 中辣 (cay vừa) < 特辣/变态辣 (siêu cay).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trên bàn tiệc Trung Quốc, hành động nào sau đây thể hiện sự lịch sự và tôn trọng văn hóa hiện đại?',
+        opts: [
+          'Cố tình gọi thật nhiều món rồi bỏ thừa để thể hiện giàu có',
+          'Tự ngồi ngay vào ghế chủ khách (主宾) trước khi chủ tiệc mời',
+          'Chê món ăn của chủ nhà quá thanh đạm ngay trên bàn ăn',
+          'Dùng đũa chung (公筷) gắp thức ăn và nâng ly thấp hơn một chút khi chúc rượu người lớn tuổi (敬酒)'
+        ],
+        ans: 3,
+        exp: 'Dùng “公筷” giữ vệ sinh chung và đặt miệng ly thấp hơn khi “敬酒” người lớn tuổi là hai phép tắc bàn ăn rất được đánh giá cao.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi ăn xong ở nhà hàng mà trên bàn vẫn còn nửa đĩa thịt dê kho tương còn rất ngon, bạn muốn gói mang về nhà ăn tiếp thì nói câu gì với phục vụ?',
+        opts: [
+          '服务员，这道菜还没熟呢。',
+          '服务员，请问怎么安排主宾座位？',
+          '服务员，麻烦帮我把这道菜打包。',
+          '服务员，我们的肚子已经光盘了。'
+        ],
+        ans: 2,
+        exp: '“麻烦帮我打包” (phiền gói mang về giúp tôi) là câu giao tiếp cực kỳ thiết thực ở nhà hàng Trung Quốc để tránh lãng phí đồ ăn.'
+      }
+    ]
   }
 ];

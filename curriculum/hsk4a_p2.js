@@ -1345,5 +1345,783 @@ window.BAOBEI_SHARDS['hsk4a_p2'] = [
         exp: '“甚至” (thậm chí, thường đi cùng “连……都……”) dùng để đẩy mức độ lên cao hơn: bận tới mức thậm chí ngay cả cuối tuần cũng phải ở nhà viết báo cáo.'
       }
     ]
+  },
+  {
+    id: 9,
+    level: 'hsk4',
+    titleZh: '遇见你，刚刚好',
+    titleVi: 'Gặp được bạn, thật đúng lúc',
+    titleEn: 'Meeting you at just the right time',
+    pages: '095–106',
+    topic: 'Tình yêu, tình bạn và những mối quan hệ',
+    objectives: [
+      'Trao đổi về các chủ đề tình yêu và tình bạn',
+      'Diễn đạt giá trị và ý nghĩa của tình yêu, tình bạn',
+      'Tìm hiểu quan niệm về tình yêu và tình bạn của người Trung Quốc'
+    ],
+    words: [
+      ['遇见', 'yùjiàn', 'v.', 'Gặp được, bắt gặp', 'to meet, to come across', '在正确的时间遇见对的人，是一种幸运。', 'Zài zhèngquè de shíjiān yùjiàn duì de rén, shì yì zhǒng xìngyùn.', 'Gặp đúng người vào đúng thời điểm là một sự may mắn.'],
+      ['浪漫', 'làngmàn', 'adj.', 'Lãng mạn', 'romantic', '他在海边准备了一场非常浪漫的生日惊喜。', 'Tā zài hǎibiān zhǔnbèi le yì chǎng fēicháng làngmàn de shēngrì jīngxǐ.', 'Anh ấy đã chuẩn bị một bất ngờ sinh nhật vô cùng lãng mạn bên bờ biển.'],
+      ['人生', 'rénshēng', 'n.', 'Cuộc đời, đời người', 'life, human life', '人生中难免会遇到各种各样的困难。', 'Rénshēng zhōng nánmiǎn huì yùdào gèzhǒng gèyàng de kùnnan.', 'Trong cuộc đời khó tránh khỏi việc gặp phải đủ loại khó khăn.'],
+      ['巧克力', 'qiǎokèlì', 'n.', 'Sô-cô-la', 'chocolate', '情人节那天，他送了女朋友一盒手工巧克力。', 'Qíngrénjié nà tiān, tā sòng le nǚpéngyou yì hé shǒugōng qiǎokèlì.', 'Ngày lễ Tình nhân, anh ấy tặng bạn gái một hộp sô-cô-la làm thủ công.'],
+      ['耐心', 'nàixīn', 'n./adj.', 'Kiên nhẫn', 'patience; patient', '父母总是非常有耐心地听我讲学校里的事。', 'Fùmǔ zǒngshì fēicháng yǒu nàixīn de tīng wǒ jiǎng xuéxiào lǐ de shì.', 'Bố mẹ luôn rất kiên nhẫn lắng nghe tôi kể chuyện ở trường.'],
+      ['祝', 'zhù', 'v.', 'Chúc', 'to wish', '祝你们俩永远幸福快乐！', 'Zhù nǐmen liǎ yǒngyuǎn xìngfú kuàilè!', 'Chúc hai bạn mãi mãi hạnh phúc vui vẻ!'],
+      ['感动', 'gǎndòng', 'v./adj.', 'Cảm động', 'to move emotionally; touched', '看到大家为我准备的礼物，我特别感动。', 'Kàndào dàjiā wèi wǒ zhǔnbèi de lǐwù, wǒ tèbié gǎndòng.', 'Nhìn thấy món quà mọi người chuẩn bị cho mình, tôi đặc biệt cảm động.'],
+      ['当时', 'dāngshí', 'n.', 'Lúc đó, khi ấy', 'at that time, back then', '当时我太紧张了，连一句完整的话都没说出来。', 'Dāngshí wǒ tài jǐnzhāng le, lián yí jù wánzhěng de huà dōu méi shuō chūlái.', 'Lúc đó tôi căng thẳng quá, đến một câu hoàn chỉnh cũng không nói nổi.'],
+      ['幽默', 'yōumò', 'adj.', 'Hài hước', 'humorous', '王一飞性格很幽默，跟他聊天总是笑声不断。', 'Wáng Yīfēi xìnggé hěn yōumò, gēn tā liáotiān zǒngshì xiàoshēng búduàn.', 'Vương Nhất Phi tính tình rất hài hước, nói chuyện với cậu ấy luôn cười không ngớt.'],
+      ['错过', 'cuòguò', 'v.', 'Bỏ lỡ, lỡ mất', 'to miss (a chance, person, train)', '这么好的学习机会，你千万不要错过。', 'Zhème hǎo de xuéxí jīhuì, nǐ qiānwàn búyào cuòguò.', 'Cơ hội học tập tốt như vậy, bạn nhất định đừng bỏ lỡ.'],
+      ['爱情', 'àiqíng', 'n.', 'Tình yêu (đôi lứa)', 'love, romance', '真正的爱情需要两个人共同经营。', 'Zhēnzhèng de àiqíng xūyào liǎng gè rén gòngtóng jīngyíng.', 'Tình yêu đích thực cần hai người cùng nhau vun đắp.'],
+      ['友情', 'yǒuqíng', 'n.', 'Tình bạn', 'friendship', '大学四年的友情让我一辈子都忘不了。', 'Dàxué sì nián de yǒuqíng ràng wǒ yíbèizi dōu wàngbuliǎo.', 'Tình bạn bốn năm đại học khiến tôi cả đời không thể nào quên.'],
+      ['感情', 'gǎnqíng', 'n.', 'Tình cảm', 'emotion, feeling, relationship', '他们俩的感情一直都很稳定。', 'Tāmen liǎ de gǎnqíng yìzhí dōu hěn wěndìng.', 'Tình cảm của hai người họ trước giờ vẫn luôn rất ổn định.'],
+      ['感受', 'gǎnshòu', 'v./n.', 'Cảm nhận', 'to feel, feeling', '多站在对方的角度考虑，才能体会对方的感受。', 'Duō zhàn zài duìfāng de jiǎodù kǎolǜ, cái néng tǐhuì duìfāng de gǎnshòu.', 'Chịu khó đứng ở góc độ đối phương suy nghĩ mới hiểu được cảm nhận của họ.'],
+      ['产生', 'chǎnshēng', 'v.', 'Nảy sinh, sinh ra', 'to produce, to arise', '长期的误解很容易让人之间产生距离。', 'Chángqī de wùjiě hěn róngyì ràng rén zhījiān chǎnshēng jùlí.', 'Hiểu lầm kéo dài rất dễ khiến giữa người với người nảy sinh khoảng cách.'],
+      ['此', 'cǐ', 'pron.', 'Này, đây (văn viết)', 'this (formal)', '我们对此事表示非常满意。', 'Wǒmen duì cǐ shì biǎoshì fēicháng mǎnyì.', 'Chúng tôi bày tỏ sự rất hài lòng về việc này.'],
+      ['从此', 'cóngcǐ', 'adv.', 'Từ đó, từ nay về sau', 'from then on', '那次旅行之后，他们从此成了最好的朋友。', 'Nà cì lǚxíng zhīhòu, tāmen cóngcǐ chéngle zuì hǎo de péngyou.', 'Sau chuyến du lịch lần đó, từ đó họ trở thành đôi bạn thân nhất.'],
+      ['从来', 'cónglái', 'adv.', 'Từ trước đến nay', 'never (with 不/没); always', '他从来不在背后说别人的坏话。', 'Tā cónglái bú zài bèihòu shuō biérén de huàihuà.', 'Anh ấy từ trước đến nay không bao giờ nói xấu người khác sau lưng.'],
+      ['对方', 'duìfāng', 'n.', 'Đối phương, người kia', 'the other party, counterpart', '沟通的时候一定要学会尊重对方。', 'Gōutōng de shíhou yídìng yào xuéhuì zūnzhòng duìfāng.', 'Khi giao tiếp nhất định phải học cách tôn trọng đối phương.'],
+      ['负责', 'fùzé', 'v./adj.', 'Phụ trách; có trách nhiệm', 'to be responsible for; responsible', '他是一个非常负责的男朋友，事事都会想到我。', 'Tā shì yí gè fēicháng fùzé de nánpéngyou, shìshì dōu huì xiǎngdào wǒ.', 'Anh ấy là một người bạn trai rất có trách nhiệm, việc gì cũng nghĩ cho tôi.'],
+      ['责任', 'zérèn', 'n.', 'Trách nhiệm', 'responsibility, duty', '结婚不仅是因为爱，更是一种责任。', 'Jiéhūn bùjǐn shì yīnwèi ài, gèng shì yì zhǒng zérèn.', 'Kết hôn không chỉ vì yêu mà còn là một loại trách nhiệm.'],
+      ['共同', 'gòngtóng', 'adj./adv.', 'Chung, cùng nhau', 'common, shared, jointly', '有共同的爱好会让两个人的关系更亲近。', 'Yǒu gòngtóng de àihào huì ràng liǎng gè rén de guānxi gèng qīnjìn.', 'Có sở thích chung sẽ khiến mối quan hệ của hai người thêm gắn bó.'],
+      ['积极', 'jījí', 'adj.', 'Tích cực', 'positive, active', '面对生活中的变化，我们要保持积极的心态。', 'Miànduì shēnghuó zhōng de biànhuà, wǒmen yào bǎochí jījí de xīntài.', 'Đối mặt với thay đổi trong cuộc sống, chúng ta cần giữ tâm thái tích cực.'],
+      ['尽管', 'jǐnguǎn', 'conj.', 'Mặc dù', 'even though, although', '尽管工作很忙，他还是每周抽空陪父母吃饭。', 'Jǐnguǎn gōngzuò hěn máng, tā háishi měi zhōu chōukòng péi fùmǔ chīfàn.', 'Mặc dù công việc rất bận, anh ấy vẫn tranh thủ mỗi tuần về ăn cơm với bố mẹ.'],
+      ['精彩', 'jīngcǎi', 'adj.', 'Đặc sắc, tuyệt vời', 'wonderful, brilliant', '你们两个人的故事听起来太精彩了！', 'Nǐmen liǎng gè rén de gùshi tīng qǐlái tài jīngcǎi le!', 'Câu chuyện của hai bạn nghe hay và đặc sắc quá đi mất!'],
+      ['理解', 'lǐjiě', 'v./n.', 'Hiểu, thấu hiểu', 'to understand; understanding', '好朋友之间最重要的是相互理解。', 'Hǎo péngyou zhījiān zuì zhòngyào de shì xiānghù lǐjiě.', 'Điều quan trọng nhất giữa những người bạn tốt là thấu hiểu lẫn nhau.'],
+      ['美好', 'měihǎo', 'adj.', 'Tốt đẹp', 'beautiful, wonderful', '这段青春时光给我们留下了许多美好的回忆。', 'Zhè duàn qīngchūn shíguāng gěi wǒmen liúxià le xǔduō měihǎo de huíyì.', 'Khoảng thời gian thanh xuân này đã để lại cho chúng ta bao kỷ niệm đẹp.'],
+      ['日子', 'rìzi', 'n.', 'Ngày tháng, cuộc sống', 'day, life, days', '只要两个人一起努力，日子一定会越过越好。', 'Zhǐyào liǎng gè rén yìqǐ nǔlì, rìzi yídìng huì yuè guò yuè hǎo.', 'Chỉ cần hai người cùng nhau cố gắng, cuộc sống nhất định sẽ ngày càng tốt hơn.'],
+      ['深', 'shēn', 'adj.', 'Sâu, đậm', 'deep, profound', '这件事给我留下了非常深的印象。', 'Zhè jiàn shì gěi wǒ liúxià le fēicháng shēn de yìnxiàng.', 'Việc này đã để lại cho tôi một ấn tượng vô cùng sâu sắc.'],
+      ['实在', 'shízài', 'adv./adj.', 'Thật sự; chân thật', 'really, indeed; honest', '你帮了我这么大忙，我实在不知道怎么感谢你。', 'Nǐ bāngle wǒ zhème dà máng, wǒ shízài bù zhīdào zěnme gǎnxiè nǐ.', 'Bạn giúp tôi một việc lớn thế này, tôi thật sự không biết cảm ơn bạn sao cho hết.'],
+      ['吸引', 'xīyǐn', 'v.', 'Thu hút, hấp dẫn', 'to attract', '她开朗的笑容一下子吸引了大家的注意。', 'Tā kāilǎng de xiàoróng yíxiàzi xīyǐn le dàjiā de zhùyì.', 'Nụ cười rạng rỡ của cô ấy lập tức thu hút sự chú ý của mọi người.'],
+      ['相互', 'xiānghù', 'adv.', 'Lẫn nhau, qua lại', 'mutually, each other', '团队合作需要大家相互支持、相互鼓励。', 'Tuánduì hézuò xūyào dàjiā xiānghù zhīchí, xiānghù gǔlì.', 'Làm việc nhóm cần mọi người hỗ trợ lẫn nhau, động viên lẫn nhau.'],
+      ['幸福', 'xìngfú', 'adj./n.', 'Hạnh phúc', 'happy, happiness', '平淡而踏实的生活其实也是一种幸福。', 'Píngdàn ér tāshi de shēnghuó qíshí yě shì yì zhǒng xìngfú.', 'Cuộc sống bình dị và vững vàng thật ra cũng là một kiểu hạnh phúc.'],
+      ['幸运', 'xìngyùn', 'adj.', 'May mắn', 'lucky, fortunate', '能在这个城市遇见你，我真的觉得很幸运。', 'Néng zài zhège chéngshì yùjiàn nǐ, wǒ zhēn de juéde hěn xìngyùn.', 'Có thể gặp được bạn ở thành phố này, tôi thật sự cảm thấy rất may mắn.'],
+      ['性格', 'xìnggé', 'n.', 'Tính cách', 'personality, character', '他们虽然性格不同，但是相处得特别融洽。', 'Tāmen suīrán xìnggé bùtóng, dànshì xiāngchǔ de tèbié róngqià.', 'Tuy tính cách khác nhau nhưng họ hòa hợp với nhau rất tốt.'],
+      ['阳光', 'yángguāng', 'n./adj.', 'Ánh nắng; rạng rỡ', 'sunshine; sunny/bright', '早上拉开窗帘，温暖的阳光洒进了房间。', 'Zǎoshang lākāi chuānglián, wēnnuǎn de yángguāng sǎjìn le fángjiān.', 'Buổi sáng kéo rèm cửa ra, ánh nắng ấm áp chiếu vào trong phòng.'],
+      ['印象', 'yìnxiàng', 'n.', 'Ấn tượng', 'impression', '第一次见面时，他给我留下了很好的印象。', 'Dì-yī cì jiànmiàn shí, tā gěi wǒ liúxià le hěn hǎo de yìnxiàng.', 'Lần đầu gặp mặt, anh ấy đã để lại cho tôi ấn tượng rất tốt.'],
+      ['尤其', 'yǒuqí', 'adv.', 'Nhất là, đặc biệt là', 'especially, particularly', '她很喜欢甜食，尤其是黑巧克力。', 'Tā hěn xǐhuan tiánshí, yóuqí shì hēi qiǎokèlì.', 'Cô ấy rất thích đồ ngọt, đặc biệt là sô-cô-la đen.'],
+      ['支持', 'zhīchí', 'v./n.', 'Ủng hộ', 'to support; support', '谢谢你一直默默地支持我的决定。', 'Xièxie nǐ yìzhí mòmò de zhīchí wǒ de juédìng.', 'Cảm ơn bạn luôn âm thầm ủng hộ quyết định của tôi.'],
+      ['祝福', 'zhùfú', 'v./n.', 'Chúc phúc, lời chúc', 'to bless; blessing', '大家都向这对新人送上了最真挚的祝福。', 'Dàjiā dōu xiàng zhè duì xīnrén sòngshàng le zuì zhēnzhì de zhùfú.', 'Mọi người đều gửi tới cặp đôi mới cưới những lời chúc phúc chân thành nhất.']
+    ],
+    levelUpWords: [
+      ['缘分', 'yuánfèn', 'n.', 'Duyên phận', 'fate, destiny bringing people together', '茫茫人海中能成为朋友，也是一种难得的缘分。', 'Mángmáng rénhǎi zhōng néng chéngwéi péngyou, yě shì yì zhǒng nándé de yuánfèn.', 'Giữa biển người mênh mông có thể trở thành bạn bè cũng là một mối duyên hiếm có.', 'Từ cực kỳ phổ biến trong văn hóa tình cảm Trung Quốc để nói về nhân duyên gặp gỡ.'],
+      ['双向奔赴', 'shuāngxiàng bēnfù', 'phr.', 'Cùng hướng về nhau', 'mutual effort in a relationship', '最美好的关系不是单方面付出，而是双向奔赴。', 'Zuì měihǎo de guānxi bú shì dānfāngmiàn fùchū, ér shì shuāngxiàng bēnfù.', 'Mối quan hệ đẹp nhất không phải cho đi từ một phía mà là hai bên cùng hướng về nhau.', 'Cụm từ hot trend hiện đại trên Xiaohongshu/WeChat diễn tả tình yêu hoặc tình bạn có qua có lại.'],
+      ['仪式感', 'yíshìgǎn', 'n.', 'Cảm giác nghi thức (sự trân trọng)', 'sense of ritual / occasion', '生活需要一点仪式感，哪怕只是周末一起吃顿好饭。', 'Shēnghuó xūyào yìdiǎn yíshìgǎn, nǎpà zhǐshì zhōumò yìqǐ chī dùn hǎo fàn.', 'Cuộc sống cần một chút cảm giác nghi thức, dù chỉ là cuối tuần cùng ăn một bữa ngon.', 'Dùng khi nhắc đến những hành động nhỏ làm cuộc sống và tình cảm trở nên lãng mạn, ý nghĩa hơn.'],
+      ['安全感', 'ānquángǎn', 'n.', 'Cảm giác an toàn', 'sense of security', '说话算话的人最能给对方带来安全感。', 'Shuōhuà suànhuà de rén zuì néng gěi duìfāng dàilái ānquángǎn.', 'Người nói lời giữ lấy lời dễ mang lại cảm giác an toàn cho đối phương nhất.', 'Collocation tần suất rất cao khi bàn về tình yêu và sự tin cậy.'],
+      ['闺蜜', 'guīmì', 'n.', 'Bạn thân nữ', 'female bestie, close girlfriend', '周末我跟闺蜜去喝下午茶，顺便拍了很多照片。', 'Zhōumò wǒ gēn guīmì qù hē xiàwǔchá, shùnbiàn pāi le hěn duō zhàopiàn.', 'Cuối tuần tôi đi uống trà chiều với bạn thân, nhân tiện chụp rất nhiều ảnh.', 'Cách gọi tự nhiên nhất thay cho “最好的女朋侪/好朋友” của giới trẻ Trung Quốc.'],
+      ['铁哥们', 'tiěgēmen', 'n.', 'Bạn thân chí cốt (nam)', 'ride-or-die buddy, bro', '他们从高中就是铁哥们，有事从来不客气。', 'Tāmen cóng gāozhōng jiù shì tiěgēmen, yǒu shì cónglái bú kèqi.', 'Họ là bạn chí cốt từ hồi cấp ba, có chuyện gì không bao giờ khách sáo.', 'Khẩu ngữ cực tự nhiên cho hội bạn nam thân thiết lâu năm.'],
+      ['磨合', 'móhé', 'v.', 'Điều chỉnh cho hợp nhau', 'to adjust to each other', '两个人刚在一起都需要时间慢慢磨合。', 'Liǎng gè rén gāng zài yìqǐ dōu xūyào shíjiān mànman móhé.', 'Hai người mới quen nhau đều cần thời gian từ từ điều chỉnh để hòa hợp.', 'Nâng cấp diễn đạt “适应对方” trong cả tình yêu lẫn môi trường làm việc.'],
+      ['珍惜', 'zhēnxī', 'v.', 'Trân trọng', 'to cherish, to treasure', '懂得珍惜眼前人，才不会留下遗憾。', 'Dǒngde zhēnxī yǎnqián rén, cái bú huì liúxià yíhàn.', 'Biết trân trọng người trước mắt thì mới không để lại tiếc nuối.', 'Từ nối tự nhiên với “错过” (bỏ lỡ) khi chia sẻ quan điểm về các mối quan hệ.'],
+      ['投缘', 'tóuyuán', 'adj.', 'Hợp cạ, hợp ý nhau', 'to hit it off, congenial', '我们虽然才刚认识，但聊得特别投缘。', 'Wǒmen suīrán cái gāng rènshi, dàn liáo de tèbié tóuyuán.', 'Tuy mới quen nhau thôi nhưng chúng tôi nói chuyện vô cùng hợp cạ.', 'Khẩu ngữ bản xứ để khen hai người vừa gặp đã thân thiết như quen lâu.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu rút gọn “不……也……”',
+        titleEn: '1. Contracted pattern “不……也……”',
+        formula: 'S + 不 + V1/Adj1 + 也 + V2/Adj2',
+        desc: 'Cấu trúc “不……也……” diễn tả ý “không làm A / không như A thì vẫn B”. Hai vế nối trực tiếp, cô đọng, thường mang nghĩa hiển nhiên hoặc nhấn mạnh một kết quả không phụ thuộc vào điều kiện ở vế trước.',
+        descEn: 'Expresses "even without doing A, B still happens", forming a concise and emphatic sentence.',
+        tip: '❌ Đừng nhầm với “不……不……” (phủ định kép). Trong “不……也……”, vế sau có “也” mang nghĩa nhượng bộ nhẹ: dù không làm A thì vẫn có kết quả B.',
+        examples: [
+          ['这个地方很好找，不查地图也能找到。', 'Zhège dìfang hěn hǎo zhǎo, bù chá dìtú yě néng zhǎodào.', 'Chỗ này rất dễ tìm, không tra bản đồ cũng tìm được.'],
+          ['真正的幸福不用花很多钱也能感受到。', 'Zhēnzhèng de xìngfú búyòng huā hěn duō qián yě néng gǎnshòudào.', 'Hạnh phúc thật sự không cần tiêu nhiều tiền cũng có thể cảm nhận được.'],
+          ['我们俩这么熟，你不说我也明白你的意思。', 'Wǒmen liǎ zhème shú, nǐ bù shuō wǒ yě míngbai nǐ de yìsi.', 'Hai đứa mình thân thế này, bạn không nói tôi cũng hiểu ý bạn.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cặp từ đúng để hoàn thành câu: 这道菜做法很简单，______也能学会。',
+            opts: ['不学 / 就', '不看菜谱 / 轻松', '不买 / 也', '不看菜谱 / 也'],
+            ans: 3,
+            exp: 'Cấu trúc chuẩn là “不 + V1 + 也 + V2”: “不看菜谱也能学会” (không xem công thức cũng học được).'
+          },
+          {
+            q: 'Câu nào sau đây dùng ĐÚNG cấu trúc “不……也……”?',
+            opts: [
+              '他不戴眼镜也看得清黑板上的字。',
+              '他没戴眼镜也看不清黑板。',
+              '他不戴眼镜所以看得清黑板。',
+              '他虽然戴眼镜也看得清黑板。'
+            ],
+            ans: 0,
+            exp: 'Chỉ câu A đúng cấu trúc “不……也……” mang nghĩa nhượng bộ: dù không đeo kính vẫn nhìn rõ chữ trên bảng.'
+          },
+          {
+            q: 'Sắp xếp ý nghĩa đúng cho câu “好朋友之间不需要每天聊天，感情也不会变淡。”:',
+            opts: [
+              'Bạn thân phải nhắn tin mỗi ngày mới không nhạt tình cảm.',
+              'Giữa bạn thân không cần trò chuyện mỗi ngày tình cảm cũng không phai nhạt.',
+              'Nếu không nhắn tin mỗi ngày thì bạn thân sẽ quên nhau.',
+              'Chỉ những người mới quen mới không cần trò chuyện mỗi ngày.'
+            ],
+            ans: 1,
+            exp: '“不需要……也……” nhấn mạnh rằng tình cảm bền chặt không phụ thuộc vào việc nhắn tin mỗi ngày.'
+          }
+        ]
+      },
+      {
+        title: '2. Câu nhượng bộ “尽管……，但是……”',
+        titleEn: '2. Concessive clause “尽管……，但是……”',
+        formula: '尽管 + A，但是 / 可是 / 还是 + B',
+        desc: '“尽管” nghĩa là “mặc dù, cho dù”, đứng trước sự thật đã xảy ra hoặc chắc chắn đúng, vế sau thường kết hợp với “但是 / 可是 / 还是” để nêu kết quả trái ngược với dự đoán thông thường. Sắc thái trang trọng hơn một chút so với “虽然”.',
+        descEn: '“尽管” introduces a real concession (even though), usually paired with “但是/可是/还是” in the main clause.',
+        tip: '💡 Mẹo phân biệt: “尽管” chỉ sự thật (đã/đang xảy ra), còn “不管” chỉ mọi giả định (bất kể A hay B). Không được đổi “尽管下大雨” thành “不管下大雨”.',
+        examples: [
+          ['尽管他们性格差别很大，但是感情一直非常好。', 'Jǐnguǎn tāmen xìnggé chābié hěn dà, dànshì gǎnqíng yìzhí fēicháng hǎo.', 'Mặc dù tính cách họ khác nhau nhiều, nhưng tình cảm vẫn luôn rất tốt đẹp.'],
+          ['尽管当时天下着大雨，他还是准时赶到了车站。', 'Jǐnguǎn dāngshí tiān xiàzhe dàyǔ, tā háishi zhǔnshí gǎndào le chēzhàn.', 'Mặc dù lúc đó trời đang mưa to, anh ấy vẫn đến ga đúng giờ.'],
+          ['尽管工作很累，她却从来没有放弃自己的梦想。', 'Jǐnguǎn gōngzuò hěn lèi, tā què cónglái méiyǒu fàngqì zìjǐ de mèngxiǎng.', 'Mặc dù công việc rất mệt, cô ấy chưa bao giờ từ bỏ ước mơ của mình.']
+        ],
+        drills: [
+          {
+            q: 'Chọn từ nối phù hợp: ______他刚刚毕业，经验还不算多，______工作非常认真负责。',
+            opts: ['不管 / 但是', '尽管 / 但是', '因为 / 所以', '除了 / 还是'],
+            ans: 1,
+            exp: '“Vừa mới tốt nghiệp, kinh nghiệm chưa nhiều” là sự thật, đối lập với “làm việc rất có trách nhiệm”, nên dùng “尽管……但是……”.'
+          },
+          {
+            q: 'Điểm khác nhau cơ bản giữa “尽管” và “不管” là gì?',
+            opts: [
+              '“尽管” đi với giả thiết chưa xảy ra; “不管” đi với sự thật.',
+              '“尽管” nêu sự thật (mặc dù); “不管” nêu mọi trường hợp (bất kể) và đi với 都/也.',
+              'Cả hai hoàn toàn giống nhau và luôn thay thế được cho nhau.',
+              '“尽管” chỉ dùng trong câu hỏi.'
+            ],
+            ans: 1,
+            exp: '“尽管” đi với sự thật cụ thể và thường ghép với “但是/还是”; “不管” đi với lựa chọn/đại từ nghi vấn và ghép với “都/也”.'
+          },
+          {
+            q: 'Chọn câu ĐÚNG ngữ pháp:',
+            opts: [
+              '尽管路很远，他都每天骑车上班。',
+              '尽管路很远，他但是每天骑车上班。',
+              '尽管路很远，但是他每天还是骑车上班。',
+              '尽管下不下雨，我们都要去。'
+            ],
+            ans: 2,
+            exp: 'Chủ ngữ đứng sau “但是” (但是他每天还是……) là tự nhiên và chuẩn xác; câu D dùng nghi vấn “下不下雨” thì phải dùng “不管”.'
+          }
+        ]
+      },
+      {
+        title: '3. Đại từ chỉ thị “此”',
+        titleEn: '3. Formal demonstrative pronoun “此”',
+        formula: '此 + 名词 / 介词 + 此（对此、因此、从此）',
+        desc: '“此” là đại từ chỉ thị mang phong cách văn viết/trang trọng, tương đương với “这 / 这个” (này, đây). Trong tiếng Trung hiện đại, “此” rất hay xuất hiện trong các cụm cố định như “对此” (đối với việc này), “因此” (vì vậy), “从此” (từ đó), “此时” (lúc này), “此外” (ngoài ra).',
+        descEn: '“此” is the formal/written equivalent of “这” (this), widely used in set expressions like 对此, 因此, 从此, and 此外.',
+        tip: '❌ Trong giao tiếp khẩu ngữ thân mật không nói “此苹果很甜” (nói “这个苹果很甜”). Hãy dùng “此” trong cụm cố định hoặc văn bản, thông báo.',
+        examples: [
+          ['我们对此次合作充满信心。', 'Wǒmen duì cǐcì hézuò chōngmǎn xìnxīn.', 'Chúng tôi tràn đầy tự tin vào lần hợp tác này.'],
+          ['那次谈话之后，他从此改变了自己的人生方向。', 'Nà cì tánhuà zhīhòu, tā cóngcǐ gǎibiàn le zìjǐ de rénshēng fāngxiàng.', 'Sau cuộc nói chuyện lần đó, từ đó anh ấy đã thay đổi hướng đi cuộc đời mình.'],
+          ['天气突然变冷，因此大家要多穿点衣服。', 'Tiānqì tūrán biàn lěng, yīncǐ dàjiā yào duō chuān diǎn yīfu.', 'Thời tiết đột ngột trở lạnh, vì vậy mọi người nên mặc thêm áo.']
+        ],
+        drills: [
+          {
+            q: 'Trong câu “公司决定延长假期，员工们______表示非常高兴。” nên điền cụm nào?',
+            opts: ['对此', '从此', '此外', '此人'],
+            ans: 0,
+            exp: '“对此” nghĩa là “đối với việc này / trước việc này”, phù hợp với “表示非常高兴” (bày tỏ rất vui mừng).'
+          },
+          {
+            q: 'Từ “此” tương đương với từ khẩu ngữ nào dưới đây?',
+            opts: ['那', '这', '谁', '哪'],
+            ans: 1,
+            exp: '“此” là dạng văn viết của “这” (này, đây).'
+          },
+          {
+            q: 'Chọn câu sử dụng “从此” tự nhiên nhất:',
+            opts: [
+              '从此桌子到那把椅子大约两米。',
+              '遇见她之后，我的生活从此变得丰富多彩。',
+              '从此这个颜色比那个颜色更好看。',
+              '我明天从此去北京出差。'
+            ],
+            ans: 1,
+            exp: '“从此” nghĩa là “từ đó về sau” (chỉ mốc thời gian trong quá khứ kéo dài đến sau này), không dùng chỉ khoảng cách.'
+          }
+        ]
+      },
+      {
+        title: '4. Phó từ thời gian “从来”',
+        titleEn: '4. Temporal adverb “从来”',
+        formula: 'S + 从来 + 不 / 没(有) + V / Adj',
+        desc: '“从来” nghĩa là “từ trước đến nay, xưa nay”, thường dùng trong câu PHỦ ĐỊNH với “不” (thói quen, tính cách, nguyên tắc) hoặc “没(有)” (trải nghiệm chưa từng xảy ra). Rất ít khi dùng đứng một mình trong câu khẳng định.',
+        descEn: '“从来” means "always / never" and is almost always used in negative sentences with 不 (habit/principle) or 没 (experience).',
+        tip: '❌ Đừng nói “我从来喜欢音乐” (sai!). Nếu muốn nói khẳng định “xưa nay tôi luôn thích”, hãy dùng “一直以来” hoặc “一向”.',
+        examples: [
+          ['他是一个守信用的人，约会从来不迟到。', 'Tā shì yí gè shǒu xìnyòng de rén, yuēhuì cónglái bù chídào.', 'Anh ấy là người giữ chữ tín, hẹn hò chưa bao giờ đi muộn.'],
+          ['我从来没想过会在异国他乡遇见老同学。', 'Wǒ cónglái méi xiǎngguò huì zài yìguó tāxiāng yùjiàn lǎo tóngxué.', 'Tôi chưa từng nghĩ sẽ gặp lại bạn học cũ ở nơi đất khách quê người.'],
+          ['尽管遇到很多困难，她从来没有说过放弃。', 'Jǐnguǎn yùdào hěn duō kùnnan, tā cónglái méiyǒu shuōguò fàngqì.', 'Dù gặp nhiều khó khăn, cô ấy chưa từng nói lời bỏ cuộc.']
+        ],
+        drills: [
+          {
+            q: 'Điền từ đúng: 小明胃不太好，______不喝冰饮料。',
+            opts: ['从来', '刚才', '忽然', '当时'],
+            ans: 0,
+            exp: '“从来不……” nhấn mạnh thói quen từ trước tới nay không bao giờ uống đồ đá.'
+          },
+          {
+            q: 'Phân biệt “从来不” và “从来没”: Chọn câu ĐÚNG.',
+            opts: [
+              '我从来不吃过正宗的北京烤鸭。',
+              '我从来没吃过正宗的北京烤鸭。',
+              '他从来没喜欢吃辣的。',
+              '她从来爱笑。'
+            ],
+            ans: 1,
+            exp: 'Với trải nghiệm chưa từng làm (“吃过”), phải dùng “从来没”. “从来不” dùng cho thói quen/ý muốn chủ quan.'
+          },
+          {
+            q: 'Sửa câu sai “她从来早起跑步” thành câu đúng tự nhiên:',
+            opts: [
+              '她从来不早起跑步。',
+              '她从来很早起跑步。',
+              '她从来已经早起跑步。',
+              '她从来刚早起跑步。'
+            ],
+            ans: 0,
+            exp: '“从来” đi với câu phủ định “不” để chỉ thói quen không bao giờ dậy sớm chạy bộ.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['在人生最好的年纪遇见你，我真的觉得刚刚好。', 'Zài rénshēng zuì hǎo de niánjì yùjiàn nǐ, wǒ zhēn de juéde gānggāng hǎo.', 'Gặp được bạn ở độ tuổi đẹp nhất của cuộc đời, tôi thật sự thấy đúng lúc biết bao.', 'Meeting you at the best age of life really feels just right.', 'Nhắn tin kỷ niệm hoặc bày tỏ tình cảm', ['人生', '遇见'], 'Câu cảm xúc tự nhiên'],
+      ['真正的浪漫不需要昂贵的礼物，一盒巧克力也很让人感动。', 'Zhēnzhèng de làngmàn bù xūyào ángguì de lǐwù, yì hé qiǎokèlì yě hěn ràng rén gǎndòng.', 'Sự lãng mạn đích thực không cần quà đắt tiền, một hộp sô-cô-la cũng đủ khiến người ta cảm động.', 'True romance does not need expensive gifts; a box of chocolate is touching too.', 'Trò chuyện về tình yêu với bạn bè', ['浪漫', '巧克力', '感动'], '不……也……'],
+      ['尽管我们性格不同，但从此以后一直是彼此最好的支持。', 'Jǐnguǎn wǒmen xìnggé bùtóng, dàn cóngcǐ yǐhòu yìzhí shì bǐcǐ zuì hǎo de zhīchí.', 'Mặc dù tính cách khác nhau, nhưng từ đó về sau chúng mình luôn là chỗ dựa tốt nhất của nhau.', 'Although our personalities differ, from then on we have always been each other\'s best support.', 'Viết lời chúc sinh nhật cho bạn thân', ['尽管', '性格', '从此', '支持'], '尽管……，但……'],
+      ['他从来不吝啬微笑，幽默的性格总能吸引身边的朋友。', 'Tā cónglái bú lìnsè wēixiào, yōumò de xìnggé zǒng néng xīyǐn shēnbiān de péngyou.', 'Cậu ấy chưa bao giờ tiết kiệm nụ cười, tính cách hài hước luôn thu hút bạn bè xung quanh.', 'He is never stingy with smiles; his humorous personality always attracts friends.', 'Nhận xét về một người bạn tích cực', ['从来', '幽默', '性格', '吸引'], '从来不……'],
+      ['好的感情需要相互理解和耐心，而不是一味要求对方。', 'Hǎo de gǎnqíng xūyào xiānghù lǐjiě hé nàixīn, ér bú shì yíwèi yāoqiú duìfāng.', 'Tình cảm tốt đẹp cần sự thấu hiểu và kiên nhẫn lẫn nhau, chứ không phải chỉ biết đòi hỏi đối phương.', 'A good relationship needs mutual understanding and patience, not constant demands.', 'Tâm sự chia sẻ kinh nghiệm yêu đương', ['感情', '相互', '理解', '耐心', '对方'], 'Cấu trúc đối chiếu'],
+      ['幸好当时我没有错过那个机会，不然一定会后悔很久。', 'Xìnghǎo dāngshí wǒ méiyǒu cuòguò nàge jīhuì, bùrán yídìng huì hòuhuǐ hěn jiǔ.', 'May mà lúc đó tôi không bỏ lỡ cơ hội ấy, nếu không chắc chắn sẽ hối hận rất lâu.', 'Luckily I did not miss that opportunity back then, or I would have regretted it for a long time.', 'Hồi tưởng lại một bước ngoặt cuộc đời', ['当时', '错过'], 'Câu hồi tưởng'],
+      ['祝你们爱情甜蜜，日子越过越精彩！', 'Zhù nǐmen àiqíng tiánmì, rìzi yuè guò yuè jīngcǎi!', 'Chúc tình yêu của hai bạn ngọt ngào, cuộc sống ngày càng rực rỡ!', 'Wishing you a sweet love and an ever more wonderful life!', 'Chúc mừng đám cưới / kỷ niệm của bạn', ['祝', '爱情', '日子', '精彩'], '越……越……'],
+      ['能有共同的目标并双向奔赴，是人生最幸运的事。', 'Néng yǒu gòngtóng de mùbiāo bìng shuāngxiàng bēnfù, shì rénshēng zuì xìngyùn de shì.', 'Có chung mục tiêu và cùng hướng về nhau là điều may mắn nhất trong cuộc đời.', 'Having a shared goal and moving toward each other is the luckiest thing in life.', 'Đăng caption ảnh đôi hoặc kỷ niệm', ['共同', '双向奔赴', '人生', '幸运'], 'Level-up idiom'],
+      ['我们对此非常珍惜，因为真正的友情从来不怕时间的考验。', 'Wǒmen duì cǐ fēicháng zhēnxī, yīnwèi zhēnzhèng de yǒuqíng cónglái bú pà shíjiān de kǎoyàn.', 'Chúng tôi vô cùng trân trọng điều này, vì tình bạn chân chính chưa bao giờ sợ thử thách của thời gian.', 'We cherish this deeply, because true friendship is never afraid of the test of time.', 'Viết lưu bút hoặc chia tay tốt nghiệp', ['此', '珍惜', '友情', '从来'], '此 / 从来不']
+    ],
+    dialogue: {
+      scene: 'Quán cà phê: Dương Đồng Lạc và Bạch Gia Nguyệt trò chuyện về tình yêu và tình bạn',
+      lines: [
+        { spk: 'A', name: '白家月', zh: '你和女朋友在一起两年了吧？觉得她最吸引你的地方是什么？', py: 'Nǐ hé nǚpéngyou zài yìqǐ liǎng nián le ba? Juéde tā zuì xīyǐn nǐ de dìfang shì shénme?', vi: 'Cậu và bạn gái quen nhau hai năm rồi nhỉ? Cậu thấy điểm gì ở cô ấy thu hút cậu nhất?' },
+        { spk: 'B', name: '杨同乐', zh: '她的性格很阳光，而且特别有耐心。尽管我有时工作忙得顾不上陪她，但是她从来不抱怨。', py: 'Tā de xìnggé hěn yángguāng, érqiě tèbié yǒu nàixīn. Jǐnguǎn wǒ yǒushí gōngzuò máng de gùbushàng péi tā, dànshì tā cónglái bú bàoyuàn.', vi: 'Tính cô ấy rất rạng rỡ và đặc biệt kiên nhẫn. Dù đôi lúc mình bận việc chẳng kịp ở bên cô ấy, nhưng cô ấy chưa bao giờ than phiền.' },
+        { spk: 'A', name: '白家月', zh: '真让人羡慕！我一直觉得，好的感情不用天天说浪漫的话，相互理解就很幸福。', py: 'Zhēn ràng rén xiànmù! Wǒ yìzhí juéde, hǎo de gǎnqíng búyòng tiāntiān shuō làngmàn de huà, xiānghù lǐjiě jiù hěn xìngfú.', vi: 'Đáng ngưỡng mộ thật đấy! Mình vẫn luôn nghĩ, tình cảm tốt không cần ngày nào cũng nói lời lãng mạn, thấu hiểu lẫn nhau đã rất hạnh phúc rồi.' },
+        { spk: 'B', name: '杨同乐', zh: '没错！对了，下个月她生日，我准备送她一盒她最喜欢的黑巧克力，再写张卡片。', py: 'Méicuò! Duìle, xià gè yuè tā shēngrì, wǒ zhǔnbèi sòng tā yì hé tā zuì xǐhuan de hēi qiǎokèlì, zài xiě zhāng kǎpiàn.', vi: 'Đúng thế! À đúng rồi, tháng sau là sinh nhật cô ấy, mình định tặng một hộp sô-cô-la đen cô ấy thích nhất, rồi viết thêm tấm thiệp.' },
+        { spk: 'A', name: '白家月', zh: '这个主意很贴心！祝你们的感情越来越深，永远像现在一样美好！', py: 'Zhè ge zhǔyi hěn tiēxīn! Zhù nǐmen de gǎnqíng yuèláiyuè shēn, yǒngyuǎn xiàng xiànzài yíyàng měihǎo!', vi: 'Ý tưởng này chu đáo quá! Chúc tình cảm hai bạn ngày càng sâu đậm, mãi tốt đẹp như bây giờ nhé!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A: “我们下周末去参加王一飞的婚礼吧！” — B trả lời thế nào là tự nhiên nhất?',
+        opts: ['好啊，我早就想当面祝他们幸福了！', '没关系，你的巧克力很甜。', '对不起，从来没见过。', '尽管很远，我也不去了。'],
+        ans: 0,
+        exp: 'Khi bạn rủ đi dự đám cưới, lời đáp tự nhiên và lịch sự nhất là đồng ý và bày tỏ muốn trực tiếp chúc phúc (“当面祝他们幸福”).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn cặp từ liên kết đúng: ______天气不太好，______大家还是开心地完成了郊游。',
+        opts: ['不管 / 但是', '尽管 / 但是', '因为 / 但是', '除非 / 所以'],
+        ans: 1,
+        exp: 'Sự thật “thời tiết không tốt” trái ngược với kết quả “vẫn vui vẻ hoàn thành chuyến dã ngoại”, nên dùng “尽管……但是……”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ đúng để điền vào câu: 第一天去新公司报到，经理给我留下了很好的______。',
+        opts: ['责任', '印象', '巧克力', '友情'],
+        ans: 1,
+        exp: 'Cụm cố định là “给……留下好印象” (để lại ấn tượng tốt cho ai).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn WeChat: “昨天谢谢你帮我整理资料，当时我急得都不知道怎么办了。改天我请你喝奶茶，千万别拒绝啊！” — Vì sao người gửi muốn mời trà sữa?',
+        opts: [
+          'Vì hôm nay là ngày lễ Tình nhân.',
+          'Vì muốn cảm ơn đối phương đã giúp sắp xếp tài liệu lúc đang gấp.',
+          'Vì hai người mới quen nhau và chưa từng nói chuyện.',
+          'Vì người gửi muốn từ chối một lời mời.'
+        ],
+        ans: 1,
+        exp: 'Nội dung tin nhắn nói rõ “谢谢你帮我整理资料，当时我急得都不知道怎么办了”, thể hiện lòng biết ơn khi được giúp lúc gấp.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Cụm từ hiện đại “双向奔赴” trong tình yêu và tình bạn có nghĩa là gì?',
+        opts: [
+          'Hai người chia tay nhau đi hai hướng khác nhau.',
+          'Cả hai bên đều chủ động nỗ lực, hướng về nhau.',
+          'Chỉ một người âm thầm hy sinh cho người kia.',
+          'Hai người cùng chạy bộ mỗi buổi sáng.'
+        ],
+        ans: 1,
+        exp: '“双向奔赴” là thành ngữ mạng tích cực chỉ mối quan hệ lành mạnh khi cả hai phía đều chân thành và nỗ lực vì nhau.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào sử dụng “从来” ĐÚNG ngữ pháp?',
+        opts: [
+          '他从来很积极地参加活动。',
+          '我从来没去过哈尔滨。',
+          '她从来喜欢吃黑巧克力。',
+          '我们从来明天见面吧。'
+        ],
+        ans: 1,
+        exp: '“从来” đi với phủ định “不” hoặc “没”. Chỉ có “我从来没去过哈尔滨” đúng ngữ pháp.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “幸运” và “幸福”: Điền đúng vào hai chỗ trống: “能遇见你真是我的______，跟你在一起的日子非常______。”',
+        opts: ['幸福 / 幸运', '幸运 / 幸福', '浪漫 / 幽默', '耐心 / 感动'],
+        ans: 1,
+        exp: '“幸运” nhấn mạnh sự may mắn ngẫu nhiên khi gặp được nhau; “幸福” nhấn mạnh cảm giác viên mãn, ấm áp khi ở bên nhau.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “别难过了，这次面试没通过没关系。” — B nói thế nào phù hợp với bài học?',
+        opts: ['谢谢你的安慰，我会保持积极心态，不错过下一次机会！', '从此我永远不找工作了。', '你性格太幽默了，我生气了。', '这盒巧克力太苦了。'],
+        ans: 0,
+        exp: 'Phản hồi tích cực, tự nhiên và kết hợp đúng từ vựng bài học (“积极”, “错过”).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “李文性格内向，而杨同乐非常幽默。尽管两人性格不同，但他们有共同的音乐爱好，从此成了好朋友。” — Điều gì giúp hai người trở thành bạn tốt?',
+        opts: [
+          'Vì họ có cùng tính cách hướng ngoại.',
+          'Vì họ sống cùng một thành phố từ nhỏ.',
+          'Vì họ có chung sở thích âm nhạc.',
+          'Vì họ làm chung một công ty.'
+        ],
+        ans: 2,
+        exp: 'Đoạn văn nêu rõ “但他们有共同的音乐爱好，从此成了好朋友”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Trong văn viết, cụm “我们对______表示热烈欢迎” dùng “此” như thế nào?',
+        opts: ['此', '从此', '此外', '对此'],
+        ans: 3,
+        exp: 'Cấu trúc “对……表示……” cần đại từ chỉ việc/đối tượng vừa nêu, nên “对此” (đối với điều này) là chuẩn nhất.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi muốn khen hai người mới gặp lần đầu mà đã nói chuyện rất hợp nhau, người Trung Quốc hay dùng từ nào?',
+        opts: ['磨合', '投缘', '负责', '后悔'],
+        ans: 1,
+        exp: '“聊得特别投缘” nghĩa là nói chuyện cực kỳ hợp cạ, tâm đầu ý hợp ngay từ lần gặp đầu.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ “幽默” thích hợp nhất để miêu tả điều gì?',
+        opts: ['Một hộp bánh sô-cô-la ngọt', 'Tính cách hay pha trò, dí dỏm khiến mọi người vui vẻ', 'Một ngày trời nắng ấm áp', 'Một nhiệm vụ công việc nặng nhọc'],
+        ans: 1,
+        exp: '“幽默” (hài hước, dí dỏm) dùng miêu tả tính cách, lời nói hoặc phong cách giao tiếp.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu rút gọn “不……也……”: “这份礼物很实用，______包装______很好看。”',
+        opts: ['即使 / 但', '不 / 也', '不用 / 也', '尽管 / 就'],
+        ans: 2,
+        exp: '“不用包装也很好看” (không cần gói lại cũng rất đẹp) dùng cấu trúc rút gọn “不用……也……” tự nhiên nhất.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc câu: “很多人以为只有送昂贵礼物才叫浪漫，其实对相爱的人来说，生活中的耐心与理解才是最打动人心的。” — Quan điểm của tác giả là gì?',
+        opts: [
+          'Tình yêu bắt buộc phải có quà đắt tiền.',
+          'Sự kiên nhẫn và thấu hiểu trong đời thường mới là điều cảm động nhất.',
+          'Con người không cần sự lãng mạn trong cuộc sống.',
+          'Quà tặng hoàn toàn vô nghĩa với mọi người.'
+        ],
+        ans: 1,
+        exp: 'Câu sau từ “其实” nhấn mạnh thông điệp chính: “生活中的耐心与理解才是最打动人心的”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “谢谢你一直这么耐心地教我中文！” — B đáp lại tự nhiên nhất là:',
+        opts: ['你太客气了，好朋友之间相互帮助是应该的！', '你从来不认真学。', '我实在太感动了，你走吧。', '那你给我买张机票。'],
+        ans: 0,
+        exp: 'Câu đáp vừa khiêm tốn, thân thiện lại dùng đúng từ “相互” (lẫn nhau).'
+      }
+    ]
+  },
+  {
+    id: 10,
+    level: 'hsk4',
+    titleZh: '南方不懂北方的冷',
+    titleVi: 'Người miền Nam không hiểu cái lạnh miền Bắc',
+    titleEn: 'The South does not understand Northern cold',
+    pages: '107–118',
+    topic: 'Khí hậu, môi trường và khác biệt trong đời sống miền Nam – miền Bắc',
+    objectives: [
+      'Trao đổi về mối quan hệ giữa khí hậu, môi trường và cuộc sống',
+      'Trình bày tầm quan trọng và cách bảo vệ môi trường',
+      'Tìm hiểu khác biệt khí hậu và đời sống xã hội giữa miền Nam và miền Bắc Trung Quốc'
+    ],
+    words: [
+      ['寒假', 'hánjià', 'n.', 'Kỳ nghỉ đông', 'winter vacation', '今年寒假我打算去哈尔滨看冰雕。', 'Jīnnián hánjià wǒ dǎsuàn qù Hā\'ěrbīn kàn bīngdiāo.', 'Kỳ nghỉ đông năm nay tôi định đi Cáp Nhĩ Tân xem điêu khắc băng.'],
+      ['暖和', 'nuǎnhuo', 'adj.', 'Ấm áp', 'warm', '北方的冬天虽然冷，但是屋里有暖气，非常暖和。', 'Běifāng de dōngtiān suīrán lěng, dànshì wū lǐ yǒu nuǎnqì, fēicháng nuǎnhuo.', 'Mùa đông miền Bắc tuy lạnh, nhưng trong nhà có hệ thống sưởi nên rất ấm áp.'],
+      ['摄氏度', 'shèshìdù', 'n.', 'Độ C', 'degrees Celsius', '今天北京的最低气温降到了零下十摄氏度。', 'Jīntiān Běijīng de zuìdī qìwēn jiàngdào le língxià shí shèshìdù.', 'Nhiệt độ thấp nhất ở Bắc Kinh hôm nay giảm xuống âm 10 độ C.'],
+      ['受不了', 'shòubuliǎo', 'v.', 'Không chịu nổi', 'cannot stand, unbearable', '南方的冬天又湿又冷，北方人有时候也受不了。', 'Nánfāng de dōngtiān yòu shī yòu lěng, běifāngrén yǒushíhou yě shòubuliǎo.', 'Mùa đông miền Nam vừa ẩm vừa lạnh, người miền Bắc đôi khi cũng không chịu nổi.'],
+      ['举办', 'jǔbàn', 'v.', 'Tổ chức', 'to hold, to host', '这座城市每年冬天都会举办冰雪节。', 'Zhè zuò chéngshì měi nián dōngtiān dōu huì jǔbàn bīngxuě jié.', 'Thành phố này mỗi mùa đông đều tổ chức lễ hội băng tuyết.'],
+      ['各种', 'gèzhǒng', 'pron.', 'Các loại, đủ loại', 'all kinds of, various', '北方冬天街头有各种热腾腾的小吃。', 'Běifāng dōngtiān jiētóu yǒu gèzhǒng rèténgténg de xiǎochī.', 'Mùa đông miền Bắc trên phố có đủ loại đồ ăn vặt nóng hổi.'],
+      ['公里', 'gōnglǐ', 'm.', 'Ki-lô-mét', 'kilometer', '从市中心到机场大约有三十公里。', 'Cóng shì zhōngxīn dào jīchǎng dàyuē yǒu sānshí gōnglǐ.', 'Từ trung tâm thành phố đến sân bay khoảng ba mươi ki-lô-mét.'],
+      ['此外', 'cǐwài', 'conj.', 'Ngoài ra', 'in addition, besides', '这里风景优美，此外交通也非常方便。', 'Zhèlǐ fēngjǐng yōuměi, cǐwài jiāotōng yě fēicháng fāngbiàn.', 'Nơi này phong cảnh tươi đẹp, ngoài ra giao thông cũng rất thuận tiện.'],
+      ['方言', 'fāngyán', 'n.', 'Phương ngữ, tiếng địa phương', 'dialect', '广东的方言跟北方的方言差别非常大。', 'Guǎngdōng de fāngyán gēn běifāng de fāngyán chābié fēicháng dà.', 'Phương ngữ Quảng Đông khác biệt rất lớn với phương ngữ miền Bắc.'],
+      ['普通话', 'pǔtōnghuà', 'n.', 'Tiếng Phổ thông', 'Mandarin Chinese', '为了方便交流，大家一般都说普通话。', 'Wèile fāngbiàn jiāoliú, dàjiā yìbān dōu shuō pǔtōnghuà.', 'Để tiện giao tiếp, mọi người thường nói tiếng Phổ thông.'],
+      ['误会', 'wùhuì', 'v./n.', 'Hiểu lầm', 'to misunderstand; misunderstanding', '因为方言不通，刚才差点儿造成了一场误会。', 'Yīnwèi fāngyán bùtōng, gāngcái chàdiǎnr zàochéng le yì chǎng wùhuì.', 'Vì bất đồng phương ngữ, lúc nãy suýt chút nữa đã gây ra hiểu lầm.'],
+      ['节约', 'jiéyuē', 'v.', 'Tiết kiệm', 'to save, to conserve', '我们应该养成节约用水用电的好习惯。', 'Wǒmen yīnggāi yǎngchéng jiéyuē yòngshuǐ yòngdiàn de hǎo xíguàn.', 'Chúng ta nên rèn thói quen tốt là tiết kiệm điện nước.'],
+      ['资源', 'zīyuán', 'n.', 'Tài nguyên', 'resource', '地球上的水资源并不是取之不尽的。', 'Dìqiú shàng de shuǐ zīyuán bìng bú shì qǔ zhī bú jìn de.', 'Tài nguyên nước trên Trái đất không phải là vô tận.'],
+      ['垃圾', 'lājī', 'n.', 'Rác', 'garbage, trash', '请不要在公园里乱扔垃圾。', 'Qǐng búyào zài gōngyuán lǐ luàn rēng lājī.', 'Xin đừng vứt rác bừa bãi trong công viên.'],
+      ['环保', 'huánbǎo', 'n./adj.', 'Bảo vệ môi trường; thân thiện môi trường', 'environmental protection; eco-friendly', '现在越来越多人购物时都会自带环保袋。', 'Xiànzài yuèláiyuè duō rén gòuwù shí dōu huì zìdài huánbǎo dài.', 'Bây giờ ngày càng nhiều người tự mang túi thân thiện môi trường khi đi mua sắm.'],
+      ['分类', 'fēnlèi', 'v./n.', 'Phân loại', 'to classify, to sort', '每天出门前，我都会把垃圾做好分类。', 'Měitiān chūmén qián, wǒ dōu huì bǎ lājī zuòhǎo fēnlèi.', 'Mỗi ngày trước khi ra ngoài, tôi đều phân loại rác cẩn thận.'],
+      ['小伙子', 'xiǎohuǒzi', 'n.', 'Chàng trai trẻ', 'young man, lad', '这个小伙子特别热情，还帮我们指了路。', 'Zhège xiǎohuǒzi tèbié rèqíng, hái bāng wǒmen zhǐ le lù.', 'Chàng trai trẻ này rất nhiệt tình, còn chỉ đường giúp chúng tôi.'],
+      ['温度', 'wēndù', 'n.', 'Nhiệt độ', 'temperature', '早晚温度变化很大，记得多带一件外套。', 'Zǎowǎn wēndù biànhuà hěn dà, jìde duō dài yí jiàn wàitào.', 'Nhiệt độ sáng tối thay đổi rất lớn, nhớ mang thêm một chiếc áo khoác.'],
+      ['气温', 'qìwēn', 'n.', 'Nhiệt độ không khí', 'air temperature', '明天开始降温，气温要降十度左右。', 'Míngtiān kāishǐ jiàngwēn, qìwēn yào jiàng shí dù zuǒyòu.', 'Ngày mai bắt đầu trở lạnh, nhiệt độ sẽ giảm khoảng 10 độ.'],
+      ['零下', 'língxià', 'n.', 'Dưới 0 độ, âm (nhiệt độ)', 'below zero', '零下二十度的时候，外面呼出的气都会变成白雾。', 'Língxià èrshí dù de shíhou, wàimiàn hūchū de qì dōu huì biànchéng báiwù.', 'Khi trời âm 20 độ, hơi thở ra ngoài đều biến thành sương trắng.'],
+      ['度', 'dù', 'm./n.', 'Độ (nhiệt độ)', 'degree', '室内的温度保持在二十度左右最舒服。', 'Shìnèi de wēndù bǎochí zài èrshí dù zuǒyòu zuì shūfu.', 'Nhiệt độ trong phòng giữ ở khoảng 20 độ là thoải mái nhất.'],
+      ['厚', 'hòu', 'adj.', 'Dày', 'thick', '去北方过冬，一定要穿厚厚的羽绒服。', 'Qù běifāng guòdōng, yídìng yào chuān hòuhòu de yǔróngfú.', 'Đi miền Bắc trú đông nhất định phải mặc áo phao lông vũ thật dày.'],
+      ['暖气', 'nuǎnqì', 'n.', 'Hệ thống sưởi, máy sưởi', 'heating, radiator', '北京一般每年十一月十五号开始供暖气。', 'Běijīng yìbān měi nián shíyī yuè shíwǔ hào kāishǐ gōng nuǎnqì.', 'Bắc Kinh thường bắt đầu cấp sưởi vào ngày 15 tháng 11 hằng năm.'],
+      ['气候', 'qìhòu', 'n.', 'Khí hậu', 'climate', '中国南北方的气候差异非常明显。', 'Zhōngguó nánběifāng de qìhòu chāyì fēicháng míngxiǎn.', 'Sự khác biệt khí hậu giữa miền Nam và miền Bắc Trung Quốc rất rõ rệt.'],
+      ['干燥', 'gānzào', 'adj.', 'Khô ráo, hanh khô', 'dry, arid', '北方的冬天比较干燥，要多喝水注意保湿。', 'Běifāng de dōngtiān bǐjiào gānzào, yào duō hē shuǐ zhùyì bǎoshī.', 'Mùa đông miền Bắc khá hanh khô, cần uống nhiều nước và chú ý dưỡng ẩm.'],
+      ['温差', 'wēnchā', 'n.', 'Chênh lệch nhiệt độ', 'temperature difference', '室内和室外的温差有时能达到三十度。', 'Shìnèi hé shìwài de wēnchā yǒushí néng dádào sānshí dù.', 'Chênh lệch nhiệt độ trong nhà và ngoài trời đôi khi lên tới 30 độ.'],
+      ['适应', 'shìyìng', 'v.', 'Thích nghi, thích ứng', 'to adapt to, to get used to', '住了两个星期后，我慢慢适应了这里的生活。', 'Zhù le liǎng gè xīngqī hòu, wǒ mànman shìyìng le zhèlǐ de shēnghuó.', 'Sau khi sống hai tuần, tôi đã từ từ thích nghi với cuộc sống ở đây.'],
+      ['提前', 'tíqián', 'adv./v.', 'Trước (thời hạn), sớm hơn', 'in advance, ahead of time', '寒假火车票很紧张，一定要提前买。', 'Hánjià huǒchēpiào hěn jǐnzhāng, yídìng yào tíqián mǎi.', 'Vé tàu kỳ nghỉ đông rất khan hiếm, nhất định phải mua trước.'],
+      ['植物', 'zhíwù', 'n.', 'Thực vật, cây cối', 'plant, vegetation', '阳台上的植物需要定期浇水和晒太阳。', 'Yángtái shàng de zhíwù xūyào dìngqī jiāoshuǐ hé shài tàiyáng.', 'Cây cối ngoài ban công cần được tưới nước và phơi nắng định kỳ.'],
+      ['拒绝', 'jùjué', 'v.', 'Từ chối', 'to refuse, to reject', '为了环保，我们可以拒绝使用一次性塑料袋。', 'Wèile huánbǎo, wǒmen kěyǐ jùjué shǐyòng yícìxìng sùliàodài.', 'Để bảo vệ môi trường, chúng ta có thể từ chối dùng túi ni-lông một lần.'],
+      ['浪费', 'làngfèi', 'v.', 'Lãng phí', 'to waste', '粮食来之不易，我们不能随便浪费。', 'Liángshi láizhī-búyì, wǒmen bùnéng suíbiàn làngfèi.', 'Lương thực không dễ mà có, chúng ta không được lãng phí bừa bãi.'],
+      ['后悔', 'hòuhuǐ', 'v.', 'Hối hận', 'to regret', '没听妈妈的话多穿点衣服，出门就后悔了。', 'Méi tīng māma de huà duō chuān diǎn yīfu, chūmén jiù hòuhuǐ le.', 'Không nghe lời mẹ mặc thêm áo, vừa ra khỏi cửa đã hối hận ngay.'],
+      ['而', 'ér', 'conj.', 'Mà, còn, nhưng', 'while, yet, and', '南方人冬天爱喝汤，而北方人更喜欢吃饺子。', 'Nánfāngrén dōngtiān ài hē tāng, ér běifāngrén gèng xǐhuan chī jiǎozi.', 'Người miền Nam mùa đông thích uống canh, còn người miền Bắc thích ăn sủi cảo hơn.'],
+      ['再次', 'zàicì', 'adv.', 'Một lần nữa, lại', 'once again, once more', '我再次提醒大家，出门一定要注意保暖。', 'Wǒ zàicì tíxǐng dàjiā, chūmén yídìng yào zhùyì bǎonuǎn.', 'Tôi xin nhắc lại mọi người một lần nữa, ra ngoài nhất định phải chú ý giữ ấm.'],
+      ['光', 'guāng', 'adv.', 'Chỉ, chỉ riêng', 'only, merely', '光穿一件毛衣在零下十度的外面肯定不够。', 'Guāng chuān yí jiàn máoyī zài língxià shí dù de wàimiàn kěndìng búgòu.', 'Chỉ mặc một chiếc áo len ở ngoài trời âm 10 độ thì chắc chắn không đủ.'],
+      ['绿色', 'lǜsè', 'adj./n.', 'Màu xanh lá; xanh sạch', 'green; eco-friendly', '越来越多年轻人选择骑共享单车绿色出行。', 'Yuèláiyuè duō niánqīngrén xuǎnzé qí gòngxiǎng dānchē lǜsè chūxíng.', 'Ngày càng nhiều người trẻ chọn đi xe đạp chia sẻ để di chuyển xanh.'],
+      ['环境', 'huánjìng', 'n.', 'Môi trường', 'environment', '保护环境是我们每个人的责任。', 'Bǎohù huánjìng shì wǒmen měi gè rén de zérèn.', 'Bảo vệ môi trường là trách nhiệm của mỗi người chúng ta.'],
+      ['空气', 'kōngqì', 'n.', 'Không khí', 'air', '下完雪之后，早晨的空气特别清新。', 'Xià wán xuě zhīhòu, zǎoshang de kōngqì tèbié qīngxīn.', 'Sau khi tuyết rơi xong, không khí buổi sáng đặc biệt trong lành.'],
+      ['北方', 'běifāng', 'n.', 'Miền Bắc', 'the North', '很多南方学生第一次去北方都会被大雪吸引。', 'Hěn duō nánfāng xuéshēng dì-yī cì qù běifāng dōu huì bèi dàxuě xīyǐn.', 'Nhiều sinh viên miền Nam lần đầu ra miền Bắc đều bị tuyết lớn thu hút.'],
+      ['南方', 'nánfāng', 'n.', 'Miền Nam', 'the South', '南方的春天通常来得比北方早得多。', 'Nánfāng de chūntiān tōngcháng lái de bǐ běifāng zǎo de duō.', 'Mùa xuân ở miền Nam thường đến sớm hơn miền Bắc rất nhiều.']
+    ],
+    levelUpWords: [
+      ['湿冷', 'shīlěng', 'adj.', 'Lạnh ẩm, buốt giá', 'damp cold', '北方是干冷，南方是湿冷，冷得感觉完全不一样。', 'Běifāng shì gānlěng, nánfāng shì shīlěng, lěng de gǎnjué wánquán bù yíyàng.', 'Miền Bắc lạnh khô, miền Nam lạnh ẩm, cảm giác lạnh hoàn toàn khác nhau.', 'Từ khóa kinh điển trên mạng Trung Quốc khi so sánh mùa đông hai miền Nam–Bắc.'],
+      ['物理攻击', 'wùlǐ gōngjī', 'phr.', 'Tấn công vật lý (ví lạnh khô)', 'physical attack (humorous for dry cold)', '网友开玩笑说，北方的冷是物理攻击，南方的冷是魔法攻击。', 'Wǎngyǒu kāiwánxiào shuō, běifāng de lěng shì wùlǐ gōngjī, nánfāng de lěng shì mófǎ gōngjī.', 'Cư dân mạng đùa rằng lạnh miền Bắc là tấn công vật lý, lạnh miền Nam là tấn công phép thuật.', 'Cách nói hài hước cực phổ biến của giới trẻ Trung Quốc về thời tiết hai miền.'],
+      ['低碳生活', 'dītàn shēnghuó', 'n.', 'Lối sống ít carbon (sống xanh)', 'low-carbon lifestyle', '随手关灯、少用塑料袋都是低碳生活的表现。', 'Suíshǒu guāndēng, shǎo yòng sùliàodài dōu shì dītàn shēnghuó de biǎoxiàn.', 'Tiện tay tắt đèn, ít dùng túi ni-lông đều là biểu hiện của lối sống ít carbon.', 'Thuật ngữ chuẩn HSK 5 về môi trường, rất hay dùng trong bài viết/thuyết trình.'],
+      ['垃圾分类', 'lājī fēnlèi', 'n.', 'Phân loại rác thải', 'waste sorting / garbage classification', '上海推行垃圾分类以后，大家环保意识提高了很多。', 'Shànghǎi tuīxíng lājī fēnlèi yǐhòu, dàjiā huánbǎo yìshí tígāo le hěn duō.', 'Sau khi Thượng Hải triển khai phân loại rác, ý thức bảo vệ môi trường của mọi người tăng lên nhiều.', 'Cụm từ đời sống cực kỳ thiết thực ở các thành phố lớn Trung Quốc.'],
+      ['羽绒服', 'yǔróngfú', 'n.', 'Áo phao lông vũ', 'down jacket', '在零下十几度的天气里，没有羽绒服根本不敢出门。', 'Zài língxià shí jǐ dù de tiānqì lǐ, méiyǒu yǔróngfú gēnběn bùgǎn chūmén.', 'Trời âm mười mấy độ, không có áo phao lông vũ căn bản không dám ra đường.', 'Vật bất ly thân khi du học hoặc du lịch miền Bắc Trung Quốc vào mùa đông.'],
+      ['一次性餐具', 'yícìxìng cānjù', 'n.', 'Đồ ăn dùng một lần (đũa/hộp nhựa)', 'disposable tableware', '点外卖的时候我会备注不需要一次性餐具。', 'Diǎn wàimài de shíhou wǒ huì bèizhù bù xūyào yícìxìng cānjù.', 'Khi đặt đồ ăn online mình thường ghi chú không cần đũa thìa dùng một lần.', 'Tình huống thực tế khi đặt Meituan/Ele.me và muốn sống xanh.'],
+      ['保温杯', 'bǎowēnbēi', 'n.', 'Bình giữ nhiệt', 'thermos bottle', '冬天随身带个保温杯，随时都能喝到热水。', 'Dōngtiān suíshēn dài gè bǎowēnbēi, suíshí dōu néng hē dào rèshuǐ.', 'Mùa đông mang theo bình giữ nhiệt, lúc nào cũng có nước nóng để uống.', 'Món đồ quen thuộc bậc nhất của người Trung Quốc mỗi khi trời lạnh.'],
+      ['供暖', 'gōngnuǎn', 'v.', 'Cấp sưởi, bật hệ thống sưởi', 'to supply central heating', '北方每年冬天都会集中供暖，南方的屋里却通常没有。', 'Běifāng měi nián dōngtiān dōu huì jízhōng gōngnuǎn, nánfāng de wū lǐ què tōngcháng méiyǒu.', 'Miền Bắc mỗi đông đều cấp sưởi tập trung, trong khi nhà miền Nam thường không có.', 'Động từ ngắn gọn thay cho “提供暖气” khi nói về mùa đông Trung Quốc.'],
+      ['冰雕', 'bīngdiāo', 'n.', 'Tượng băng, điêu khắc băng', 'ice sculpture', '晚上亮灯以后，冰雪大世界的冰雕美得像童话世界。', 'Wǎnshang liàngdēng yǐhòu, Bīngxuě Dàshìjiè de bīngdiāo měi de xiàng tónghuà shìjiè.', 'Buổi tối lên đèn, tượng băng ở Thế giới Băng tuyết đẹp như thế giới cổ tích.', 'Gắn liền với du lịch Cáp Nhĩ Tân (哈尔滨) trong kỳ nghỉ đông.']
+    ],
+    grammar: [
+      {
+        title: '1. Cấu trúc “说什么/怎么（着）也得……”',
+        titleEn: '1. Emphatic pattern “说什么/怎么（着）也得……”',
+        formula: 'S + 说什么 / 怎么（着）+ 也得 + VP',
+        desc: 'Cấu trúc khẩu ngữ nhấn mạnh thái độ quyết tâm hoặc bắt buộc phải làm một việc gì đó dù gặp bất kỳ khó khăn nào. “说什么” nhấn mạnh “dù ai nói gì”, còn “怎么（着）” nhấn mạnh “dù bằng cách nào”.',
+        descEn: 'Emphatically expresses strong determination or necessity ("no matter what, must...").',
+        tip: '💡 “得” ở đây đọc là děi (phải), không phải de hay dé. Không thay “也得” bằng “也不要”.',
+        examples: [
+          ['今天这么冷，你出门说什么也得多穿一件外套。', 'Jīntiān zhème lěng, nǐ chūmén shuō shénme yě děi duō chuān yí jiàn wàitào.', 'Hôm nay lạnh thế này, dù sao đi nữa ra ngoài bạn cũng phải mặc thêm một chiếc áo khoác.'],
+          ['这个寒假我们怎么着也得去哈尔滨看看冰雕。', 'Zhège hánjià wǒmen zěnmezhe yě děi qù Hā\'ěrbīn kànkan bīngdiāo.', 'Kỳ nghỉ đông này dù thế nào tụi mình cũng phải đi Cáp Nhĩ Tân xem tượng băng.'],
+          ['再忙，说什么也得把垃圾分类做好。', 'Zài máng, shuō shénme yě děi bǎ lājī fēnlèi zuòhǎo.', 'Dù bận mấy, nói gì thì cũng phải phân loại rác cho cẩn thận.']
+        ],
+        drills: [
+          {
+            q: 'Chọn cụm đúng điền vào câu: 外面零下十五度，你______戴上手套和帽子。',
+            opts: ['说什么也得', '顺便也', '偶尔得', '再次不'],
+            ans: 0,
+            exp: '“说什么也得……” nhấn mạnh sự bắt buộc, lời khuyên kiên quyết trước trời lạnh âm 15 độ.'
+          },
+          {
+            q: 'Trong câu “明天的环保活动，我怎么着也得参加”，từ “得” đọc là gì và nghĩa là gì?',
+            opts: ['de — trợ từ bổ ngữ', 'dé — đạt được', 'děi — phải, bắt buộc', 'bù — không'],
+            ans: 2,
+            exp: 'Trong cấu trúc “怎么着也得 + V”, “得” đọc là děi, nghĩa là “phải, nhất định phải”.'
+          },
+          {
+            q: 'Câu nào diễn đạt đúng sắc thái quyết tâm nhất?',
+            opts: [
+              '这次北方旅行，我怎么着也得带一件厚羽绒服。',
+              '这次北方旅行，我随便带一件厚羽绒服。',
+              '这次北方旅行，我怎么着也不用带衣服。',
+              '这次北方旅行，我偶尔带一件厚羽绒服。'
+            ],
+            ans: 0,
+            exp: '“怎么着也得” diễn tả quyết tâm/bắt buộc chắc chắn phải mang theo áo phao dày.'
+          }
+        ]
+      },
+      {
+        title: '2. Cụm “有的是”',
+        titleEn: '2. Colloquial phrase “有的是”',
+        formula: 'S + 有的是 + N / (VP)',
+        desc: '“有的是” là cách nói khẩu ngữ cực tự nhiên, nghĩa là “có rất nhiều, có cả đống, không thiếu thứ gì”. Thường dùng khi muốn khẳng định nguồn lực, thời gian, cơ hội hoặc ví dụ dồi dào.',
+        descEn: 'Colloquial expression meaning "there is plenty of / no shortage of".',
+        tip: '❌ “有的是” không dùng cho số lượng ít hoặc phủ định (“没有的是” là sai). Sau “有的是” là danh từ không cần thêm “很多” (tránh lặp: “有的是很多机会”).',
+        examples: [
+          ['别着急，离出发还有两小时，时间有的是！', 'Bié zháojí, lí chūfā hái yǒu liǎng xiǎoshí, shíjiān yǒudeshì!', 'Đừng vội, còn hai tiếng nữa mới khởi hành, thời gian có cả đống!'],
+          ['哈尔滨冬天好玩的冰雪项目有的是。', 'Hā\'ěrbīn dōngtiān hǎowán de bīngxuě xiàngmù yǒudeshì.', 'Mùa đông ở Cáp Nhĩ Tân có vô số hoạt động băng tuyết vui lắm.'],
+          ['只要你愿意学，提高普通话的机会有的是。', 'Zhǐyào nǐ yuànyì xué, tígāo pǔtōnghuà de jīhuì yǒudeshì.', 'Chỉ cần bạn chịu khó học, cơ hội cải thiện tiếng Phổ thông không thiếu đâu.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu diễn đạt ĐÚNG và tự nhiên với “有的是”:',
+            opts: [
+              '超市里各种环保袋有的是。',
+              '超市里没有的是环保袋。',
+              '超市里有的是很多环保袋。',
+              '他只买了一个，有的是。'
+            ],
+            ans: 0,
+            exp: '“有的是” tự thân đã mang nghĩa “rất nhiều, không thiếu”, không đi với “没有” và không lặp thêm “很多”.'
+          },
+          {
+            q: 'Điền vào chỗ trống cho tự nhiên: “你不用担心迷路，地铁站里热心指路的人______。”',
+            opts: ['有的是', '受不了', '说不定', '来不及'],
+            ans: 0,
+            exp: 'Khẳng định trong ga tàu điện ngầm không thiếu người nhiệt tình chỉ đường.'
+          },
+          {
+            q: 'Cụm từ “时间有的是” có nghĩa gần nhất với câu nào?',
+            opts: ['几乎没有时间', '时间非常充足', '时间已经迟到了', '时间浪费完了'],
+            ans: 1,
+            exp: '“有的是” tương đương với “非常充足 / 多得很” (còn rất dư dả, thoải mái).'
+          }
+        ]
+      },
+      {
+        title: '3. Liên từ “而”',
+        titleEn: '3. Conjunction “而” (contrast & balance)',
+        formula: 'A，而 + B',
+        desc: 'Trong HSK 4, liên từ “而” thường được dùng để ĐỐI CHIẾU hai sự việc hoặc hai đặc điểm khác nhau (nghĩa: “mà, còn, trong khi đó”). Sắc thái mạch lạc và trang trọng hơn so với “可是/但是” khi so sánh song song hai vế như Nam – Bắc.',
+        descEn: 'Used to link two parallel clauses with a sharp contrast ("while / whereas / yet").',
+        tip: '💡 “而” đặc biệt hợp khi so sánh cặp đôi: 北方……，而南方……；他喜欢……，而我更喜欢…….',
+        examples: [
+          ['北方的冬天干燥寒冷，而南方的冬天湿冷刺骨。', 'Běifāng de dōngtiān gānzào hánlěng, ér nánfāng de dōngtiān shīlěng cìgǔ.', 'Mùa đông miền Bắc khô và lạnh, còn mùa đông miền Nam ẩm và lạnh buốt tận xương.'],
+          ['他每天骑车环保出行，而有些人却习惯开私家车。', 'Tā měitiān qíchē huánbǎo chūxíng, ér yǒuxiē rén què xíguàn kāi sījiāchē.', 'Anh ấy mỗi ngày đạp xe đi lại thân thiện môi trường, trong khi một số người lại quen đi ô tô riêng.'],
+          ['这件事并不难，而真正难的是坚持下去。', 'Zhè jiàn shì bìng bù nán, ér zhēnzhèng nán de shì jiānchí xiàqù.', 'Việc này không hề khó, mà cái khó thật sự là kiên trì theo đuổi đến cùng.']
+        ],
+        drills: [
+          {
+            q: 'Chọn liên từ nối đối chiếu thích hợp: “北方屋里冬天有暖气，______南方大部分家里没有。”',
+            opts: ['而', '因此', '此外', '如果'],
+            ans: 0,
+            exp: 'So sánh đối lập trực tiếp giữa miền Bắc và miền Nam nên dùng “而” (còn, trong khi đó).'
+          },
+          {
+            q: 'Câu nào sau đây dùng “而” ĐÚNG chức năng đối chiếu?',
+            opts: [
+              '天气很冷，而我今天买了机票。',
+              '哥哥性格很活泼，而弟弟则比较安静。',
+              '虽然下了雪，而我吃了午饭。',
+              '我喝了一杯热茶，而非常暖和。'
+            ],
+            ans: 1,
+            exp: 'Hai vế đối chiếu rõ rệt về tính cách: anh trai hoạt bát — em trai trầm lặng.'
+          },
+          {
+            q: 'Chọn cặp đối chiếu đúng với “而”: “北方人爱说普通话，______。”',
+            opts: [
+              '而有些南方老人习惯说方言。',
+              '而昨天天气非常好。',
+              '而我们也买了环保袋。',
+              '而因此我忘了带伞。'
+            ],
+            ans: 0,
+            exp: 'Đối chiếu song song thói quen ngôn ngữ: nói tiếng Phổ thông vs nói phương ngữ.'
+          }
+        ]
+      },
+      {
+        title: '4. Phó từ tần suất “再次”',
+        titleEn: '4. Frequency adverb “再次”',
+        formula: 'S + 再次 + VP',
+        desc: '“再次” nghĩa là “một lần nữa, lại lần nữa”, mang phong cách lịch sự, rõ ràng và hơi trang trọng hơn so với “又” hoặc “再”. Thường dùng trong thông báo, cảm ơn, nhắc nhở hoặc kể lại hành động lặp lại.',
+        descEn: 'Formal/clear adverb meaning "once again", common in announcements, thanks, and reminders.',
+        tip: '💡 “再” thường dùng cho việc chưa xảy ra (tương lai); “又” dùng cho việc đã xảy ra; còn “再次” có thể dùng linh hoạt cho CẢ quá khứ lẫn tương lai!',
+        examples: [
+          ['感谢大家的支持，我们再次欢迎各位来到北京！', 'Gǎnxiè dàjiā de zhīchí, wǒmen zàicì huānyíng gèwèi láidào Běijīng!', 'Cảm ơn sự ủng hộ của mọi người, chúng tôi xin một lần nữa chào đón quý vị đến Bắc Kinh!'],
+          ['气象台再次发布提醒：明天会有大幅降温。', 'Qìxiàngtái zàicì fābù tíxǐng: míngtiān huì yǒu dàfú jiàngwēn.', 'Đài khí tượng một lần nữa phát thông báo nhắc nhở: ngày mai nhiệt độ sẽ giảm mạnh.'],
+          ['为了不引起误会，他再次把计划解释了一遍。', 'Wèile bù yǐnqǐ wùhuì, tā zàicì bǎ jìhuà jiěshì le yí biàn.', 'Để không gây hiểu lầm, anh ấy lại giải thích kế hoạch một lần nữa.']
+        ],
+        drills: [
+          {
+            q: 'Chọn từ trang trọng phù hợp cho lời cảm ơn: “______感谢各位志愿者对环保活动的大力支持！”',
+            opts: ['再次', '光', '稍微', '差点儿'],
+            ans: 0,
+            exp: '“再次感谢……” là mẫu câu lịch sự chuẩn mực trong thông báo và phát biểu.'
+          },
+          {
+            q: 'Ưu điểm của “再次” so với “再” và “又” là gì?',
+            opts: [
+              'Chỉ dùng được trong câu phủ định.',
+              'Dùng được cho cả hành động đã xảy ra lẫn sắp xảy ra, sắc thái rõ ràng/trang trọng hơn.',
+              'Chỉ dùng cho số lượng thời tiết.',
+              'Luôn đứng ở cuối câu.'
+            ],
+            ans: 1,
+            exp: '“再次” linh hoạt cả quá khứ (“再次解释了一遍”) và tương lai (“再次提醒大家”).'
+          },
+          {
+            q: 'Điền từ đúng: “由于天气原因，这场冰雪比赛不得不______推迟。”',
+            opts: ['再次', '从来', '否则', '有的是'],
+            ans: 0,
+            exp: 'Sự kiện buộc phải hoãn lại một lần nữa vì lý do thời tiết -> “再次推迟”.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['北方的冷有暖气救命，而南方的湿冷全靠一身正气！', 'Běifāng de lěng yǒu nuǎnqì jiùmìng, ér nánfāng de shīlěng quán kào yì shēn zhèngqì!', 'Cái lạnh miền Bắc còn có lò sưởi cứu mạng, chứ cái lạnh ẩm miền Nam hoàn toàn trông vào nghị lực thôi!', 'Northern cold is saved by heating, while Southern damp cold relies on sheer willpower!', 'Trò chuyện hài hước về mùa đông hai miền', ['北方', '暖气', '而', '南方', '湿冷'], '而 (đối chiếu)'],
+      ['这个寒假我们说什么也得去哈尔滨看一次冰雕！', 'Zhège hánjià wǒmen shuō shénme yě děi qù Hā\'ěrbīn kàn yí cì bīngdiāo!', 'Kỳ nghỉ đông này dù thế nào tụi mình cũng phải đi Cáp Nhĩ Tân xem tượng băng một lần!', 'No matter what, we have to visit Harbin to see ice sculptures this winter vacation!', 'Rủ bạn lên kế hoạch du lịch mùa đông', ['寒假', '冰雕'], '说什么也得……'],
+      ['别急，市中心举办的各种冰雪活动多着呢，机会有的是！', 'Bié jí, shì zhōngxīn jǔbàn de gèzhǒng bīngxuě huódòng duōzhe ne, jīhuì yǒudeshì!', 'Đừng lo, các hoạt động băng tuyết đủ loại ở trung tâm nhiều lắm, cơ hội có cả đống!', 'Do not rush, there are plenty of winter events downtown and lots of chances!', 'Trấn an bạn khi sợ lỡ lễ hội', ['举办', '各种'], '有的是'],
+      ['气温降到零下十摄氏度了，光穿毛衣出门肯定受不了。', 'Qìwēn jiàngdào língxià shí shèshìdù le, guāng chuān máoyī chūmén kěndìng shòubuliǎo.', 'Nhiệt độ giảm xuống âm 10 độ C rồi, chỉ mặc áo len ra đường chắc chắn không chịu nổi đâu.', 'It has dropped to minus 10°C; going out in just a sweater would be unbearable.', 'Nhắc bạn mặc ấm trước khi ra đường', ['气温', '零下', '摄氏度', '光', '受不了'], 'Câu cảnh báo'],
+      ['如果大家都说普通话，很多因为方言引起的误会就能避免。', 'Rúguǒ dàjiā dōu shuō pǔtōnghuà, hěn duō yīnwèi fāngyán yǐnqǐ de wùhuì jiù néng bìmiǎn.', 'Nếu mọi người đều nói tiếng Phổ thông thì rất nhiều hiểu lầm do phương ngữ sẽ tránh được.', 'If everyone speaks Mandarin, many misunderstandings caused by dialects can be avoided.', 'Bàn về giao tiếp giữa các vùng miền', ['普通话', '方言', '误会'], '如果……就……'],
+      ['保护环境得从身边小事做起，比如垃圾分类和节约水电资源。', 'Bǎohù huánjìng děi cóng shēnbiān xiǎoshì zuòqǐ, bǐrú lājī fēnlèi hé jiéyuē shuǐdiàn zīyuán.', 'Bảo vệ môi trường phải bắt đầu từ những việc nhỏ quanh mình, như phân loại rác và tiết kiệm điện nước.', 'Protecting the environment starts with small daily habits like sorting trash and saving resources.', 'Phát biểu hoặc viết bài về sống xanh', ['环境', '垃圾', '分类', '节约', '资源'], 'Cụm collocation'],
+      ['点外卖时我经常拒绝一次性餐具，此外也会自带环保袋。', 'Diǎn wàimài shí wǒ jīngcháng jùjué yícìxìng cānjù, cǐwài yě huì zìdài huánbǎo dài.', 'Khi đặt đồ ăn online mình thường từ chối đũa thìa dùng một lần, ngoài ra còn tự mang túi thân thiện môi trường.', 'I often decline disposable cutlery when ordering takeout and bring my own eco-bag.', 'Chia sẻ thói quen sống xanh hiện đại', ['拒绝', '一次性餐具', '此外', '环保'], '此外'],
+      ['屋里温度很暖和，可空气实在太干燥，记得多喝热水。', 'Wū lǐ wēndù hěn nuǎnhuo, kě kōngqì shízài tài gānzào, jìde duō hē rèshuǐ.', 'Nhiệt độ trong phòng rất ấm áp, nhưng không khí khô quá, nhớ uống nhiều nước nóng nhé.', 'It is warm indoors, yet the air is really dry, so remember to drink more warm water.', 'Hỏi thăm bạn mới ra miền Bắc sống', ['温度', '暖和', '空气', '干燥'], 'Đối chiếu nhẹ'],
+      ['我再次提醒你，去北方前一定要提前买好厚羽绒服，别等冷了再后悔。', 'Wǒ zàicì tíxǐng nǐ, qù běifāng qián yídìng yào tíqián mǎihǎo hòu yǔróngfú, bié děng lěng le zài hòuhuǐ.', 'Tôi nhắc bạn một lần nữa, trước khi đi miền Bắc nhất định phải mua sẵn áo phao dày, đừng đợi lạnh rồi mới hối hận.', 'I remind you again: buy a thick down jacket before heading North so you do not regret it later.', 'Nhắc nhở bạn trước chuyến đi xa', ['再次', '北方', '提前', '厚', '羽绒服', '后悔'], '再次']
+    ],
+    dialogue: {
+      scene: 'Ký túc xá đại học: Lưu Minh (người miền Nam) và Trần Thiên Trung (người miền Bắc) bàn về chuyến đi Cáp Nhĩ Tân',
+      lines: [
+        { spk: 'A', name: '刘明', zh: '天中，我寒假想去哈尔滨看冰雕，但听说那里零下二十多摄氏度，我真怕受不了！', py: 'Tiānzhōng, wǒ hánjià xiǎng qù Hā\'ěrbīn kàn bīngdiāo, dàn tīngshuō nàlǐ língxià èrshí duō shèshìdù, wǒ zhēn pà shòubuliǎo!', vi: 'Thiên Trung ơi, kỳ nghỉ đông này mình muốn đi Cáp Nhĩ Tân xem tượng băng, nhưng nghe nói ở đó âm hơn 20 độ C, mình sợ chịu không nổi quá!' },
+        { spk: 'B', name: '陈天中', zh: '放心吧！北方虽然室外冷，但是室内都有暖气，穿短袖都没问题。而你们南方冬天湿冷，屋里没暖气才叫真冷呢！', py: 'Fàngxīn ba! Běifāng suīrán shìwài lěng, dànshì shìnèi dōu yǒu nuǎnqì, chuān duǎnxiù dōu méi wèntí. Ér nǐmen nánfāng dōngtiān shīlěng, wū lǐ méi nuǎnqì cái jiào zhēn lěng ne!', vi: 'Yên tâm đi! Miền Bắc ngoài trời lạnh thật, nhưng trong nhà đều có sưởi, mặc áo ngắn tay cũng vô tư. Còn mùa đông miền Nam các cậu lạnh ẩm, trong nhà không sưởi mới là lạnh thật sự đấy!' },
+        { spk: 'A', name: '刘明', zh: '哈哈，说得太对了！那我去之前需要准备什么？', py: 'Hāhā, shuō de tài duì le! Nà wǒ qù zhīqián xūyào zhǔnbèi shénme?', vi: 'Haha, nói chuẩn quá luôn! Thế trước khi đi mình cần chuẩn bị những gì?' },
+        { spk: 'B', name: '陈天中', zh: '怎么着也得提前买一件厚羽绒服和防滑靴。此外，天气干燥，记得带个保温杯和润唇膏。', py: 'Zěnmezhe yě děi tíqián mǎi yí jiàn hòu yǔróngfú hé fánghuá xuē. Cǐwài, tiānqì gānzào, jìde dài gè bǎowēnbēi hé rùnchúngāo.', vi: 'Dù thế nào cũng phải mua trước một chiếc áo phao dày và giày chống trượt. Ngoài ra, trời hanh khô nên nhớ mang theo bình giữ nhiệt và son dưỡng môi nhé.' },
+        { spk: 'A', name: '刘明', zh: '太感谢你了，这样我就不用担心啦！', py: 'Tài gǎnxiè nǐ le, zhèyàng wǒ jiù búyòng dānxīn la!', vi: 'Cảm ơn cậu nhiều lắm, thế này mình không cần lo lắng nữa rồi!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'A: “明天哈尔滨只有零下十五度，你真的只穿这件外套去？” — B trả lời hợp lý nhất là:',
+        opts: ['没关系，室内有暖气，很暖和。', '我这就去换件厚羽绒服，说什么也得注意保暖！', '对不起，我方言不好。', '你把垃圾分类了吗？'],
+        ans: 1,
+        exp: 'Trước lời nhắc trời âm 15 độ ngoài trời, câu đáp tự nhiên nhất là đồng ý mặc thêm áo dày và dùng cấu trúc “说什么也得……”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn liên từ đối chiếu thích hợp: “北方冬季通常有集中供暖，______南方很多城市并没有。”',
+        opts: ['而', '此外', '再次', '否则'],
+        ans: 0,
+        exp: 'Liên từ “而” dùng để đối chiếu hai vế song song trái ngược nhau về việc cấp sưởi giữa miền Bắc và miền Nam.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn từ đúng điền vào câu: “为了减少白色污染，大家买菜时最好使用可重复使用的______袋。”',
+        opts: ['垃圾', '浪费', '环保', '误会'],
+        ans: 2,
+        exp: 'Cụm cố định là “环保袋” (túi thân thiện với môi trường) giúp giảm ô nhiễm rác thải nhựa.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc thông báo: “温馨提示：本小区本周起正式实行垃圾分类。请居民将厨余垃圾、可回收物和其他垃圾分开投放，共同爱护我们的生活环境。再次感谢大家的配合！” — Mục đích chính của thông báo là gì?',
+        opts: [
+          'Thông báo thời gian bật hệ thống sưởi.',
+          'Nhắc cư dân bắt đầu thực hiện phân loại rác thải.',
+          'Kêu gọi cư dân đi du lịch miền Bắc.',
+          'Nhắc mọi người học nói tiếng Phổ thông.'
+        ],
+        ans: 1,
+        exp: 'Câu đầu nêu rõ “本小区本周起正式实行垃圾分类”, hướng dẫn phân chia 3 loại rác để bảo vệ môi trường.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi cư dân mạng Trung Quốc đùa “南方的冷是魔法攻击，北方的冷是物理攻击”, ý họ muốn nhấn mạnh điều gì?',
+        opts: [
+          'Miền Nam lạnh ẩm thấm vào người, khác với cái lạnh khô ngoài trời của miền Bắc.',
+          'Miền Bắc không có mùa đông.',
+          'Miền Nam có nhiều tuyết hơn miền Bắc.',
+          'Cả hai miền đều ấm áp quanh năm.'
+        ],
+        ans: 0,
+        exp: 'Cách ví von vui này làm nổi bật sự khác biệt giữa lạnh ẩm (湿冷) miền Nam và lạnh khô (干冷) miền Bắc.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào sử dụng “有的是” ĐÚNG nhất?',
+        opts: [
+          '我们时间有的是，可以慢慢参观这座博物馆。',
+          '我口袋里的钱有的是很少。',
+          '你没有的是机会。',
+          '他昨天有的是去北京了。'
+        ],
+        ans: 0,
+        exp: '“时间有的是” nghĩa là còn dư dả thời gian; không dùng với phủ định hay “很少”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Chọn động từ ghép đúng: “这个城市每年一月都会______国际冰雪节，吸引无数游客。”',
+        opts: ['举办', '适应', '后悔', '分类'],
+        ans: 0,
+        exp: 'Collocation chuẩn: “举办 + 活动/节日/比赛” (tổ chức sự kiện/lễ hội/cuộc thi).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “刚才听不懂你说的方言，真不好意思！” — B đáp thế nào cho lịch sự?',
+        opts: ['没事，我应该说普通话，以免引起误会。', '那你太浪费资源了。', '说什么也得下雪了。', '你受不了这个温度吗？'],
+        ans: 0,
+        exp: 'Câu đáp rất tinh tế và sử dụng đúng bộ từ “普通话 / 误会”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn ngắn: “点外卖时，我每次都会勾选‘无需餐具’。虽然只是一个小动作，但如果大家都这样做，就能节约大量资源，减少塑料垃圾。” — Tác giả muốn truyền đạt thông điệp gì?',
+        opts: [
+          'Không bao giờ nên gọi đồ ăn giao tận nơi.',
+          'Hành động nhỏ như từ chối đồ dùng một lần cũng giúp tiết kiệm tài nguyên và giảm rác thải.',
+          'Đồ ăn giao tận nơi luôn dùng hộp giấy.',
+          'Người trẻ không quan tâm đến bảo vệ môi trường.'
+        ],
+        ans: 1,
+        exp: 'Đoạn văn nhấn mạnh ý nghĩa tích cực của hành động nhỏ “无需餐具” trong việc tiết kiệm tài nguyên và giảm rác nhựa.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Điền vào chỗ trống: “寒假去东北旅游的机票很抢手，你______提前一个月预订。”',
+        opts: ['怎么着也得', '从来不', '再也', '光'],
+        ans: 0,
+        exp: 'Nhấn mạnh việc bắt buộc phải đặt vé trước một tháng kẻo hết vé -> “怎么着也得”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Cụm từ “低碳生活” dùng để chỉ điều gì?',
+        opts: [
+          'Cuộc sống có nhiệt độ rất thấp dưới 0 độ.',
+          'Lối sống tiết kiệm năng lượng, giảm phát thải carbon để bảo vệ môi trường.',
+          'Chế độ ăn ít đường và tinh bột.',
+          'Thói quen ngủ sớm dậy sớm vào mùa đông.'
+        ],
+        ans: 1,
+        exp: '“低碳” (low-carbon) là lối sống xanh giảm phát thải carbon như đi xe đạp, tắt điện khi ra khỏi phòng, hạn chế nhựa một lần.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “气温” và “温差”: Trong câu “这里白天20度，晚上只有5度，昼夜______特别大”， nên điền từ nào?',
+        opts: ['温差', '温度', '暖气', '资源'],
+        ans: 0,
+        exp: 'Chênh lệch giữa ban ngày 20 độ và ban đêm 5 độ gọi là “温差” (chênh lệch nhiệt độ).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào dùng “再次” tự nhiên nhất?',
+        opts: [
+          '我再次感谢你寒假期间的热情招待！',
+          '我从来再次去北京。',
+          '你今天再次冷吗？',
+          '外面再次有暖气。'
+        ],
+        ans: 0,
+        exp: '“再次感谢” là cách nói cảm ơn trang trọng và cực kỳ phổ biến.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc câu: “由于北京冬天的室内外温差非常大，很多刚来的留学生一开始都不太适应，不是觉得外面太冷，就是觉得屋里太干燥。” — Du học sinh mới đến Bắc Kinh gặp vấn đề gì?',
+        opts: [
+          'Họ không thích ăn sủi cảo.',
+          'Họ chưa quen với sự chênh lệch nhiệt độ lớn giữa trong nhà và ngoài trời.',
+          'Họ không biết cách mua vé tàu.',
+          'Họ không tìm được cửa hàng bán áo khoác.'
+        ],
+        ans: 1,
+        exp: 'Câu nêu rõ “室内外温差非常大……不是觉得外面太冷，就是觉得屋里太干燥”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “听说你搬到南方新城市工作了，生活还习惯吗？” — B đáp tự nhiên nhất là:',
+        opts: ['慢慢适应了！这里气候温暖，交通方便，此外大家也都很热情。', '我拒绝垃圾分类。', '零下二十度太干燥了。', '你提前买羽绒服了吗？'],
+        ans: 0,
+        exp: 'Câu trả lời tự nhiên, mạch lạc, dùng đúng “适应”, “气候”, “此外”.'
+      }
+    ]
   }
 ];

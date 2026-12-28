@@ -1596,5 +1596,1073 @@ window.BAOBEI_SHARDS['hsk1_p2'] = [
         exp: 'An Ni viết trước đây chưa từng thấy tuyết, hôm qua Bắc Kinh có trận tuyết đầu mùa, “虽然外边有点儿冷，可是我觉得雪景真好看！” (tuy hơi lạnh nhưng thấy cảnh tuyết đẹp thật!).'
       }
     ]
+  },
+
+  // =========================================================================
+  // LESSON 13: 请给我一杯茶
+  // =========================================================================
+  {
+    id: 13,
+    level: 'hsk1',
+    titleZh: '请给我一杯茶',
+    titleVi: 'Làm ơn cho tôi một tách trà',
+    titleEn: 'Please give me a cup of tea',
+    pages: '091–098',
+    topic: 'Ăn uống, gọi món và yêu cầu lịch sự',
+    objectives: [
+      'Gọi đồ uống và món ăn sáng tự nhiên tại nhà hàng, quán cà phê',
+      'Sử dụng động từ năng nguyện 可以 để hỏi xin phép hoặc đề nghị lịch sự',
+      'Vận dụng cấu trúc động từ + 一下 để làm dịu giọng khi nhờ vả',
+      'Thành thạo câu song tân ngữ với 给 và lượng từ 杯'
+    ],
+    words: [
+      ['茶', 'chá', 'n.', 'trà, nước trà', 'tea', '请给我一杯热茶。', 'Qǐng gěi wǒ yì bēi rè chá.', 'Làm ơn cho tôi một tách trà nóng.'],
+      ['水', 'shuǐ', 'n.', 'nước', 'water', '服务员，请给我一杯水。', 'Fúwùyuán, qǐng gěi wǒ yì bēi shuǐ.', 'Phục vụ ơi, làm ơn cho tôi một cốc nước.'],
+      ['咖啡', 'kāfēi', 'n.', 'cà phê', 'coffee', '我每天上午都喝一杯咖啡。', 'Wǒ měitiān shàngwǔ dōu hē yì bēi kāfēi.', 'Sáng nào tôi cũng uống một ly cà phê.'],
+      ['牛奶', 'niúnǎi', 'n.', 'sữa bò', 'milk', '小孩子早饭喜欢喝牛奶。', 'Xiǎoháizi zǎofàn xǐhuan hē niúnǎi.', 'Trẻ nhỏ thích uống sữa vào bữa sáng.'],
+      ['喝', 'hē', 'v.', 'uống', 'to drink', '你想喝茶还是喝咖啡？', 'Nǐ xiǎng hē chá háishi hē kāfēi?', 'Bạn muốn uống trà hay uống cà phê?'],
+      ['吃', 'chī', 'v.', 'ăn', 'to eat', '你今天吃早饭了吗？', 'Nǐ jīntiān chī zǎofàn le ma?', 'Hôm nay bạn đã ăn sáng chưa?'],
+      ['杯', 'bēi', 'mw.', 'cốc, ly, tách', 'cup, glass', '这杯茶真好喝！', 'Zhè bēi chá zhēn hǎohē!', 'Tách trà này ngon thật đấy!'],
+      ['一杯', 'yì bēi', 'num.+mw.', 'một cốc, một ly, một tách', 'a cup/glass of', '我要一杯牛奶和两个面包。', 'Wǒ yào yì bēi niúnǎi hé liǎng ge miànbāo.', 'Tôi muốn một ly sữa và hai cái bánh mì.'],
+      ['给', 'gěi', 'v./prep.', 'cho, đưa cho', 'to give', '请给我看一下菜单。', 'Qǐng gěi wǒ kàn yíxià càidān.', 'Làm ơn cho tôi xem thực đơn một chút.'],
+      ['请', 'qǐng', 'v.', 'xin, mời, làm ơn', 'please, to invite', '女士，请坐这儿。', 'Nǚshì, qǐng zuò zhèr.', 'Thưa quý cô, mời ngồi chỗ này ạ.'],
+      ['可以', 'kěyǐ', 'aux.', 'có thể, được phép', 'can, may', '我可以坐在这儿吗？', 'Wǒ kěyǐ zuò zài zhèr ma?', 'Tôi có thể ngồi ở đây không?'],
+      ['再', 'zài', 'adv.', 'lại, thêm (lần nữa)', 'again, more', '请再给我一杯水。', 'Qǐng zài gěi wǒ yì bēi shuǐ.', 'Làm ơn cho tôi thêm một cốc nước nữa.'],
+      ['问题', 'wèntí', 'n.', 'câu hỏi, vấn đề', 'question, problem', '我可以问你一个问题吗？', 'Wǒ kěyǐ wèn nǐ yí ge wèntí ma?', 'Tôi có thể hỏi bạn một câu được không?'],
+      ['打电话', 'dǎ diànhuà', 'v.o.', 'gọi điện thoại', 'to make a phone call', '我等一下给妈妈打电话。', 'Wǒ děng yíxià gěi māma dǎ diànhuà.', 'Lát nữa tôi gọi điện thoại cho mẹ.'],
+      ['一下', 'yíxià', 'mw./aux.', 'một chút, một lát', 'a bit, briefly', '请你听一下这个电话。', 'Qǐng nǐ tīng yíxià zhège diànhuà.', 'Làm ơn bạn nghe điện thoại này một lát.'],
+      ['服务员', 'fúwùyuán', 'n.', 'nhân viên phục vụ', 'waiter, waitress, server', '服务员，我们想点菜。', 'Fúwùyuán, wǒmen xiǎng diǎncài.', 'Phục vụ ơi, chúng tôi muốn gọi món.'],
+      ['女士', 'nǚshì', 'n.', 'quý bà, quý cô, nữ sĩ', 'lady, madam', '女士，您要喝点儿什么？', 'Nǚshì, nín yào hē diǎnr shénme?', 'Thưa quý cô, chị muốn uống chút gì ạ?'],
+      ['坐', 'zuò', 'v.', 'ngồi', 'to sit', '大家请坐，喝杯茶吧。', 'Dàjiā qǐng zuò, hē bēi chá ba.', 'Mọi người mời ngồi, uống tách trà đi.'],
+      ['要', 'yào', 'v.', 'muốn, cần, gọi (món)', 'to want, to order', '我早饭要一个面包和一杯咖啡。', 'Wǒ zǎofàn yào yí ge miànbāo hé yì bēi kāfēi.', 'Bữa sáng tôi gọi một cái bánh mì và một ly cà phê.'],
+      ['早饭', 'zǎofàn', 'n.', 'bữa sáng, điểm tâm', 'breakfast', '白家月每天七点吃早饭。', 'Bái Jiāyuè měitiān qī diǎn chī zǎofàn.', 'Bạch Gia Nguyệt ngày nào cũng ăn sáng lúc 7 giờ.'],
+      ['面包', 'miànbāo', 'n.', 'bánh mì', 'bread', '这个面包很软，很好吃。', 'Zhège miànbāo hěn ruǎn, hěn hǎochī.', 'Cái bánh mì này rất mềm, rất ngon.'],
+      ['一半', 'yíbàn', 'num./n.', 'một nửa', 'half', '面包太大了，我给你一半。', 'Miànbāo tài dà le, wǒ gěi nǐ yíbàn.', 'Bánh mì to quá, tôi cho bạn một nửa nhé.']
+    ],
+    levelUpWords: [
+      ['点菜', 'diǎncài', 'v.o.', 'gọi món ăn', 'to order food', '我们可以开始点菜了吗？', 'Wǒmen kěyǐ kāishǐ diǎncài le ma?', 'Chúng tôi có thể bắt đầu gọi món chưa?', 'Ở quán ăn Trung Quốc, người bản xứ nói “点菜” khi gọi đồ ăn và “点单” khi gọi đồ uống tại quán trà sữa/cà phê.'],
+      ['买单', 'mǎidān', 'v.o.', 'tính tiền, thanh toán', 'to pay the bill', '服务员，麻烦买单！', 'Fúwùyuán, máfan mǎidān!', 'Phục vụ ơi, phiền tính tiền giúp ạ!', 'Rất thông dụng ngoài đời; bạn cũng có thể nói “结账” (jiézhàng). Khi đi ăn nhóm có thể dùng “AA制” (chia đều).'],
+      ['菜单', 'càidān', 'n.', 'thực đơn, menu', 'menu', '请给我看一下菜单。', 'Qǐng gěi wǒ kàn yíxià càidān.', 'Làm ơn cho tôi xem menu một chút.', 'Nâng cấp trực tiếp cho cảnh gọi món trong bài, đi kèm động từ “看” hoặc “扫二维码看菜单” (quét mã QR xem menu).'],
+      ['奶茶', 'nǎichá', 'n.', 'trà sữa', 'milk tea', '下午我们一起去买杯奶茶吧。', 'Xiàwǔ wǒmen yìqǐ qù mǎi bēi nǎichá ba.', 'Chiều nay tụi mình cùng đi mua ly trà sữa đi.', 'Thức uống quốc dân của giới trẻ Trung Quốc; thường gọi kèm độ ngọt “半糖” (50% đường) hoặc “少冰” (ít đá).'],
+      ['加冰', 'jiā bīng', 'v.o.', 'thêm đá, uống lạnh', 'with ice', '这杯咖啡要加冰还是去冰？', 'Zhè bēi kāfēi yào jiā bīng háishi qù bīng?', 'Ly cà phê này bạn lấy có đá hay không đá?', 'Mẫu câu nhân viên quán cà phê/trà sữa hỏi khách mỗi ngày: “去冰” (không đá), “少冰” (ít đá), “热的” (uống nóng).'],
+      ['打包', 'dǎbāo', 'v.o.', 'gói mang về', 'to take away / pack leftovers', '吃不完的话，可以打包回家。', 'Chī bu wán de huà, kěyǐ dǎbāo huíjiā.', 'Nếu ăn không hết thì có thể gói mang về nhà.', 'Dùng cả khi gọi đồ mang đi ở quán cà phê (“帮我打包带走”) lẫn khi gói đồ ăn thừa ở nhà hàng.'],
+      ['鸡蛋', 'jīdàn', 'n.', 'trứng gà', 'egg', '我早饭吃了两个鸡蛋。', 'Wǒ zǎofàn chī le liǎng ge jīdàn.', 'Bữa sáng tôi ăn hai quả trứng gà.', 'Từ vựng bữa sáng cực phổ biến kết hợp cùng “面包” và “牛奶”; lượng từ thường dùng là “个” (quả).'],
+      ['好喝', 'hǎohē', 'adj.', 'ngon (dùng cho đồ uống)', 'delicious (drinks)', '这杯中国茶真好喝！', 'Zhè bēi Zhōngguó chá zhēn hǎohē!', 'Tách trà Trung Quốc này ngon thật đấy!', 'Lưu ý phân biệt: đồ ăn ngon dùng “好吃” (hǎochī), đồ uống/súp ngon dùng “好喝” (hǎohē).'],
+      ['先生', 'xiānshēng', 'n.', 'ông, ngài, anh (lịch sự)', 'Mr., sir', '先生，这是您的咖啡。', 'Xiānshēng, zhè shì nín de kāfēi.', 'Thưa anh, đây là cà phê của anh ạ.', 'Cặp xưng hô lịch sự chuẩn với “女士” (quý cô) trong nhà hàng, khách sạn và môi trường công sở.']
+    ],
+    grammar: [
+      {
+        title: '1. Câu song tân ngữ với “给” (双宾语句)',
+        titleEn: '1. Double-object sentences with “给”',
+        formula: '请 + 给 + Tân ngữ chỉ người + Tân ngữ chỉ vật',
+        desc: 'Trong tiếng Trung, động từ “给” (cho, đưa) thường mang theo hai tân ngữ: tân ngữ gián tiếp (người nhận) đứng trước, tân ngữ trực tiếp (đồ vật/số lượng) đứng sau. Thêm “请” ở đầu câu để biến thành lời yêu cầu hoặc gọi món lịch sự.',
+        descEn: 'The verb “给” (give) takes two objects: the recipient comes before the item given. Adding “请” makes it a polite request.',
+        tip: '❌ Sai: 请给一杯茶我。 (bê nguyên cấu trúc tiếng Anh/một số cách nói tắt) → ✅ Đúng: 请给我一杯茶。 (người nhận “我” phải đứng ngay sau “给”).',
+        examples: [
+          ['请给我一杯茶。', 'Qǐng gěi wǒ yì bēi chá.', 'Làm ơn cho tôi một tách trà.'],
+          ['服务员再给他一个面包。', 'Fúwùyuán zài gěi tā yí ge miànbāo.', 'Nhân viên phục vụ đưa thêm cho anh ấy một cái bánh mì.'],
+          ['我给你一半咖啡。', 'Wǒ gěi nǐ yíbàn kāfēi.', 'Tôi cho bạn một nửa ly cà phê.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu gọi đồ uống đúng trật tự câu song tân ngữ với “给”:',
+            opts: [
+              '请给一杯水我。',
+              '请给我一杯水。',
+              '给我请水一杯。',
+              '一杯水请给我。'
+            ],
+            ans: 1,
+            exp: 'Cấu trúc chuẩn là “请 + 给 + người nhận (我) + vật (一杯水)”, nên đáp án đúng là “请给我一杯水。”.'
+          },
+          {
+            q: 'Điền vào chỗ trống: 老师，我可以______您打电话吗？',
+            opts: ['对', '在', '给', '和'],
+            ans: 2,
+            exp: 'Cụm cố định “给 + người + 打电话” có nghĩa là gọi điện thoại cho ai đó.'
+          },
+          {
+            q: 'Sắp xếp thành câu hoàn chỉnh: [1]一杯 [2]请 [3]再 [4]牛奶 [5]我 [6]给',
+            opts: [
+              '2 - 3 - 6 - 5 - 1 - 4',
+              '2 - 6 - 3 - 5 - 4 - 1',
+              '3 - 2 - 5 - 6 - 1 - 4',
+              '2 - 5 - 3 - 6 - 4 - 1'
+            ],
+            ans: 0,
+            exp: 'Trật tự đúng: 请 (2) + 再 (3) + 给 (6) + 我 (5) + 一杯 (1) + 牛奶 (4) → “请再给我一杯牛奶。” (Làm ơn cho tôi thêm một ly sữa nữa).'
+          }
+        ]
+      },
+      {
+        title: '2. Động từ năng nguyện “可以” (Xin phép / Cho phép)',
+        titleEn: '2. Modal verb “可以” (Permission & Possibility)',
+        formula: 'S + 可以 + V (+ O) (+ 吗)?  |  Phủ định: 不可以 / 不能',
+        desc: '“可以” dùng để diễn đạt sự cho phép, khả năng trong hoàn cảnh cụ thể hoặc đưa ra lời đề nghị. Khi hỏi “我可以……吗？”, câu mang nghĩa lịch sự “Tôi có thể … được không?”. Để từ chối lịch sự thường dùng “不可以” hoặc “不好意思，不行”.',
+        descEn: '“可以” expresses permission, situational possibility, or polite requests. “我可以……吗？” asks “May I...?”',
+        tip: 'Mẹo nhỏ: phân biệt “可以” (được phép / hoàn cảnh cho phép) với “会” (kỹ năng phải học mới biết, như biết nói tiếng Trung, biết bơi).',
+        examples: [
+          ['我可以坐在这儿吗？', 'Wǒ kěyǐ zuò zài zhèr ma?', 'Tôi có thể ngồi ở đây được không?'],
+          ['你可以在这儿喝茶。', 'Nǐ kěyǐ zài zhèr hē chá.', 'Bạn có thể uống trà ở đây.'],
+          ['我可以问你一个问题吗？', 'Wǒ kěyǐ wèn nǐ yí ge wèntí ma?', 'Tôi có thể hỏi bạn một câu được không?']
+        ],
+        drills: [
+          {
+            q: 'Bạn muốn xin phép cô giáo hỏi một câu, câu nào tự nhiên nhất?',
+            opts: [
+              '老师，我会问一个问题吗？',
+              '老师，我可以问一个问题吗？',
+              '老师，我要问问题可以吗不？',
+              '老师，问题可以我问吗？'
+            ],
+            ans: 1,
+            exp: 'Xin phép làm việc gì đó dùng “我可以……吗？”. Không dùng “会” vì hỏi câu hỏi không phải kỹ năng học được.'
+          },
+          {
+            q: 'A: “这儿可以打电话吗？” — Nếu không được phép gọi điện ở đây, B đáp:',
+            opts: [
+              '不可以，这儿太安静了。',
+              '不会，这儿没有手机。',
+              '没有可以，请坐。',
+              '再给一个电话。'
+            ],
+            ans: 0,
+            exp: 'Câu hỏi dùng “可以”, câu phủ định trực tiếp và tự nhiên là “不可以……” (không được phép…).'
+          },
+          {
+            q: 'Chọn vị trí ĐÚNG của “可以” trong câu: “你 [1] 在 [2] 这儿 [3] 喝咖啡 [4]”。',
+            opts: ['[4]', '[3]', '[2]', '[1]'],
+            ans: 3,
+            exp: 'Động từ năng nguyện “可以” phải đứng TRƯỚC cụm giới từ chỉ địa điểm “在这儿”: “你可以在这儿喝咖啡。”.'
+          }
+        ]
+      },
+      {
+        title: '3. Cấu trúc “V + 一下” & Lượng từ “杯”',
+        titleEn: '3. “V + 一下” & Measure word “杯”',
+        formula: 'V + 一下 (+ O)  |  Số từ + 杯 + Đồ uống',
+        desc: 'Đặt “一下” (yíxià) ngay sau động từ biểu thị hành động diễn ra nhanh, ngắn, mang tính thử làm hoặc làm giọng nói trở nên nhẹ nhàng, lịch sự hơn khi nhờ vả. Lượng từ “杯” dùng cho mọi đồ uống đựng trong cốc, ly, tách (茶, 水, 咖啡, 牛奶, 奶茶).',
+        descEn: '“Verb + 一下” indicates a quick/brief action and softens polite requests. “杯” is the measure word for cups/glasses of drinks.',
+        tip: '❌ Sai: 请你看一下子菜单。 (dùng thừa “子”) → ✅ Đúng: 请你看一下菜单。 Lưu ý biến điệu: 一 khi đứng trước 下 (thanh 4) đọc là yíxià.',
+        examples: [
+          ['请给我看一下菜单。', 'Qǐng gěi wǒ kàn yíxià càidān.', 'Làm ơn cho tôi xem thực đơn một chút.'],
+          ['他等一下给你打电话。', 'Tā děng yíxià gěi nǐ dǎ diànhuà.', 'Lát nữa anh ấy gọi điện cho bạn.'],
+          ['我要两杯咖啡和一杯牛奶。', 'Wǒ yào liǎng bēi kāfēi hé yì bēi niúnǎi.', 'Tôi muốn hai ly cà phê và một ly sữa.']
+        ],
+        drills: [
+          {
+            q: 'Lượng từ nào đi đúng với “茶、咖啡、牛奶”?',
+            opts: ['本', '个', '杯', '家'],
+            ans: 2,
+            exp: '“杯” là lượng từ chuyên dùng cho đồ uống đựng trong cốc, ly, tách.'
+          },
+          {
+            q: 'Chọn câu có cách dùng “一下” đúng ngữ pháp và tự nhiên nhất:',
+            opts: [
+              '请坐一下，喝杯水吧。',
+              '请一下坐，喝杯水吧。',
+              '请坐，一下喝杯水吧。',
+              '我一杯一下要咖啡。'
+            ],
+            ans: 0,
+            exp: '“一下” luôn đứng NGAY SAU động từ: “请坐一下” (mời ngồi một lát).'
+          },
+          {
+            q: 'Khi bạn nói “两杯咖啡”, thanh điệu và cách dùng “两” có đúng không?',
+            opts: [
+              'Sai, phải nói “二杯咖啡”',
+              'Đúng, trước lượng từ “杯” phải dùng “两”',
+              'Sai, phải nói “二个杯咖啡”',
+              'Sai, phải nói “两咖啡杯”'
+            ],
+            ans: 1,
+            exp: 'Trước lượng từ (như 杯, 个, 本) biểu thị số lượng 2 bắt buộc dùng “两”, không dùng “二”.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['服务员，请给我一杯热茶，谢谢！', 'Fúwùyuán, qǐng gěi wǒ yì bēi rè chá, xièxie!', 'Phục vụ ơi, làm ơn cho tôi một tách trà nóng, cảm ơn!', 'Waiter, please give me a cup of hot tea, thank you!', 'Gọi đồ uống tại quán ăn Trung Quốc', ['服务员', '请', '给', '一杯', '茶'], '请 + 给 + song tân ngữ'],
+      ['不好意思，我可以坐在这儿吗？', 'Bù hǎoyìsi, wǒ kěyǐ zuò zài zhèr ma?', 'Ngại quá, tôi có thể ngồi ở đây được không?', 'Excuse me, may I sit here?', 'Hỏi xin phép ngồi ghép bàn ở quán cà phê', ['可以', '坐'], '可以……吗?'],
+      ['我早饭想吃面包，再喝一杯牛奶。', 'Wǒ zǎofàn xiǎng chī miànbāo, zài hē yì bēi niúnǎi.', 'Bữa sáng tôi muốn ăn bánh mì, uống thêm một ly sữa nữa.', 'For breakfast I want bread and another glass of milk.', 'Kể về thực đơn bữa sáng', ['早饭', '吃', '面包', '再', '喝', '牛奶'], '再 + V'],
+      ['请问可以给我看一下菜单吗？', 'Qǐngwèn kěyǐ gěi wǒ kàn yíxià càidān ma?', 'Cho hỏi có thể cho tôi xem thực đơn một chút không?', 'Excuse me, could you let me see the menu for a moment?', 'Nhờ nhân viên đưa menu khi mới vào quán', ['可以', '给', '一下', '菜单'], 'V + 一下'],
+      ['这杯咖啡有点儿苦，可以再加一点儿牛奶吗？', 'Zhè bēi kāfēi yǒudiǎnr kǔ, kěyǐ zài jiā yìdiǎnr niúnǎi ma?', 'Ly cà phê này hơi đắng, có thể thêm chút sữa nữa không?', 'This coffee is a bit bitter; could you add a little more milk?', 'Điều chỉnh khẩu vị đồ uống tại quầy', ['杯', '咖啡', '可以', '再', '牛奶'], '再 + V / 可以'],
+      ['面包太大了，我们一人吃一半吧。', 'Miànbāo tài dà le, wǒmen yì rén chī yíbàn ba.', 'Bánh mì to quá, mỗi người chúng ta ăn một nửa nhé.', 'The bread is too big; let\'s each eat half.', 'Chia đồ ăn sáng với bạn thân', ['面包', '吃', '一半'], '一半'],
+      ['你先等一下，我给妈妈打个电话。', 'Nǐ xiān děng yíxià, wǒ gěi māma dǎ ge diànhuà.', 'Bạn đợi một lát nhé, tôi gọi điện cho mẹ một cuộc.', 'Wait a second, let me give my mom a call.', 'Xin bạn chờ chút trước khi gọi món', ['一下', '给', '打电话'], '给 + O + 打电话'],
+      ['这杯奶茶真好喝，要加冰还是去冰？', 'Zhè bēi nǎichá zhēn hǎohē, yào jiā bīng háishi qù bīng?', 'Ly trà sữa này ngon thật, lấy có đá hay không đá vậy?', 'This milk tea is so good—iced or no ice?', 'Rủ bạn mua trà sữa buổi chiều', ['杯', '奶茶', '好喝', '要', '加冰'], '还是 + lựa chọn']
+    ],
+    dialogue: {
+      scene: 'Bạch Gia Nguyệt và Lý Văn đi ăn sáng ở quán cà phê gần trường',
+      lines: [
+        { spk: 'A', name: '服务员', zh: '先生，女士，请坐！你们想喝点儿什么？', py: 'Xiānshēng, nǚshì, qǐng zuò! Nǐmen xiǎng hē diǎnr shénme?', vi: 'Thưa anh, thưa chị, mời ngồi ạ! Hai bạn muốn uống chút gì ạ?' },
+        { spk: 'B', name: '白家月', zh: '请给我一杯茶。我可以看一下菜单吗？', py: 'Qǐng gěi wǒ yì bēi chá. Wǒ kěyǐ kàn yíxià càidān ma?', vi: 'Làm ơn cho tôi một tách trà. Tôi có thể xem menu một chút được không?' },
+        { spk: 'A', name: '服务员', zh: '可以，给您。你们还要吃早饭吗？', py: 'Kěyǐ, gěi nín. Nǐmen hái yào chī zǎofàn ma?', vi: 'Được ạ, gửi anh chị. Hai bạn có muốn ăn sáng thêm không?' },
+        { spk: 'C', name: '李文', zh: '我要一杯咖啡、一个面包和两个鸡蛋。', py: 'Wǒ yào yì bēi kāfēi, yí ge miànbāo hé liǎng ge jīdàn.', vi: 'Tôi gọi một ly cà phê, một cái bánh mì và hai quả trứng gà.' },
+        { spk: 'B', name: '白家月', zh: '面包太大了，我们吃一半，再要一杯水，谢谢！', py: 'Miànbāo tài dà le, wǒmen chī yíbàn, zài yào yì bēi shuǐ, xièxie!', vi: 'Bánh mì to quá, tụi mình ăn mỗi người một nửa nhé, cho thêm một cốc nước nữa, cảm ơn!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'Nhân viên phục vụ hỏi: “先生，您要喝茶还是喝咖啡？” — Câu trả lời tự nhiên nhất là:',
+        opts: [
+          '请给我一杯茶，谢谢。',
+          '我每天都在家吃早饭。',
+          '我可以问你一个问题。',
+          '对不起，我不会喝茶。'
+        ],
+        ans: 0,
+        exp: 'Đây là câu hỏi lựa chọn “A 还是 B?”, đáp án tự nhiên là chọn một đồ uống lịch sự: “请给我一杯茶，谢谢。”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt từ dùng cho đồ ăn vs đồ uống: Câu nào nói về một ly trà sữa ĐÚNG nhất?',
+        opts: [
+          '这杯奶茶真好吃！',
+          '这杯奶茶真好喝！',
+          '这本奶茶真好喝！',
+          '这杯奶茶真好看吃！'
+        ],
+        ans: 1,
+        exp: 'Đồ uống dùng lượng từ “杯” và tính từ “好喝” (ngon cho đồ uống), không dùng “好吃” (ngon cho đồ ăn).'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu ĐÚNG ngữ pháp khi muốn xin thêm một cốc nước:',
+        opts: [
+          '请给我再一杯水。',
+          '请再给我一杯水。',
+          '再请给一杯水我。',
+          '请给再我一杯水。'
+        ],
+        ans: 1,
+        exp: 'Phó từ “再” đứng trước động từ “给”: “请再给我一杯水。”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Ăn xong ở nhà hàng Trung Quốc, bạn muốn gọi nhân viên tính tiền, câu chuẩn nhất là:',
+        opts: [
+          '服务员，我要面包！',
+          '服务员，麻烦买单！',
+          '服务员，我可以坐这儿吗？',
+          '服务员，给我看一下菜单！'
+        ],
+        ans: 1,
+        exp: '“买单” (hoặc “结账”) có nghĩa là tính tiền/thanh toán hóa đơn.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc đoạn WeChat của An Ni: “我早上七点半起床，在家喝了一杯牛奶，吃了一半面包就去学校了。中午我想去学校外边买杯奶茶。” — Buổi sáng An Ni đã làm gì?',
+        opts: [
+          'Cô ấy uống cà phê ở quán bên ngoài trường',
+          'Cô ấy ăn hết hai cái bánh mì và hai quả trứng',
+          'Cô ấy uống một ly sữa và ăn nửa cái bánh mì ở nhà',
+          'Cô ấy không ăn sáng vì dậy muộn'
+        ],
+        ans: 2,
+        exp: 'Đoạn văn nói rõ: “在家喝了一杯牛奶，吃了一半面包就去学校了。” (ở nhà uống một ly sữa, ăn một nửa cái bánh mì rồi đến trường).'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Bạn của bạn hỏi: “我可以问你一个问题吗？” — Bạn sẵn lòng trả lời thì nói thế nào?',
+        opts: [
+          '不可以，我喝茶。',
+          '可以，请问吧！',
+          '没有问题，请吃早饭。',
+          '再给我打电话。'
+        ],
+        ans: 1,
+        exp: 'Đồng ý lịch sự với câu hỏi “可以……吗？” là “可以，请问吧！” (Được chứ, bạn cứ hỏi đi!).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Khi gọi “hai ly cà phê” bằng tiếng Trung, cách nói ĐÚNG là:',
+        opts: ['二杯咖啡', '两杯咖啡', '两个杯咖啡', '二个咖啡'],
+        ans: 1,
+        exp: 'Số lượng 2 đứng trước lượng từ “杯” phải dùng “两”, tạo thành “两杯咖啡”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Câu nào sau đây SAI ngữ pháp?',
+        opts: [
+          '请给我一杯水。',
+          '我可以坐这儿吗？',
+          '请你给看一下我菜单。',
+          '我等一下给你打电话。'
+        ],
+        ans: 2,
+        exp: 'Sai trật tự trong “给 + người + động từ”: đúng phải là “请你给我看一下菜单。”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Nhân viên quán cà phê hỏi: “这杯咖啡要加冰还是去冰？” — Nếu bạn muốn uống KHÔNG đá, bạn trả lời:',
+        opts: ['要去冰，谢谢。', '要买单，谢谢。', '要打包，谢谢。', '要一半，谢谢。'],
+        ans: 0,
+        exp: '“去冰” nghĩa là không đá; “加冰” là có đá.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “面包太多了，我们吃不完。” — B đề xuất cách xử lý thực tế nhất ở nhà hàng:',
+        opts: [
+          '那我们打包带回家吧。',
+          '那我们再买两个面包吧。',
+          '那我们给服务员打电话吧。',
+          '那我们现在去学校吧。'
+        ],
+        ans: 0,
+        exp: 'Ăn không hết (“吃不完”) thì gói mang về nhà: “打包带回家”.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc bảng thông báo trước phòng họp: “会议室里不可以吃早饭，可以喝水和茶。请不要大声打电话。” — Điều nào ĐƯỢC PHÉP làm trong phòng họp?',
+        opts: [
+          'Ăn bánh mì và trứng gà',
+          'Gọi điện thoại thật to',
+          'Uống nước và uống trà',
+          'Không được làm gì cả'
+        ],
+        ans: 2,
+        exp: 'Thông báo ghi “不可以吃早饭，可以喝水和茶” → được phép uống nước và trà.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ nào chỉ nhân viên phục vụ bàn ở nhà hàng hoặc quán cà phê?',
+        opts: ['大学生', '服务员', '女士', '先生'],
+        ans: 1,
+        exp: '“服务员” (fúwùyuán) là nhân viên phục vụ bàn.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu: “我______给你打电话，现在有点儿忙。”',
+        opts: ['一杯', '等一下', '早饭', '女士'],
+        ans: 1,
+        exp: '“等一下” (đợi một lát / lát nữa) nối hợp lý với vế sau “现在有点儿忙” (bây giờ hơi bận).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Trong các từ sau, từ nào là danh từ chỉ “thực đơn”?',
+        opts: ['奶茶', '买单', '菜单', '打包'],
+        ans: 2,
+        exp: '“菜单” (càidān) là thực đơn; “买单” là tính tiền, “奶茶” là trà sữa, “打包” là gói mang về.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Nhân viên quán ăn chào một vị khách nam lớn tuổi một cách lịch sự sẽ gọi là:',
+        opts: ['先生，请坐！', '女士，请坐！', '鸡蛋，请坐！', '早饭，请坐！'],
+        ans: 0,
+        exp: 'Gọi khách nam lịch sự dùng “先生” (xiānshēng); gọi khách nữ dùng “女士” (nǚshì).'
+      }
+    ]
+  },
+
+  // =========================================================================
+  // LESSON 14: 我看了一个电影
+  // =========================================================================
+  {
+    id: 14,
+    level: 'hsk1',
+    titleZh: '我看了一个电影',
+    titleVi: 'Tôi đã xem một bộ phim',
+    titleEn: 'I watched a movie',
+    pages: '099–106',
+    topic: 'Giải trí, sở thích và kể lại hoạt động đã xảy ra',
+    objectives: [
+      'Kể lại các hoạt động giải trí đã hoàn thành bằng trợ từ động thái 了',
+      'Phân biệt cách phủ định quá khứ 没(有) + V (không kèm 了) và câu cấm 不要',
+      'Dùng chính xác phó từ 都, đại từ 有些 / 有的 / 哪些',
+      'Hiểu và vận dụng từ ly hợp 说话 và bổ ngữ kết quả 听见'
+    ],
+    words: [
+      ['电影', 'diànyǐng', 'n.', 'phim, điện ảnh', 'movie, film', '昨天晚上我看了一个电影。', 'Zuótiān wǎnshang wǒ kàn le yí ge diànyǐng.', 'Tối hôm qua tôi đã xem một bộ phim.'],
+      ['看', 'kàn', 'v.', 'xem, nhìn, đọc', 'to watch, to look, to read', '周末我喜欢在家看电视。', 'Zhōumò wǒ xǐhuan zài jiā kàn diànshì.', 'Cuối tuần tôi thích xem tivi ở nhà.'],
+      ['电视', 'diànshì', 'n.', 'tivi, truyền hình', 'television, TV', '妈妈每天晚上都看电视。', 'Māma měitiān wǎnshang dōu kàn diànshì.', 'Tối nào mẹ cũng xem tivi.'],
+      ['听', 'tīng', 'v.', 'nghe', 'to listen', '我喜欢一边看书一边听音乐。', 'Wǒ xǐhuan yìbiān kànshū yìbiān tīng yīnyuè.', 'Tôi thích vừa đọc sách vừa nghe nhạc.'],
+      ['音乐', 'yīnyuè', 'n.', 'âm nhạc', 'music', '这个电影的音乐很好听。', 'Zhège diànyǐng de yīnyuè hěn hǎotīng.', 'Nhạc của bộ phim này rất hay.'],
+      ['喜欢', 'xǐhuan', 'v.', 'thích', 'to like', '你喜欢看中国电影吗？', 'Nǐ xǐhuan kàn Zhōngguó diànyǐng ma?', 'Bạn có thích xem phim Trung Quốc không?'],
+      ['觉得', 'juéde', 'v.', 'cảm thấy, cho rằng', 'to feel, to think', '我觉得这个电影很好看。', 'Wǒ juéde zhège diànyǐng hěn hǎokàn.', 'Tôi thấy bộ phim này rất hay.'],
+      ['好看', 'hǎokàn', 'adj.', 'hay (phim/sách), đẹp', 'good-looking, interesting to watch', '杨同乐觉得昨天的电影真好看！', 'Yáng Tónglè juéde zuótiān de diànyǐng zhēn hǎokàn!', 'Dương Đồng Nhạc thấy bộ phim hôm qua hay thật!'],
+      ['一起', 'yìqǐ', 'adv.', 'cùng nhau', 'together', '晚上我们一起去看电影吧。', 'Wǎnshang wǒmen yìqǐ qù kàn diànyǐng ba.', 'Tối nay chúng ta cùng nhau đi xem phim nhé.'],
+      ['个', 'ge', 'mw.', 'cái, chiếc, người (lượng từ chung)', 'general measure word', '我昨天买了两个本子。', 'Wǒ zuótiān mǎi le liǎng ge běnzi.', 'Hôm qua tôi đã mua hai quyển vở.'],
+      ['中午', 'zhōngwǔ', 'n.', 'buổi trưa', 'noon, midday', '我中午和朋友一起吃饭了。', 'Wǒ zhōngwǔ hé péngyou yìqǐ chīfàn le.', 'Buổi trưa tôi đã cùng bạn ăn cơm rồi.'],
+      ['开', 'kāi', 'v.', 'mở; lái xe, khởi hành', 'to open; to drive, to depart', '火车中午十二点开。', 'Huǒchē zhōngwǔ shí\'èr diǎn kāi.', 'Tàu hỏa khởi hành lúc 12 giờ trưa.'],
+      ['有些', 'yǒuxiē', 'pron.', 'một số, một vài', 'some', '有些电影很有意思。', 'Yǒuxiē diànyǐng hěn yǒuyìsi.', 'Một số bộ phim rất thú vị.'],
+      ['有的', 'yǒude', 'pron.', 'có cái/người thì...', 'some (people/things)', '有的学生喜欢听音乐，有的喜欢看书。', 'Yǒude xuésheng xǐhuan tīng yīnyuè, yǒude xǐhuan kànshū.', 'Có học sinh thích nghe nhạc, có bạn thích đọc sách.'],
+      ['写', 'xiě', 'v.', 'viết', 'to write', '我上午写了十个汉字。', 'Wǒ shàngwǔ xiě le shí ge Hànzì.', 'Sáng nay tôi đã viết mười chữ Hán.'],
+      ['都', 'dōu', 'adv.', 'đều, tất cả đều', 'both, all', '我们都很喜欢看这个电影。', 'Wǒmen dōu hěn xǐhuan kàn zhège diànyǐng.', 'Chúng tôi đều rất thích xem bộ phim này.'],
+      ['听见', 'tīngjiàn', 'v.', 'nghe thấy', 'to hear', '你听见老师说话了吗？', 'Nǐ tīngjiàn lǎoshī shuōhuà le ma?', 'Bạn có nghe thấy thầy giáo nói gì không?'],
+      ['不要', 'bú yào', 'adv.', 'đừng (làm gì)', 'don\'t', '看电影的时候不要说话。', 'Kàn diànyǐng de shíhou bú yào shuōhuà.', 'Khi xem phim đừng nói chuyện.'],
+      ['说话', 'shuōhuà', 'v.o.', 'nói chuyện', 'to speak, to talk', '教室里请不要大声说话。', 'Jiàoshì lǐ qǐng bú yào dàshēng shuōhuà.', 'Trong lớp học xin đừng nói chuyện to.'],
+      ['哪些', 'nǎxiē', 'pron.', 'những... nào', 'which (plural)', '你喜欢听哪些音乐？', 'Nǐ xǐhuan tīng nǎxiē yīnyuè?', 'Bạn thích nghe những thể loại nhạc nào?'],
+      ['字', 'zì', 'n.', 'chữ, chữ viết', 'character, word', '老师今天教了我们哪些字？', 'Lǎoshī jīntiān jiāo le wǒmen nǎxiē zì?', 'Hôm nay thầy giáo đã dạy chúng ta những chữ nào?'],
+      ['晚', 'wǎn', 'adj./adv.', 'muộn, trễ', 'late', '今天太晚了，我们回家吧。', 'Jīntiān tài wǎn le, wǒmen huíjiā ba.', 'Hôm nay muộn quá rồi, chúng ta về nhà đi.']
+    ],
+    levelUpWords: [
+      ['电影院', 'diànyǐngyuàn', 'n.', 'rạp chiếu phim', 'cinema, movie theater', '我们晚上在电影院门口见面。', 'Wǒmen wǎnshang zài diànyǐngyuàn ménkǒu jiànmiàn.', 'Tối nay chúng ta gặp nhau ở cửa rạp chiếu phim nhé.', 'Nơi diễn ra hành động “看电影”; tại Trung Quốc giới trẻ thường đặt vé qua app Maoyan (猫眼) hoặc Taopiaopiao (淘票票).'],
+      ['电影票', 'diànyǐngpiào', 'n.', 'vé xem phim', 'movie ticket', '我买了两张电影票。', 'Wǒ mǎi le liǎng zhāng diànyǐngpiào.', 'Tôi đã mua hai vé xem phim.', 'Lưu ý lượng từ chuẩn cho vé giấy/vé điện tử là “张” (zhāng), không dùng “个”.'],
+      ['刷手机', 'shuā shǒujī', 'v.o.', 'lướt điện thoại', 'to scroll on one\'s phone', '别一直刷手机了，早点睡吧。', 'Bié yìzhí shuā shǒujī le, zǎodiǎn shuì ba.', 'Đừng lướt điện thoại mãi nữa, ngủ sớm đi.', 'Khẩu ngữ cực phổ biến ở Trung Quốc hiện đại (tương tự “刷抖音” - lướt Douyin, “刷微信” - lướt WeChat).'],
+      ['有意思', 'yǒuyìsi', 'adj.', 'thú vị, hay ho', 'interesting, fun', '我觉得这部电影很有意思！', 'Wǒ juéde zhè bù diànyǐng hěn yǒuyìsi!', 'Tôi thấy bộ phim này rất thú vị!', 'Dùng khi khen nội dung phim/sách/hoạt động hấp dẫn, nâng cấp cho từ “好看” đơn giản.'],
+      ['无聊', 'wúliáo', 'adj.', 'nhàm chán, buồn tẻ', 'boring, bored', '周末一个人在家有点儿无聊。', 'Zhōumò yí ge rén zài jiā yǒudiǎnr wúliáo.', 'Cuối tuần ở nhà một mình hơi chán.', 'Từ trái nghĩa trực tiếp với “有意思”, rất hay dùng trong tin nhắn WeChat hàng ngày.'],
+      ['部', 'bù', 'mw.', 'bộ (lượng từ cho phim, tiểu thuyết)', 'measure word for movies/works', '你看过那部中国电影吗？', 'Nǐ kàn guo nà bù Zhōngguó diànyǐng ma?', 'Bạn đã xem bộ phim Trung Quốc đó chưa?', 'Trong HSK 1 dùng “个电影”, nhưng người bản xứ thường dùng “部电影” (bù diànyǐng) — dùng vào sẽ cực kỳ tự nhiên!'],
+      ['听歌', 'tīnggē', 'v.o.', 'nghe nhạc, nghe bài hát', 'to listen to songs', '我坐地铁的时候喜欢听歌。', 'Wǒ zuò dìtiě de shíhou xǐhuan tīnggē.', 'Lúc đi tàu điện ngầm tôi thích nghe nhạc.', 'Cách nói ngắn gọn, đời thường hơn hẳn so với “听音乐” khi nói chuyện giữa bạn bè.'],
+      ['别', 'bié', 'adv.', 'đừng (khẩu ngữ)', 'don\'t (casual)', '电影开始了，别说话！', 'Diànyǐng kāishǐ le, bié shuōhuà!', 'Phim bắt đầu rồi, đừng nói chuyện!', 'Phiên bản khẩu ngữ siêu ngắn của “不要” (bú yào), cực kỳ hay dùng trong đời sống hàng ngày.'],
+      ['发朋友圈', 'fā péngyouquān', 'v.o.', 'đăng bài lên Moments (WeChat)', 'to post on WeChat Moments', '看完电影她马上发了朋友圈。', 'Kàn wán diànyǐng tā mǎshàng fā le péngyouquān.', 'Xem phim xong cô ấy đăng ngay lên Moments.', 'Phản ánh đúng thói quen mạng xã hội ở Trung Quốc (朋友圈 = trang cá nhân trên WeChat).']
+    ],
+    grammar: [
+      {
+        title: '1. Trợ từ động thái “了” (Hành động đã hoàn thành)',
+        titleEn: '1. Aspect particle “了” (Completed action)',
+        formula: 'S + V + 了 + (Số lượng/Tân ngữ)  |  Phủ định: S + 没(有) + V + O',
+        desc: 'Đặt “了” ngay sau động từ để nhấn mạnh hành động đã xảy ra hoặc đã hoàn thành (thường đi kèm tân ngữ có số lượng như “一个电影”, “十个字”). Khi phủ định, dùng “没(有) + Động từ” và BẮT BUỘC BỎ “了”.',
+        descEn: 'Place “了” directly after a verb to indicate a completed action, especially with a quantified object. To negate, use “没(有) + V” and drop “了”.',
+        tip: '❌ Sai: 我昨天没看了一个电影。 → ✅ Đúng: 我昨天没看电影。 (đã có “没” thì tuyệt đối không còn “了”).',
+        examples: [
+          ['昨天晚上我看了一个电影。', 'Zuótiān wǎnshang wǒ kàn le yí ge diànyǐng.', 'Tối hôm qua tôi đã xem một bộ phim.'],
+          ['他上午写了很多汉字。', 'Tā shàngwǔ xiě le hěn duō Hànzì.', 'Sáng nay anh ấy đã viết rất nhiều chữ Hán.'],
+          ['我中午没吃早饭，只喝了咖啡。', 'Wǒ zhōngwǔ méi chī zǎofàn, zhǐ hē le kāfēi.', 'Trưa tôi không ăn sáng, chỉ uống cà phê thôi.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu phủ định ĐÚNG cho “我昨天看了一个电影。”:',
+            opts: [
+              '我昨天不看了电影。',
+              '我昨天没看了电影。',
+              '我昨天没看电影。',
+              '我昨天不是看电影了。'
+            ],
+            ans: 2,
+            exp: 'Phủ định hành động trong quá khứ dùng “没 + V” và bỏ “了”: “我昨天没看电影。”.'
+          },
+          {
+            q: 'Điền vị trí ĐÚNG của “了” trong câu: “王一飞中午 [1] 买 [2] 两个 [3] 面包 [4]”。',
+            opts: ['[1]', '[2]', '[3]', '[4]'],
+            ans: 1,
+            exp: 'Trợ từ động thái “了” đặt ngay sau động từ “买” trước tân ngữ có số lượng: “王一飞中午买了两个面包。”.'
+          },
+          {
+            q: 'Câu nào sau đây diễn đạt đúng “Sáng nay tôi đã viết 5 chữ Hán”?',
+            opts: [
+              '我上午了写五个汉字。',
+              '我上午写五个了汉字。',
+              '我上午写了五个汉字。',
+              '我没上午写了五个汉字。'
+            ],
+            ans: 2,
+            exp: 'Cấu trúc chuẩn: Thời gian (上午) + V (写) + 了 + Số lượng + Tân ngữ (五个汉字).'
+          }
+        ]
+      },
+      {
+        title: '2. Phó từ “都” & Đại từ “有的 / 有些 / 哪些”',
+        titleEn: '2. Adverb “都” & Pronouns “有的 / 有些 / 哪些”',
+        formula: 'Chủ ngữ số nhiều + 都 + V/Adj  |  有的……，有的……',
+        desc: 'Phó từ “都” (đều) đặt trước động từ hoặc tính từ để bao quát toàn bộ chủ ngữ số nhiều. Cấu trúc “有的 A，有的 B” (có người/cái thì A, có người/cái thì B) dùng để chia nhóm đối tượng khi miêu tả sở thích hoặc đặc điểm.',
+        descEn: '“都” precedes the verb/adjective to cover all members of a plural subject. “有的..., 有的...” contrasts subsets (“some..., others...”).',
+        tip: '❌ Sai: 都我们喜欢看电影。 → ✅ Đúng: 我们都喜欢看电影。 (“都” luôn đứng SAU chủ ngữ, TRƯỚC động từ).',
+        examples: [
+          ['我们都很喜欢看电影。', 'Wǒmen dōu hěn xǐhuan kàn diànyǐng.', 'Chúng tôi đều rất thích xem phim.'],
+          ['有的同学喜欢听音乐，有的同学喜欢看书。', 'Yǒude tóngxué xǐhuan tīng yīnyuè, yǒude tóngxué xǐhuan kànshū.', 'Có bạn học thích nghe nhạc, có bạn thích đọc sách.'],
+          ['你昨天看了哪些电影？', 'Nǐ zuótiān kàn le nǎxiē diànyǐng?', 'Hôm qua bạn đã xem những bộ phim nào?']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu có vị trí của “都” ĐÚNG ngữ pháp:',
+            opts: [
+              '都他们会写这个字。',
+              '他们都喜欢听音乐。',
+              '他们喜欢都听音乐。',
+              '他们听音乐都喜欢。'
+            ],
+            ans: 1,
+            exp: '“都” luôn đứng sau chủ ngữ (他们) và trước động từ/tính từ (喜欢).'
+          },
+          {
+            q: 'Điền vào chỗ trống: “______水果很便宜，______水果很贵。”',
+            opts: ['有的……有的……', '哪些……哪些……', '不要……不要……', '都……都……'],
+            ans: 0,
+            exp: 'Dùng cặp “有的……，有的……” để đối chiếu hai nhóm khác nhau (có loại rẻ, có loại đắt).'
+          },
+          {
+            q: 'Muốn hỏi bạn “Bạn thích ăn những món Trung Quốc nào?”, chọn đại từ nghi vấn đúng:',
+            opts: ['有些', '有的', '哪些', '都'],
+            ans: 2,
+            exp: 'Hỏi nhiều lựa chọn (“những ... nào”) dùng “哪些”.'
+          }
+        ]
+      },
+      {
+        title: '3. Câu cấm “不要” & Bổ ngữ kết quả “听见”',
+        titleEn: '3. Imperative “不要” & Resultative “听见”',
+        formula: '不要 + V (+ O)  |  听 + 见 (nghe thấy)',
+        desc: '“不要” (đừng — khẩu ngữ là “别”) đặt trước động từ để khuyên ngăn hoặc nhắc nhở lịch sự không làm gì đó. “听” là hành động nghe (lắng nghe), còn “听见” nhấn mạnh KẾT QUẢ là có nghe thấy âm thanh hay không.',
+        descEn: '“不要” (casual: “别”) precedes a verb to mean “don\'t”. “听” is the action of listening, while “听见” emphasizes actually hearing the sound.',
+        tip: 'Lưu ý từ ly hợp “说话”: khi nói “nói chuyện với ai” thì dùng “跟/和 + người + 说话”, không nói “说话他”.',
+        examples: [
+          ['在电影院里不要大声说话。', 'Zài diànyǐngyuàn lǐ bú yào dàshēng shuōhuà.', 'Trong rạp chiếu phim đừng nói chuyện to.'],
+          ['太晚了，不要刷手机了。', 'Tài wǎn le, bú yào shuā shǒujī le.', 'Muộn quá rồi, đừng lướt điện thoại nữa.'],
+          ['你听见我说话了吗？', 'Nǐ tīngjiàn wǒ shuōhuà le ma?', 'Bạn có nghe thấy tôi nói không?']
+        ],
+        drills: [
+          {
+            q: 'Đang xem phim trong rạp, người ngồi sau nói quá to. Bạn nhắc lịch sự:',
+            opts: [
+              '请不要说话，谢谢。',
+              '请听见说话，谢谢。',
+              '请看电影了，不要。',
+              '说话不要请电影。'
+            ],
+            ans: 0,
+            exp: 'Câu nhắc đừng làm gì dùng “请不要 + V”: “请不要说话，谢谢。”.'
+          },
+          {
+            q: 'Khi gọi điện sóng yếu, muốn hỏi “Bạn nghe thấy tôi nói không?”, dùng từ nào?',
+            opts: ['听', '听见', '好看', '写'],
+            ans: 1,
+            exp: 'Hỏi về kết quả có nghe rõ âm thanh hay không phải dùng bổ ngữ kết quả “听见”.'
+          },
+          {
+            q: 'Phiên bản khẩu ngữ ngắn gọn của “不要” khi nhắn tin với bạn thân là:',
+            opts: ['没', '不', '别', '都'],
+            ans: 2,
+            exp: '“别” (bié) là dạng khẩu ngữ tự nhiên, ngắn gọn tương đương “不要”.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['昨天晚上我和朋友一起看了一个电影，真好看！', 'Zuótiān wǎnshang wǒ hé péngyou yìqǐ kàn le yí ge diànyǐng, zhēn hǎokàn!', 'Tối hôm qua tôi với bạn cùng nhau xem một bộ phim, hay thật đấy!', 'Last night my friend and I watched a movie together—it was so good!', 'Kể lại buổi tối đi xem phim cuối tuần', ['电影', '看', '一起', '好看', '个'], 'V + 了 + số lượng'],
+      ['我觉得这部电影很有意思，音乐也很好听。', 'Wǒ juéde zhè bù diànyǐng hěn yǒuyìsi, yīnyuè yě hěn hǎotīng.', 'Tôi thấy bộ phim này rất thú vị, nhạc cũng rất hay nữa.', 'I think this movie is really interesting, and the music is great too.', 'Review nhanh phim sau khi ra khỏi rạp', ['觉得', '电影', '有意思', '音乐'], '觉得…… / 部'],
+      ['你昨天晚上看电视了吗？我没看，我听歌了。', 'Nǐ zuótiān wǎnshang kàn diànshì le ma? Wǒ méi kàn, wǒ tīnggē le.', 'Tối qua bạn có xem tivi không? Tôi không xem, tôi nghe nhạc rồi.', 'Did you watch TV last night? No, I listened to music instead.', 'Trò chuyện sáng hôm sau ở lớp học', ['看', '电视', '听歌'], '没 + V (bỏ 了)'],
+      ['电影院里请不要说话，大家都想安静地看。', 'Diànyǐngyuàn lǐ qǐng bú yào shuōhuà, dàjiā dōu xiǎng ānjìng de kàn.', 'Trong rạp phim xin đừng nói chuyện, mọi người đều muốn xem yên tĩnh.', 'Please don\'t talk in the theater; everyone wants to watch quietly.', 'Nhắc nhở lịch sự trong rạp chiếu phim', ['电影院', '不要', '说话', '都'], '不要 + V / 都'],
+      ['有的学生喜欢看电影，有的喜欢在家听音乐。', 'Yǒude xuésheng xǐhuan kàn diànyǐng, yǒude xǐhuan zài jiā tīng yīnyuè.', 'Có học sinh thích xem phim, có bạn lại thích nghe nhạc ở nhà.', 'Some students like watching movies, and some like listening to music at home.', 'Kể về sở thích khác nhau của các bạn trong lớp', ['有的', '喜欢', '看', '电影', '听', '音乐'], '有的……，有的……'],
+      ['老师今天教了哪些字？你都写完了吗？', 'Lǎoshī jīntiān jiāo le nǎxiē zì? Nǐ dōu xiě wán le ma?', 'Hôm nay thầy dạy những chữ nào thế? Bạn viết xong hết chưa?', 'Which characters did the teacher teach today? Did you finish writing them all?', 'Hỏi bài bạn cùng lớp qua WeChat', ['哪些', '字', '都', '写'], '哪些 / 都'],
+      ['外边太吵了，我没听见你说话。', 'Wàibian tài chǎo le, wǒ méi tīngjiàn nǐ shuōhuà.', 'Bên ngoài ồn quá, tôi không nghe thấy bạn nói gì cả.', 'It\'s too noisy outside—I didn\'t hear what you said.', 'Khi gọi điện ngoài đường đông đúc', ['听见', '说话'], '没 + 听见'],
+      ['太晚了，别一直刷手机了，明天还要早起呢！', 'Tài wǎn le, bié yìzhí shuā shǒujī le, míngtiān hái yào zǎoqǐ ne!', 'Muộn quá rồi, đừng lướt điện thoại mãi nữa, mai còn phải dậy sớm đấy!', 'It\'s too late—stop scrolling on your phone; we have to wake up early tomorrow!', 'Nhắc bạn cùng phòng đi ngủ sớm', ['晚', '别', '刷手机'], '别 + V / 太……了']
+    ],
+    dialogue: {
+      scene: 'Dương Đồng Nhạc và Vương Nhất Tuyết trò chuyện về buổi tối hôm qua',
+      lines: [
+        { spk: 'A', name: '杨同乐', zh: '一雪，你昨天晚上做什么了？', py: 'Yīxuě, nǐ zuótiān wǎnshang zuò shénme le?', vi: 'Nhất Tuyết ơi, tối hôm qua bạn làm gì thế?' },
+        { spk: 'B', name: '王一雪', zh: '我和白家月去电影院看了一个中国电影。', py: 'Wǒ hé Bái Jiāyuè qù diànyǐngyuàn kàn le yí ge Zhōngguó diànyǐng.', vi: 'Tớ với Bạch Gia Nguyệt đi rạp xem một bộ phim Trung Quốc.' },
+        { spk: 'A', name: '杨同乐', zh: '那个电影好看吗？', py: 'Nàge diànyǐng hǎokàn ma?', vi: 'Bộ phim đó có hay không?' },
+        { spk: 'B', name: '王一雪', zh: '真好看！我觉得很有意思，里面的音乐也很好听。', py: 'Zhēn hǎokàn! Wǒ juéde hěn yǒuyìsi, lǐmiàn de yīnyuè yě hěn hǎotīng.', vi: 'Hay thật sự! Tớ thấy rất thú vị, nhạc trong phim cũng rất hay nữa.' },
+        { spk: 'A', name: '杨同乐', zh: '我也想看！周末我们一起去看吧。', py: 'Wǒ yě xiǎng kàn! Zhōumò wǒmen yìqǐ qù kàn ba.', vi: 'Tớ cũng muốn xem! Cuối tuần tụi mình cùng đi xem nhé.' },
+        { spk: 'B', name: '王一雪', zh: '好啊，我中午先看看还有哪些时间有电影票。', py: 'Hǎo a, wǒ zhōngwǔ xiān kànkan hái yǒu nǎxiē shíjiān yǒu diànyǐngpiào.', vi: 'Được đấy, trưa nay tớ xem trước xem còn suất nào bán vé nhé.' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt đúng “Hôm qua tôi không xem tivi”:',
+        opts: [
+          '我昨天没看了电视。',
+          '我昨天没看电视。',
+          '我昨天不看电视了。',
+          '我昨天没有了看电视。'
+        ],
+        ans: 1,
+        exp: 'Phủ định hành động trong quá khứ dùng “没(有) + Động từ” và bỏ “了”.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “你觉得昨天的电影怎么样？” — B muốn khen bộ phim hay và nhạc hay:',
+        opts: [
+          '我觉得很好看，音乐也很好听。',
+          '我觉得很好吃，也很便宜。',
+          '我昨天没听见电影。',
+          '请不要在教室里说话。'
+        ],
+        ans: 0,
+        exp: 'Khen phim dùng “好看”, khen nhạc dùng “好听”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Lượng từ nào thường được người bản xứ dùng khi nói “một vé xem phim”?',
+        opts: ['本', '杯', '张', '家'],
+        ans: 2,
+        exp: 'Vé (đồ phẳng mỏng) dùng lượng từ “张”: “一张电影票”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Cụm từ nào chỉ hành động “lướt điện thoại” rất phổ biến ở Trung Quốc hiện nay?',
+        opts: ['刷手机', '写汉字', '打电话', '买面包'],
+        ans: 0,
+        exp: '“刷手机” (shuā shǒujī) nghĩa là lướt điện thoại (xem mạng xã hội, video ngắn).'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc bài đăng Moments của Bạch Gia Nguyệt: “周末有些同学去唱歌，有些去逛街。我和王一雪去看了电影，虽然有点儿晚，可是我们都很开心！” — Cuối tuần Bạch Gia Nguyệt đã làm gì?',
+        opts: [
+          'Đi hát karaoke một mình',
+          'Đi mua sắm cùng cả lớp',
+          'Cùng Vương Nhất Tuyết đi xem phim dù hơi muộn nhưng rất vui',
+          'Ở nhà viết chữ Hán'
+        ],
+        ans: 2,
+        exp: 'Bài viết ghi rõ: “我和王一雪去看了电影，虽然有点儿晚，可是我们都很开心！”.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu có vị trí phó từ “都” SAI:',
+        opts: [
+          '我们都喜欢听音乐。',
+          '这些电影都很好看。',
+          '都他们中午吃了饭。',
+          '今天我们都写了汉字。'
+        ],
+        ans: 2,
+        exp: '“都” không bao giờ đứng trước chủ ngữ “他们”. Đúng phải là: “他们中午都吃了饭。”.'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Phân biệt “听” và “听见”: Câu nào có nghĩa là “Tôi không nghe thấy bạn nói”?',
+        opts: [
+          '我不听说话你。',
+          '我没听见你说话。',
+          '我没写你说话。',
+          '我听音乐了。'
+        ],
+        ans: 1,
+        exp: '“没听见” diễn tả kết quả không nghe thấy âm thanh.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'Bạn đang ngồi trong thư viện đọc sách, bàn bên cạnh nói chuyện ồn ào. Bạn nói:',
+        opts: [
+          '不好意思，请不要大声说话。',
+          '你们喜欢哪些音乐？',
+          '中午我们一起看电影吧。',
+          '你们都买了电影票吗？'
+        ],
+        ans: 0,
+        exp: 'Nhắc nhở lịch sự ngừng nói to dùng “不好意思，请不要大声说话。”.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Từ trái nghĩa trực tiếp với “有意思” (thú vị) là:',
+        opts: ['好看', '无聊', '好听', '一起'],
+        ans: 1,
+        exp: '“无聊” (wúliáo) có nghĩa là nhàm chán, buồn tẻ.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu: “______同学喜欢中文歌，______喜欢英文歌。”',
+        opts: ['哪些……哪些', '有的……有的', '不要……不要', '没……没'],
+        ans: 1,
+        exp: 'Dùng “有的……，有的……” để phân loại hai nhóm sở thích khác nhau.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn: “电影晚上七点半开场，我买了两张票。别来太晚，我们七点十分在电影院外边见！” — Hai người hẹn gặp nhau lúc mấy giờ?',
+        opts: ['7 giờ 30 tối', '7 giờ 10 tối', '12 giờ trưa', '8 giờ tối'],
+        ans: 1,
+        exp: 'Tin nhắn viết: “我们七点十分在电影院外边见！” (7h10 gặp bên ngoài rạp phim, còn 7h30 phim mới bắt đầu).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Người bản xứ thường dùng lượng từ “部” đi với danh từ nào?',
+        opts: ['牛奶', '电影', '面包', '咖啡'],
+        ans: 1,
+        exp: '“一部电影” là lượng từ chuẩn tự nhiên cho phim ảnh.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “周末你喜欢做什么？” — B đáp về sở thích giải trí:',
+        opts: [
+          '我喜欢在家听歌，有时候去看电影。',
+          '我昨天没吃早饭。',
+          '火车中午十二点开。',
+          '请给我一半面包。'
+        ],
+        ans: 0,
+        exp: 'Câu hỏi về sở thích cuối tuần, đáp tự nhiên là “我喜欢在家听歌，有时候去看电影。”.'
+      },
+      {
+        cat: 'levelup',
+        q: '“发朋友圈” trong ngữ cảnh đời sống Trung Quốc có nghĩa là:',
+        opts: [
+          'Gửi tiền qua ngân hàng',
+          'Đăng bài viết/ảnh lên WeChat Moments',
+          'Mua vé xem phim trực tuyến',
+          'Gọi điện thoại đường dài'
+        ],
+        ans: 1,
+        exp: '“朋友圈” là tính năng Moments (nhật ký bạn bè) trên ứng dụng WeChat.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sắp xếp thành câu hoàn chỉnh: [1]中午 [2]了 [3]写 [4]十个字 [5]我',
+        opts: [
+          '5 - 1 - 3 - 2 - 4',
+          '1 - 5 - 2 - 3 - 4',
+          '5 - 3 - 1 - 4 - 2',
+          '3 - 2 - 5 - 1 - 4'
+        ],
+        ans: 0,
+        exp: '我 (5) + 中午 (1) + 写 (3) + 了 (2) + 十个字 (4) → “我中午写了十个字。” (Trưa nay tôi đã viết mười chữ).'
+      }
+    ]
+  },
+
+  // =========================================================================
+  // LESSON 15: 大兴机场见！
+  // =========================================================================
+  {
+    id: 15,
+    level: 'hsk1',
+    titleZh: '大兴机场见！',
+    titleVi: 'Hẹn gặp ở sân bay Đại Hưng!',
+    titleEn: 'See you at Daxing Airport!',
+    pages: '107–114',
+    topic: 'Du lịch, giao thông, đón tiễn và hẹn gặp',
+    objectives: [
+      'Trao đổi kế hoạch du lịch, thời gian di chuyển bằng máy bay, tàu hỏa, taxi',
+      'Dùng chính xác giới từ 在, động từ 去 và câu liên động chỉ mục đích',
+      'Vận dụng cấu trúc đẳng lập ……，还/也…… và động từ năng nguyện 要 (sẽ/sắp)',
+      'Hẹn gặp, đón tiễn lịch sự tại sân bay và nhà ga'
+    ],
+    words: [
+      ['机场', 'jīchǎng', 'n.', 'sân bay', 'airport', '我们明天上午去大兴机场。', 'Wǒmen míngtiān shàngwǔ qù Dàxīng Jīchǎng.', 'Sáng mai chúng tôi đi sân bay Đại Hưng.'],
+      ['飞机', 'fēijī', 'n.', 'máy bay', 'airplane', '我去西安坐飞机，两个小时就到了。', 'Wǒ qù Xī\'ān zuò fēijī, liǎng ge xiǎoshí jiù dào le.', 'Tôi đi Tây An bằng máy bay, hai tiếng là đến nơi rồi.'],
+      ['火车', 'huǒchē', 'n.', 'tàu hỏa', 'train', '他昨天坐火车去了北京。', 'Tā zuótiān zuò huǒchē qù le Běijīng.', 'Hôm qua anh ấy đi tàu hỏa tới Bắc Kinh rồi.'],
+      ['出租车', 'chūzūchē', 'n.', 'xe taxi', 'taxi', '我们打出租车去机场吧。', 'Wǒmen dǎ chūzūchē qù jīchǎng ba.', 'Chúng ta bắt taxi đi sân bay đi.'],
+      ['车站', 'chēzhàn', 'n.', 'nhà ga, bến xe', 'station', '火车站在学校前边。', 'Huǒchēzhàn zài xuéxiào qiánbian.', 'Nhà ga tàu hỏa ở phía trước trường học.'],
+      ['旅行', 'lǚxíng', 'v./n.', 'du lịch, đi du lịch', 'to travel, trip', '我喜欢和家人一起去旅行。', 'Wǒ xǐhuan hé jiārén yìqǐ qù lǚxíng.', 'Tôi thích cùng gia đình đi du lịch.'],
+      ['旅游', 'lǚyóu', 'v.', 'đi du lịch, tham quan', 'to tour, to travel for leisure', '明年我想去中国旅游。', 'Míngnián wǒ xiǎng qù Zhōngguó lǚyóu.', 'Năm sau tôi muốn đi du lịch Trung Quốc.'],
+      ['见面', 'jiànmiàn', 'v.o.', 'gặp mặt', 'to meet up', '我们下午三点在大兴机场见面！', 'Wǒmen xiàwǔ sān diǎn zài Dàxīng Jīchǎng jiànmiàn!', 'Chiều 3 giờ chúng ta gặp nhau ở sân bay Đại Hưng nhé!'],
+      ['出发', 'chūfā', 'v.', 'khởi hành, xuất phát', 'to depart, to set off', '明天早上七点从家里出发。', 'Míngtiān zǎoshang qī diǎn cóng jiālǐ chūfā.', '7 giờ sáng mai xuất phát từ nhà.'],
+      ['到', 'dào', 'v.', 'đến, tới', 'to arrive', '飞机晚上八点到北京。', 'Fēijī wǎnshang bā diǎn dào Běijīng.', 'Máy bay đến Bắc Kinh lúc 8 giờ tối.'],
+      ['爱', 'ài', 'v.', 'yêu, rất thích', 'to love, to be fond of', '白家月很爱去中国旅游。', 'Bái Jiāyuè hěn ài qù Zhōngguó lǚyóu.', 'Bạch Gia Nguyệt rất thích đi du lịch Trung Quốc.'],
+      ['哪个', 'nǎge', 'pron.', 'cái nào, nơi nào', 'which one', '你想去哪个机场接他？', 'Nǐ xiǎng qù nǎge jīchǎng jiē tā?', 'Bạn muốn đến sân bay nào đón anh ấy?'],
+      ['去年', 'qùnián', 'n.', 'năm ngoái', 'last year', '我去年和朋友去西安旅行了。', 'Wǒ qùnián hé péngyou qù Xī\'ān lǚxíng le.', 'Năm ngoái tôi đã cùng bạn đi du lịch Tây An.'],
+      ['男朋友', 'nánpéngyou', 'n.', 'bạn trai', 'boyfriend', '她下午去机场接男朋友。', 'Tā xiàwǔ qù jīchǎng jiē nánpéngyou.', 'Chiều nay cô ấy đi sân bay đón bạn trai.'],
+      ['几', 'jǐ', 'num./pron.', 'mấy, vài', 'how many, a few', '你们打算在北京玩几天？', 'Nǐmen dǎsuàn zài Běijīng wán jǐ tiān?', 'Các bạn định chơi ở Bắc Kinh mấy ngày?'],
+      ['早', 'zǎo', 'adj./adv.', 'sớm', 'early', '明天我们要早一点儿出发。', 'Míngtiān wǒmen yào zǎo yìdiǎnr chūfā.', 'Ngày mai chúng ta phải xuất phát sớm một chút.'],
+      ['好玩儿', 'hǎowánr', 'adj.', 'vui, thú vị (chỗ chơi)', 'fun, enjoyable', '西安有很多好玩儿的地方。', 'Xī\'ān yǒu hěn duō hǎowánr de dìfang.', 'Tây An có rất nhiều chỗ chơi thú vị.'],
+      ['接', 'jiē', 'v.', 'đón (ai đó), nhận', 'to pick up, to meet', '我开车去车站接你。', 'Wǒ kāichē qù chēzhàn jiē nǐ.', 'Tôi lái xe ra nhà ga đón bạn.'],
+      ['住', 'zhù', 'v.', 'ở, sống, lưu trú', 'to live, to stay', '你朋友来北京以后住在哪儿？', 'Nǐ péngyou lái Běijīng yǐhòu zhù zài nǎr?', 'Bạn của bạn sau khi tới Bắc Kinh sẽ ở đâu?'],
+      ['家人', 'jiārén', 'n.', 'người nhà, gia đình', 'family members', '春节我要回家看家人。', 'Chūnjié wǒ yào huíjiā kàn jiārén.', 'Tết tôi sẽ về nhà thăm người thân.'],
+      ['时间', 'shíjiān', 'n.', 'thời gian', 'time', '你明天下午有时间吗？', 'Nǐ míngtiān xiàwǔ yǒu shíjiān ma?', 'Chiều mai bạn có thời gian không?'],
+      ['小时', 'xiǎoshí', 'n.', 'giờ, tiếng (khoảng thời gian)', 'hour', '从家到机场要一个小时。', 'Cóng jiā dào jīchǎng yào yí ge xiǎoshí.', 'Từ nhà đến sân bay mất một tiếng.']
+    ],
+    levelUpWords: [
+      ['打车', 'dǎchē', 'v.o.', 'bắt xe / gọi xe công nghệ', 'to hail a taxi / ride-share', '我们用滴滴打车去机场吧。', 'Wǒmen yòng Dīdī dǎchē qù jīchǎng ba.', 'Tụi mình dùng Didi gọi xe ra sân bay đi.', 'Ngắn gọn hơn “打出租车” rất nhiều; ở Trung Quốc mọi người đều gọi xe qua app Didi (滴滴) hoặc Gaode (高德).'],
+      ['高铁', 'gāotiě', 'n.', 'tàu cao tốc', 'high-speed rail', '坐高铁从北京到上海很快。', 'Zuò gāotiě cóng Běijīng dào Shànghǎi hěn kuài.', 'Đi tàu cao tốc từ Bắc Kinh tới Thượng Hải rất nhanh.', 'Phương tiện du lịch liên tỉnh nhanh và phổ biến nhất Trung Quốc hiện nay, vượt trội hơn tàu hỏa thường (“火车”).'],
+      ['地铁', 'dìtiě', 'n.', 'tàu điện ngầm', 'subway, metro', '坐地铁去大兴机场又快又便宜。', 'Zuò dìtiě qù Dàxīng Jīchǎng yòu kuài yòu piányi.', 'Đi tàu điện ngầm ra sân bay Đại Hưng vừa nhanh vừa rẻ.', 'Thực tế ở Bắc Kinh có tuyến tàu tốc hành ra thẳng sân bay Đại Hưng (大兴机场线), tránh kẹt xe giờ cao điểm.'],
+      ['行李', 'xíngli', 'n.', 'hành lý', 'luggage, baggage', '我的行李有点儿重，谢谢你帮我！', 'Wǒ de xíngli yǒudiǎnr zhòng, xièxie nǐ bāng wǒ!', 'Hành lý của tôi hơi nặng, cảm ơn bạn giúp tôi nhé!', 'Từ khóa không thể thiếu khi ra sân bay, nhà ga; có thể nói thêm “行李箱” (vali kéo).'],
+      ['机票', 'jīpiào', 'n.', 'vé máy bay', 'flight ticket', '我已经在网上买了机票。', 'Wǒ yǐjīng zài wǎngshang mǎi le jīpiào.', 'Tôi đã mua vé máy bay trên mạng rồi.', 'Kết hợp tự nhiên với lượng từ “张”: “一张机票” (một vé máy bay).'],
+      ['酒店', 'jiǔdiàn', 'n.', 'khách sạn', 'hotel', '我们住的酒店离机场很近。', 'Wǒmen zhù de jiǔdiàn lí jīchǎng hěn jìn.', 'Khách sạn chúng tôi ở rất gần sân bay.', 'Khẩu ngữ thường nói “订酒店” (đặt khách sạn) khi lên kế hoạch du lịch.'],
+      ['到了', 'dào le', 'v.+part.', 'đến nơi rồi', 'arrived', '我到了！你在哪个门等我？', 'Wǒ dào le! Nǐ zài nǎge mén děng wǒ?', 'Tôi đến nơi rồi! Bạn đang đợi tôi ở cổng nào thế?', 'Câu nhắn WeChat kinh điển nhất khi đi đón tiễn hoặc hẹn gặp ngoài đời.'],
+      ['一路平安', 'yílù píng\'ān', 'idiom', 'thượng lộ bình an', 'have a safe trip', '祝你一路平安，到了发微信！', 'Zhù nǐ yílù píng\'ān, dào le fā Wēixìn!', 'Chúc bạn thượng lộ bình an, đến nơi nhớ nhắn WeChat nhé!', 'Lời chúc tiễn bạn đi máy bay/tàu hỏa lịch sự và ấm áp nhất bằng tiếng Trung.'],
+      ['打卡', 'dǎkǎ', 'v.o.', 'check-in (địa điểm du lịch)', 'to check in at a spot', '大兴机场真好看，很多人来打卡！', 'Dàxīng Jīchǎng zhēn hǎokàn, hěn duō rén lái dǎkǎ!', 'Sân bay Đại Hưng đẹp thật, rất nhiều người tới check-in!', 'Từ lóng mạng xã hội siêu thông dụng tại Trung Quốc khi đi du lịch hoặc thăm quán xá nổi tiếng.']
+    ],
+    grammar: [
+      {
+        title: '1. Cách dùng “在” và “去” + Câu liên động chỉ mục đích',
+        titleEn: '1. “在” vs “去” & Serial verb constructions',
+        formula: 'S + 在 + Địa điểm + V  |  S + 去 + Địa điểm + V (đến đâu làm gì)',
+        desc: '“在 + Địa điểm + V” nhấn mạnh hành động diễn ra TẠI nơi nào đó. “去 + Địa điểm + V” là câu liên động chỉ mục đích (đi đến đâu để làm gì). Bạn cũng có thể nối thêm phương tiện phía trước: “坐飞机去西安旅游” (đi máy bay tới Tây An du lịch).',
+        descEn: '“在 + Place + V” states where an action happens. “去 + Place + V” is a serial-verb construction showing purpose (“go somewhere to do something”).',
+        tip: '❌ Sai: 我们见面在大兴机场。 → ✅ Đúng: 我们在大兴机场见面。 (địa điểm phải đặt TRƯỚC động từ!).',
+        examples: [
+          ['我们明天下午在大兴机场见面。', 'Wǒmen míngtiān xiàwǔ zài Dàxīng Jīchǎng jiànmiàn.', 'Chiều mai chúng ta gặp nhau ở sân bay Đại Hưng.'],
+          ['我去机场接我的男朋友。', 'Wǒ qù jīchǎng jiē wǒ de nánpéngyou.', 'Tôi đi sân bay đón bạn trai của tôi.'],
+          ['他们坐高铁去北京旅行。', 'Tāmen zuò gāotiě qù Běijīng lǚxíng.', 'Họ đi tàu cao tốc tới Bắc Kinh du lịch.']
+        ],
+        drills: [
+          {
+            q: 'Chọn câu ĐÚNG trật tự tiếng Trung cho “Tôi đến sân bay đón bạn trai”:',
+            opts: [
+              '我去接机场男朋友。',
+              '我去机场接男朋友。',
+              '我接男朋友去机场。',
+              '我在机场去接男朋友。'
+            ],
+            ans: 1,
+            exp: 'Câu liên động chỉ mục đích: 去 + Địa điểm (机场) + Động từ mục đích (接男朋友).'
+          },
+          {
+            q: 'Điền vào chỗ trống: “我们明天上午十点______大兴机场见面吧！”',
+            opts: ['去', '到', '在', '坐'],
+            ans: 2,
+            exp: 'Động từ “见面” diễn ra tại một địa điểm cố định thì dùng giới từ “在 + Địa điểm + 见面”.'
+          },
+          {
+            q: 'Sắp xếp thành câu hoàn chỉnh: [1]去北京 [2]坐飞机 [3]我 [4]旅游 [5]明天',
+            opts: [
+              '3 - 5 - 2 - 1 - 4',
+              '3 - 2 - 5 - 4 - 1',
+              '5 - 1 - 3 - 2 - 4',
+              '3 - 5 - 1 - 2 - 4'
+            ],
+            ans: 0,
+            exp: '我 (3) + 明天 (5) + 坐飞机 (2) + 去北京 (1) + 旅游 (4) → “我明天坐飞机去北京旅游。”.'
+          }
+        ]
+      },
+      {
+        title: '2. Câu đẳng lập “……，还/也……”',
+        titleEn: '2. Additive clauses with “……，还/也……”',
+        formula: 'A + V/Adj1，还 / 也 + V/Adj2',
+        desc: 'Dùng “还” (hái) hoặc “也” (yě) nối hai vế câu để bổ sung thêm thông tin, hoạt động hoặc tính chất cho cùng một chủ ngữ. Ví dụ: vừa miêu tả món ăn ngon lại vừa đẹp, hoặc vừa đi du lịch vừa thăm người thân.',
+        descEn: '“还” and “也” link clauses to add extra actions or qualities for the same subject (“..., and also...”).',
+        tip: 'Lưu ý: “还” và “也” đều đứng SAU chủ ngữ và TRƯỚC động từ/tính từ (nếu dùng với “很” thì nói “还很好看”, “也很好玩儿”).',
+        examples: [
+          ['西安有很多好玩儿的地方，还有很多好吃的。', 'Xī\'ān yǒu hěn duō hǎowánr de dìfang, hái yǒu hěn duō hǎochī de.', 'Tây An có rất nhiều chỗ chơi vui, lại còn nhiều món ngon nữa.'],
+          ['我去北京看家人，也打算去旅游。', 'Wǒ qù Běijīng kàn jiārén, yě dǎsuàn qù lǚyóu.', 'Tôi đi Bắc Kinh thăm người nhà, cũng định đi du lịch nữa.'],
+          ['大兴机场很大，还很好看！', 'Dàxīng Jīchǎng hěn dà, hái hěn hǎokàn!', 'Sân bay Đại Hưng rất lớn, lại còn rất đẹp nữa!']
+        ],
+        drills: [
+          {
+            q: 'Hoàn thành câu: “北京的烤鸭很好吃，______不贵。”',
+            opts: ['还', '几', '在', '到'],
+            ans: 0,
+            exp: 'Dùng “还” để bổ sung thêm ưu điểm thứ hai (đã ngon lại còn không đắt).'
+          },
+          {
+            q: 'Chọn vị trí ĐÚNG của “还” trong câu: “我 [1] 去机场 [2] 接他 [3]，[4] 打算和他吃晚饭。”',
+            opts: ['[1]', '[2]', '[3]', '[4]'],
+            ans: 3,
+            exp: '“还” đứng ở đầu vế bổ sung ngay trước động từ “打算”: “我还打算和他吃晚饭。”.'
+          },
+          {
+            q: 'Trong câu “大兴机场很大，也很漂亮！”, có thể thay “也” bằng từ nào mà nghĩa vẫn tự nhiên?',
+            opts: ['再', '还', '没', '别'],
+            ans: 1,
+            exp: '“还” và “也” đều có thể bổ sung tính chất song song trong câu đẳng lập.'
+          }
+        ]
+      },
+      {
+        title: '3. Biểu đạt kế hoạch tương lai “要” & Khoảng thời gian “小时”',
+        titleEn: '3. Future plan “要” & Duration “小时”',
+        formula: 'Thời gian + 要 + V  |  Số từ + 个 + 小时',
+        desc: '“要” trong bài dùng trước động từ để chỉ kế hoạch sắp diễn ra (“sẽ, sắp, phải”). Khi nói về độ dài thời gian di chuyển bằng tiếng đồng hồ, BẮT BUỘC dùng “个” giữa số từ và “小时” (một tiếng = 一个小时; hai tiếng = 两个小时).',
+        descEn: '“要” before a verb expresses upcoming plans/intentions. Duration in hours requires “个” between the number and “小时” (e.g., “两个小时”).',
+        tip: '❌ Sai: 坐飞机要两小时。 (nói tắt dễ nhầm trong sơ cấp) → ✅ Chuẩn HSK: 坐飞机要两个小时。 (phân biệt: “两点” là 2 giờ đồng hồ trên mặt đồng hồ, “两个小时” là khoảng thời gian 2 tiếng).',
+        examples: [
+          ['飞机明天早上八点要出发了。', 'Fēijī míngtiān zǎoshang bā diǎn yào chūfā le.', 'Máy bay sẽ khởi hành lúc 8 giờ sáng mai.'],
+          ['从学校到机场要一个小时。', 'Cóng xuéxiào dào jīchǎng yào yí ge xiǎoshí.', 'Từ trường đến sân bay mất một tiếng.'],
+          ['我们明天要早一点儿出发。', 'Wǒmen míngtiān yào zǎo yìdiǎnr chūfā.', 'Ngày mai chúng ta phải xuất phát sớm một chút.']
+        ],
+        drills: [
+          {
+            q: 'Phân biệt “点” và “小时”: Câu nào diễn đạt đúng “Tôi đã đợi anh ấy hai tiếng”?',
+            opts: [
+              '我等了他两点。',
+              '我等了他两个小时。',
+              '我等了他二小时。',
+              '我等了他两时间。'
+            ],
+            ans: 1,
+            exp: 'Khoảng thời gian 2 tiếng đồng hồ phải nói là “两个小时” (không dùng “两点” vì “两点” là mốc 2 giờ).'
+          },
+          {
+            q: 'Câu hỏi “Từ nhà đến ga tàu mất bao lâu?”, chọn câu đúng:',
+            opts: [
+              '从家到车站要几个小时？',
+              '从家到车站要几时间？',
+              '从家到车站几点了？',
+              '从家到车站去哪儿？'
+            ],
+            ans: 0,
+            exp: 'Hỏi mất mấy tiếng dùng “要几个小时？”.'
+          },
+          {
+            q: '“明天我们要早出发。” — Từ “要” ở đây biểu đạt ý gì?',
+            opts: [
+              'Đã xảy ra hôm qua',
+              'Kế hoạch sắp làm / cần phải làm ngày mai',
+              'Cấm đoán không được làm',
+              'Xin phép lịch sự'
+            ],
+            ans: 1,
+            exp: '“要” đi với mốc thời gian tương lai “明天” biểu thị kế hoạch hoặc yêu cầu sắp thực hiện.'
+          }
+        ]
+      }
+    ],
+    takeawaySentences: [
+      ['我下午要去大兴机场接男朋友，你要不要一起去？', 'Wǒ xiàwǔ yào qù Dàxīng Jīchǎng jiē nánpéngyou, nǐ yào bu yào yìqǐ qù?', 'Chiều nay tôi ra sân bay Đại Hưng đón bạn trai, bạn có muốn đi cùng không?', 'I\'m going to Daxing Airport this afternoon to pick up my boyfriend—want to come along?', 'Rủ bạn đi đón người thân ở sân bay', ['机场', '接', '男朋友', '一起'], '去 + Địa điểm + V'],
+      ['从家打车到机场要一个小时，我们早点儿出发吧！', 'Cóng jiā dǎchē dào jīchǎng yào yí ge xiǎoshí, wǒmen zǎodiǎnr chūfā ba!', 'Từ nhà gọi xe ra sân bay mất một tiếng, tụi mình xuất phát sớm chút đi!', 'It takes an hour by taxi from home to the airport—let\'s leave early!', 'Giục bạn chuẩn bị ra sân bay cho kịp giờ', ['打车', '到', '机场', '小时', '早', '出发'], '从 A 到 B 要 + thời gian'],
+      ['西安有很多好玩儿的地方，还有很多好吃的！', 'Xī\'ān yǒu hěn duō hǎowánr de dìfang, hái yǒu hěn duō hǎochī de!', 'Tây An có rất nhiều chỗ chơi vui, lại còn nhiều món ngon nữa!', 'Xi\'an has lots of fun places and lots of delicious food too!', 'Kể trải nghiệm du lịch cho bạn nghe', ['好玩儿', '还'], '……，还……'],
+      ['你明年打算去哪个城市旅游？', 'Nǐ míngnián dǎsuàn qù nǎge chéngshì lǚyóu?', 'Năm sau bạn định đi thành phố nào du lịch thế?', 'Which city do you plan to travel to next year?', 'Hỏi thăm kế hoạch du lịch năm tới', ['哪个', '旅游'], '哪个 + N'],
+      ['我去年坐飞机去了北京，今年想坐高铁去上海。', 'Wǒ qùnián zuò fēijī qù le Běijīng, jīnnián xiǎng zuò gāotiě qù Shànghǎi.', 'Năm ngoái tôi đi máy bay tới Bắc Kinh, năm nay muốn đi tàu cao tốc tới Thượng Hải.', 'Last year I flew to Beijing; this year I want to take high-speed rail to Shanghai.', 'So sánh phương tiện đi du lịch', ['去年', '飞机', '高铁'], '坐 + phương tiện + 去'],
+      ['祝你一路平安，到了酒店记得给我发微信！', 'Zhù nǐ yílù píng\'ān, dào le jiǔdiàn jìde gěi wǒ fā Wēixìn!', 'Chúc bạn thượng lộ bình an, đến khách sạn nhớ nhắn WeChat cho tôi nhé!', 'Have a safe trip, and remember to text me on WeChat when you arrive at the hotel!', 'Tiễn bạn trước giờ lên máy bay', ['一路平安', '到', '酒店'], '一路平安'],
+      ['大兴机场真大，很多年轻人专门来这儿打卡！', 'Dàxīng Jīchǎng zhēn dà, hěn duō niánqīngrén zhuānmén lái zhèr dǎkǎ!', 'Sân bay Đại Hưng rộng thật đấy, rất nhiều bạn trẻ cố tình tới đây check-in!', 'Daxing Airport is huge—lots of young people come here just to check in!', 'Khen kiến trúc sân bay khi vừa đặt chân tới', ['机场', '打卡'], '真 + Adj'],
+      ['明天下午三点见，我到了给你打电话！', 'Míngtiān xiàwǔ sān diǎn jiàn, wǒ dào le gěi nǐ dǎ diànhuà!', '3 giờ chiều mai gặp nhé, đến nơi tôi gọi điện cho bạn!', 'See you tomorrow at 3 PM—I\'ll call you when I arrive!', 'Chốt hẹn đón tại nhà ga/sân bay', ['到', '见面', '打电话'], '到了……']
+    ],
+    dialogue: {
+      scene: 'An Ni và Trần Thiên Trung bàn kế hoạch ra sân bay Đại Hưng đón người nhà',
+      lines: [
+        { spk: 'A', name: '陈天中', zh: '安妮，你明天下午有时间吗？', py: 'Ānní, nǐ míngtiān xiàwǔ yǒu shíjiān ma?', vi: 'An Ni ơi, chiều mai bạn có thời gian không?' },
+        { spk: 'B', name: '安妮', zh: '有啊，怎么了？', py: 'Yǒu a, zěnme le?', vi: 'Có chứ, sao thế?' },
+        { spk: 'A', name: '陈天中', zh: '我家人明天坐飞机来北京旅行，我要去大兴机场接他们。', py: 'Wǒ jiārén míngtiān zuò fēijī lái Běijīng lǚxíng, wǒ yào qù Dàxīng Jīchǎng jiē tāmen.', vi: 'Người nhà tôi ngày mai đi máy bay tới Bắc Kinh du lịch, tôi phải ra sân bay Đại Hưng đón họ.' },
+        { spk: 'B', name: '安妮', zh: '好啊，我跟你一起去！他们要住几天？', py: 'Hǎo a, wǒ gēn nǐ yìqǐ qù! Tāmen yào zhù jǐ tiān?', vi: 'Được chứ, tôi đi cùng bạn! Họ định ở lại mấy ngày?' },
+        { spk: 'A', name: '陈天中', zh: '住五天，我们要去很多好玩儿的地方！从这儿打车要一个小时，我们明天两点出发吧。', py: 'Zhù wǔ tiān, wǒmen yào qù hěn duō hǎowánr de dìfang! Cóng zhèr dǎchē yào yí ge xiǎoshí, wǒmen míngtiān liǎng diǎn chūfā ba.', vi: 'Ở năm ngày, tụi mình sẽ đi rất nhiều chỗ vui! Từ đây gọi xe mất một tiếng, mai 2 giờ chúng ta xuất phát nhé.' },
+        { spk: 'B', name: '安妮', zh: '没问题，大兴机场见！', py: 'Méi wèntí, Dàxīng Jīchǎng jiàn!', vi: 'Không vấn đề gì, hẹn gặp ở sân bay Đại Hưng!' }
+      ]
+    },
+    extraQuestions: [
+      {
+        cat: 'dialogue',
+        q: 'Bạn của bạn sắp lên máy bay về nước du lịch. Câu chúc tiễn chân ấm áp nhất là:',
+        opts: [
+          '祝你一路平安，到了发微信！',
+          '我昨天坐火车去北京了。',
+          '请不要在机场说话。',
+          '我要一杯牛奶和面包。'
+        ],
+        ans: 0,
+        exp: '“一路平安” (thượng lộ bình an) là lời chúc kinh điển nhất khi tiễn người đi xa.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu diễn đạt ĐÚNG “Chiều mai chúng ta gặp nhau ở sân bay Đại Hưng”:',
+        opts: [
+          '我们明天下午见面在大兴机场。',
+          '我们明天下午在大兴机场见面。',
+          '我们在大兴机场明天下午见面。',
+          '大兴机场见面明天下午我们。'
+        ],
+        ans: 1,
+        exp: 'Trật tự chuẩn: Chủ ngữ (我们) + Thời gian (明天下午) + 在 địa điểm (在大兴机场) + Động từ (见面).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Từ nào chỉ “khoảng thời gian 1 tiếng đồng hồ”?',
+        opts: ['一点', '一个小时', '一个时间', '一时'],
+        ans: 1,
+        exp: 'Khoảng thời gian phải dùng “一个小时”; “一点” là mốc 1 giờ trên đồng hồ.'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi bạn vừa xuống xe đến nơi hẹn, nhắn WeChat cho bạn mình câu nào ngắn gọn tự nhiên nhất?',
+        opts: [
+          '我到了！你在哪个门等我？',
+          '我去了！你在哪里吃早饭？',
+          '我去年买了机票。',
+          '我行李有很多。'
+        ],
+        ans: 0,
+        exp: '“我到了！” (Tôi đến nơi rồi!) là câu báo hiệu gặp mặt cực tự nhiên.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc lịch trình của Lý Văn: “星期五晚上八点从北京坐高铁出发，十一点到西安。星期六和星期天去好玩儿的地方旅游，星期一上午坐飞机回来。” — Lý Văn đi từ Bắc Kinh đến Tây An bằng gì và mất mấy tiếng?',
+        opts: [
+          'Đi máy bay, mất 2 tiếng',
+          'Đi tàu cao tốc, mất 3 tiếng',
+          'Đi taxi, mất 1 tiếng',
+          'Đi tàu hỏa thường, mất 5 tiếng'
+        ],
+        ans: 1,
+        exp: 'Lịch trình ghi: “晚上八点从北京坐高铁出发，十一点到西安” → đi tàu cao tốc (高铁) từ 8h đến 11h là 3 tiếng.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Chọn câu có cấu trúc liên động chỉ mục đích ĐÚNG nhất:',
+        opts: [
+          '我去车站接朋友。',
+          '我接朋友车站去。',
+          '我去接朋友车站。',
+          '我在车站去接朋友。'
+        ],
+        ans: 0,
+        exp: 'Cấu trúc đúng: 去 + Địa điểm (车站) + V mục đích (接朋友).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: 'Người Trung Quốc thường nói “去旅游” hoặc “去旅行”. Từ nào dùng để khen một ĐỊA ĐIỂM DU LỊCH rất vui, thú vị?',
+        opts: ['好喝', '好吃', '好玩儿', '好听'],
+        ans: 2,
+        exp: '“好玩儿” (hǎowánr) dùng để khen nơi vui chơi/trò chơi thú vị.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “从酒店打车到机场要多久？” — B đáp về khoảng thời gian:',
+        opts: [
+          '差不多一个小时。',
+          '明天早上八点。',
+          '我要买两张机票。',
+          '这儿的苹果真便宜。'
+        ],
+        ans: 0,
+        exp: 'Câu hỏi “要多久” (mất bao lâu) được trả lời bằng khoảng thời gian: “差不多一个小时。” (khoảng một tiếng).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Khi đi du lịch ở Trung Quốc, cụm từ “打卡” (dǎkǎ) thường có nghĩa là gì?',
+        opts: [
+          'Quên hộ chiếu ở nhà',
+          'Check-in chụp ảnh ở điểm nổi tiếng',
+          'Đổi vé máy bay bị trễ',
+          'Trả phòng khách sạn'
+        ],
+        ans: 1,
+        exp: '“打卡” trong du lịch nghĩa là check-in chụp ảnh tại điểm nổi tiếng/quán hot.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Hoàn thành câu đẳng lập: “这家酒店很干净，离机场______很近。”',
+        opts: ['也', '别', '没', '哪'],
+        ans: 0,
+        exp: 'Dùng “也” (hoặc “还”) để bổ sung thêm ưu điểm thứ hai của khách sạn.'
+      },
+      {
+        cat: 'reading',
+        q: 'Đọc tin nhắn WeChat: “航班晚点了，可能晚上九点才到。行李有点儿重，你八点半再从家里出发去机场接我就行。” — Tại sao người nhắn dặn bạn 8h30 hãy xuất phát?',
+        opts: [
+          'Vì chuyến bay bị trễ, khoảng 9 giờ tối mới tới nơi',
+          'Vì họ đã tới khách sạn rồi',
+          'Vì họ đổi sang đi tàu hỏa',
+          'Vì không cần ra đón nữa'
+        ],
+        ans: 0,
+        exp: 'Tin nhắn viết rõ “航班晚点了，可能晚上九点才到” (chuyến bay bị trễ, có thể 9h tối mới đến).'
+      },
+      {
+        cat: 'vocab_trap',
+        q: '“火车” (tàu hỏa thường) khác với “高铁” ở điểm nào?',
+        opts: [
+          '高铁 là tàu cao tốc nhanh hơn',
+          '高铁 là máy bay cỡ nhỏ',
+          '高铁 là xe taxi sân bay',
+          '高铁 là xe đạp điện'
+        ],
+        ans: 0,
+        exp: '“高铁” (gāotiě) là hệ thống tàu cao tốc hiện đại và nhanh nhất Trung Quốc.'
+      },
+      {
+        cat: 'dialogue',
+        q: 'A: “你去北京打算住在哪儿？” — B đáp:',
+        opts: [
+          '我住在机场附近的酒店。',
+          '我喝了一杯热茶。',
+          '我昨天看了一个电影。',
+          '我觉得很好听。'
+        ],
+        ans: 0,
+        exp: 'Câu hỏi nơi lưu trú “住在哪儿”, đáp đúng là “我住在机场附近的酒店。” (Tôi ở khách sạn gần sân bay).'
+      },
+      {
+        cat: 'levelup',
+        q: 'Tại Bắc Kinh, nếu sợ tắc đường giờ cao điểm, cách đi ra sân bay Đại Hưng nhanh và tiện nhất được nhiều người chọn là:',
+        opts: ['坐地铁', '走路', '喝奶茶', '看电视'],
+        ans: 0,
+        exp: '“坐地铁” (đi tàu điện ngầm tuyến sân bay) tránh được kẹt xe giờ cao điểm.'
+      },
+      {
+        cat: 'grammar',
+        q: 'Sắp xếp thành câu hoàn chỉnh: [1]接 [2]去 [3]家人 [4]机场 [5]我 [6]明天',
+        opts: [
+          '5 - 6 - 2 - 4 - 1 - 3',
+          '5 - 2 - 6 - 1 - 4 - 3',
+          '6 - 1 - 3 - 5 - 2 - 4',
+          '5 - 6 - 1 - 4 - 2 - 3'
+        ],
+        ans: 0,
+        exp: '我 (5) + 明天 (6) + 去 (2) + 机场 (4) + 接 (1) + 家人 (3) → “我明天去机场接家人。” (Ngày mai tôi ra sân bay đón người nhà).'
+      }
+    ]
   }
 ];
