@@ -1758,17 +1758,24 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
                 </div>
                 <div class="rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 px-5 py-3 text-center">
                   <p class="text-[10px] font-extrabold uppercase tracking-wider text-rose-100">KHO TỪ MỞ RỘNG</p>
-                  <p id="rootsTotalStats" class="text-sm sm:text-base font-black mt-0.5">24 gốc chữ · 170+ từ</p>
+                  <p id="rootsTotalStats" class="text-sm sm:text-base font-black mt-0.5">24 gốc chữ · 4.000+ từ</p>
                 </div>
               </div>
-              <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+              <div class="mt-4 flex flex-wrap gap-2">
+                <button id="rvModeBtn-roots" onclick="setRootsOrVaultMode('roots')" type="button" class="btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-rose-500 to-pink-600 text-white shadow-sm">Sơ Đồ Từ Gốc (24 gốc)</button>
+                <button id="rvModeBtn-vault" onclick="setRootsOrVaultMode('vault')" type="button" class="btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-white/90 text-[#143052] hover:bg-white">Kho 4.000+ Từ HSK 5–6</button>
+              </div>
+              <div id="rootsMindmapControls" class="mt-4 flex flex-wrap items-center justify-between gap-3">
                 <div id="rootsLevelFilterBar" class="flex flex-wrap gap-1.5"></div>
                 <input id="rootsSearchInput" oninput="setRootsSearch(this.value)" type="text" placeholder="Tìm gốc chữ, Hán-Việt, nghĩa..."
                   class="px-4 py-2 rounded-full bg-white/95 text-[#143052] text-xs font-bold placeholder:text-slate-400 focus:outline-none w-full sm:w-64 shadow-sm" />
               </div>
             </div>
-            <div id="rootsQuickPicker" class="flex flex-wrap gap-2"></div>
-            <div id="rootsMindmapStage"></div>
+            <div id="rootsMindmapWrap" class="space-y-4">
+              <div id="rootsQuickPicker" class="flex flex-wrap gap-2"></div>
+              <div id="rootsMindmapStage"></div>
+            </div>
+            <div id="vocabVaultWrap" class="hidden"></div>
           </section>
           <!-- ==================== TAB 7: PERSONALIZED STUDY ROADMAP & PROGRESS TRACKER ==================== -->
           <section id="view-roadmap" class="hidden animate-pop space-y-5">
@@ -1880,6 +1887,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <script src="curriculum/baobei-word-families-ui.js"></script>
           <script src="curriculum/baobei-writing-lab.js"></script>
           <script src="curriculum/baobei-roadmap-ui.js"></script>
+          <script src="curriculum/vault/vault_1_daily.js"></script>
+          <script src="curriculum/vault/vault_2_work.js"></script>
+          <script src="curriculum/vault/vault_3_tech.js"></script>
+          <script src="curriculum/vault/vault_4_society.js"></script>
+          <script src="curriculum/vault/vault_5_culture.js"></script>
+          <script src="curriculum/vault/vault_6_idioms.js"></script>
+          <script src="curriculum/baobei-vault-ui.js"></script>
           <script src="assets/audio/baobei-audio.js"></script>
           <script>
  // =========================================================================
