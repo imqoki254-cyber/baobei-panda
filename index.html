@@ -1209,9 +1209,17 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           </div>
           </section>
-          <!-- ==================== TAB 2: STROKE ORDER & HANDWRITING PRACTICE ==================== -->
+          <!-- ==================== TAB 2: STROKE ORDER & HANDWRITING + HSK 1-5 WRITING LAB ==================== -->
           <section id="view-writer" class="hidden animate-pop">
           <div class="max-w-4xl mx-auto">
+          <div class="flex flex-wrap items-center gap-2 mb-5">
+            <button id="writerModeBtn-stroke" onclick="setWriterPageMode('stroke')" type="button" class="btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-sm">Tập Viết Nét (米字格)</button>
+            <button id="writerModeBtn-comp" onclick="setWriterPageMode('comp')" type="button" class="btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-white border border-teal-200 text-teal-800 hover:bg-teal-50">Dịch Câu &amp; Viết Đoạn (HSK 1 → HSK 5)</button>
+          </div>
+          <div id="writerCompositionSection" class="hidden mb-6">
+            <div id="writerCompositionMount"></div>
+          </div>
+          <div id="writerStrokeSection">
           <!-- Word Selector Strip -->
           <div class="surface-card rounded-2xl p-4 mb-6">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -1266,6 +1274,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <!-- Stroke Step Thumbnails -->
           <div id="strokeStepsGrid" class="grid grid-cols-4 gap-2 max-h-[260px] overflow-y-auto pr-1">
           <!-- Rendered dynamically via HanziWriter.loadCharacterData -->
+          </div>
           </div>
           </div>
           </div>

@@ -61,7 +61,120 @@
 
   const GRAMMAR_MARKERS = ['因为', '所以', '虽然', '但是', '不过', '不仅', '而且', '不但', '如果', '要是', '否则', '只要', '只有', '把', '被', '越来越', '既', '又', '无论', '不管', '即使', '通过', '随着', '坚持', '终于', '因此', '然而', '与其', '不如'];
 
+  const HSK5_WRITING_PACKS = [
+    {
+      id: 1,
+      titleZh: '一次难忘的尝试',
+      topic: 'Một lần thử sức đáng nhớ (Kinh nghiệm cá nhân)',
+      targetChars: 85,
+      requiredWords: [
+        { zh: '尝试', py: 'chángshì', vi: 'thử sức' },
+        { zh: '克服', py: 'kèfú', vi: 'vượt qua' },
+        { zh: '鼓励', py: 'gǔlì', vi: 'động viên' },
+        { zh: '收获', py: 'shōuhuò', vi: 'thu hoạch' },
+        { zh: '难忘', py: 'nánwàng', vi: 'khó quên' }
+      ],
+      translations: [
+        { promptVi: 'Lúc đầu tôi không dám thử, nhưng nhờ bạn bè động viên tôi đã vượt qua khó khăn.', context: 'HSK 5 · Câu nối', answerZh: '起初我不敢尝试，但是在朋友的鼓励下，我终于克服了困难。', answerPy: 'Qǐchū wǒ bù gǎn chángshì, dànshì zài péngyou de gǔlì xià, wǒ zhōngyú kèfú le kùnnan.', hints: ['尝试', '鼓励', '克服'], grammarTag: '在……下' },
+        { promptVi: 'Chuyến đi lần này không những vui mà còn giúp tôi gặt hái được nhiều kinh nghiệm.', context: 'HSK 5 · Tăng tiến', answerZh: '这次经历不仅很开心，而且让我收获了不少宝贵的经验。', answerPy: 'Zhè cì jīnglì bùjǐn hěn kāixīn, érqiě ràng wǒ shōuhuò le bùshǎo bǎoguì de jīngyàn.', hints: ['不仅', '收获'], grammarTag: '不仅……而且……' }
+      ],
+      modelParagraph: '去年我第一次尝试用中文参加演讲比赛。起初我紧张极了，但是老师和朋友们一直鼓励我不要放弃。经过一个月的练习，我终于克服了心理障碍，顺利完成了演讲。这次难忘的经历让我收获了满满的自信，也让我明白了坚持不懈的重要性。'
+    },
+    {
+      id: 2,
+      titleZh: '保持健康的生活方式',
+      topic: 'Duy trì lối sống lành mạnh & cân bằng áp lực',
+      targetChars: 85,
+      requiredWords: [
+        { zh: '熬夜', py: 'áoyè', vi: 'thức khuya' },
+        { zh: '压力', py: 'yālì', vi: 'áp lực' },
+        { zh: '规律', py: 'guīlǜ', vi: 'đều đặn' },
+        { zh: '精力', py: 'jīnglì', vi: 'năng lượng' },
+        { zh: '调整', py: 'tiáozhěng', vi: 'điều chỉnh' }
+      ],
+      translations: [
+        { promptVi: 'Vì áp lực công việc quá lớn, dạo gần đây anh ấy thường xuyên thức khuya.', context: 'HSK 5 · Nguyên nhân', answerZh: '由于工作压力太大，他最近经常熬夜。', answerPy: 'Yóuyú gōngzuò yālì tài dà, tā zuìjìn jīngcháng áoyè.', hints: ['压力', '熬夜'], grammarTag: '由于……' },
+        { promptVi: 'Chỉ khi điều chỉnh thời gian nghỉ ngơi đều đặn thì mới có đủ năng lượng làm việc.', context: 'HSK 5 · Điều kiện', answerZh: '只有调整好规律的作息，才能有充足的精力工作。', answerPy: 'Zhǐyǒu tiáozhěng hǎo guīlǜ de zuòxī, cái néng yǒu chōngzú de jīnglì gōngzuò.', hints: ['调整', '规律', '精力'], grammarTag: '只有……才……' }
+      ],
+      modelParagraph: '以前因为学习压力大，我经常熬夜看书，结果白天一点儿精力也没有。后来我意识到这样下去不行，于是决定主动调整生活习惯。现在我每天保持规律的作息，晚上十一点前睡觉，早上坚持跑步。慢慢地，我的身体和心情都变得越来越好了。'
+    },
+    {
+      id: 3,
+      titleZh: '科技如何改变生活',
+      topic: 'Công nghệ hiện đại và thói quen tiêu dùng',
+      targetChars: 85,
+      requiredWords: [
+        { zh: '便利', py: 'biànlì', vi: 'tiện lợi' },
+        { zh: '效率', py: 'xiàolǜ', vi: 'hiệu suất' },
+        { zh: '消费', py: 'xiāofèi', vi: 'tiêu dùng' },
+        { zh: '理性', py: 'lǐxìng', vi: 'lý trí' },
+        { zh: '依赖', py: 'yīlài', vi: 'phụ thuộc' }
+      ],
+      translations: [
+        { promptVi: 'Thanh toán điện tử giúp việc mua sắm trở nên vô cùng tiện lợi và nâng cao hiệu suất.', context: 'HSK 5 · Câu kiêm ngữ', answerZh: '手机支付让购物变得十分便利，也大大提高了效率。', answerPy: 'Shǒujī zhīfù ràng gòuwù biànde shífēn biànlì, yě dàdà tígāo le xiàolǜ.', hints: ['便利', '效率'], grammarTag: '让……变得……' },
+        { promptVi: 'Dù mua sắm online rất tiện, chúng ta vẫn phải giữ sự lý trí khi tiêu dùng.', context: 'HSK 5 · Nhượng bộ', answerZh: '尽管网购很方便，我们还是要保持理性消费。', answerPy: 'Jǐnguǎn wǎnggòu hěn fāngbiàn, wǒmen háishi yào bǎochí lǐxìng xiāofèi.', hints: ['理性', '消费'], grammarTag: '尽管……还是……' }
+      ],
+      modelParagraph: '如今科技给我们的生活带来了极大的便利，无论是点外卖还是在线办公，都明显提高了办事效率。然而，我们也渐渐变得过于依赖手机，甚至在网上冲动消费。因此，在享受现代科技的同时，我们应该学会理性消费，合理安排使用电子产品的时间。'
+    },
+    {
+      id: 4,
+      titleZh: '一次难忘的旅行',
+      topic: 'Chuyến du lịch mở mang tầm mắt & văn hóa',
+      targetChars: 85,
+      requiredWords: [
+        { zh: '风景', py: 'fēngjǐng', vi: 'phong cảnh' },
+        { zh: '独特', py: 'dútè', vi: 'độc đáo' },
+        { zh: '热情', py: 'rèqíng', vi: 'nhiệt tình' },
+        { zh: '风俗', py: 'fēngsú', vi: 'phong tục' },
+        { zh: '印象', py: 'yìnxiàng', vi: 'ấn tượng' }
+      ],
+      translations: [
+        { promptVi: 'Phong cảnh nơi này đẹp đến mức để lại cho tôi ấn tượng vô cùng sâu sắc.', context: 'HSK 5 · Kết quả', answerZh: '这里的风景美极了，给我留下了非常深刻的印象。', answerPy: 'Zhèlǐ de fēngjǐng měi jí le, gěi wǒ liúxià le fēicháng shēnkè de yìnxiàng.', hints: ['风景', '印象'], grammarTag: '给……留下印象' },
+        { promptVi: 'Mỗi địa phương đều có nét văn hóa và phong tục độc đáo riêng.', context: 'HSK 5 · Miêu tả', answerZh: '每个地方都有自己独特的文化和风俗。', answerPy: 'Měi gè dìfang dōu yǒu zìjǐ dútè de wénhuà hé fēngsú.', hints: ['独特', '风俗'], grammarTag: '有自己……' }
+      ],
+      modelParagraph: '今年假期我和朋友去了一座历史古城旅游。那里的自然风景十分美丽，而且有着独特的建筑和传统风俗。更让我感动的是，当地人非常热情好客，主动给我们介绍了很多地道的美食。这次愉快的旅行给我留下了难以磨灭的深刻印象。'
+    },
+    {
+      id: 5,
+      titleZh: '职场沟通与团队合作',
+      topic: 'Giao tiếp công sở và làm việc nhóm hiệu quả',
+      targetChars: 90,
+      requiredWords: [
+        { zh: '沟通', py: 'gōutōng', vi: 'giao tiếp' },
+        { zh: '合作', py: 'hézuò', vi: 'hợp tác' },
+        { zh: '效率', py: 'xiàolǜ', vi: 'hiệu suất' },
+        { zh: '主动', py: 'zhǔdòng', vi: 'chủ động' },
+        { zh: '信任', py: 'xìnrèn', vi: 'tin tưởng' }
+      ],
+      translations: [
+        { promptVi: 'Chỉ có giao tiếp thẳng thắn mới có thể xây dựng sự tin tưởng giữa các đồng nghiệp.', context: 'HSK 5 · Điều kiện', answerZh: '只有坦诚沟通，才能建立同事之间的信任。', answerPy: 'Zhǐyǒu tǎnchéng gōutōng, cái néng jiànlì tóngshì zhījiān de xìnrèn.', hints: ['沟通', '信任'], grammarTag: '只有……才……' },
+        { promptVi: 'Trong làm việc nhóm, mọi người nên chủ động hợp tác để nâng cao hiệu suất.', context: 'HSK 5 · Khuyên nhủ', answerZh: '在团队合作中，大家应该主动沟通，提高整体效率。', answerPy: 'Zài tuánduì hézuò zhōng, dàjiā yīnggāi zhǔdòng gōutōng, tígāo zhěngtǐ xiàolǜ.', hints: ['合作', '主动', '效率'], grammarTag: '在……中' }
+      ],
+      modelParagraph: '在现代职场中，良好的团队合作比个人能力更加重要。上周我们小组接到了一个紧急项目，大家主动分工并及时沟通进展。由于彼此之间充满信任，遇到分歧也能冷静讨论，最后我们的工作效率大大提高，提前完成了任务，得到了经理的一致表扬。'
+    },
+    {
+      id: 6,
+      titleZh: '学会有效学习外语',
+      topic: 'Phương pháp tự học ngoại ngữ đạt hiệu quả cao',
+      targetChars: 90,
+      requiredWords: [
+        { zh: '方法', py: 'fāngfǎ', vi: 'phương pháp' },
+        { zh: '坚持', py: 'jiānchí', vi: 'kiên trì' },
+        { zh: '积累', py: 'jīlěi', vi: 'tích lũy' },
+        { zh: '习惯', py: 'xíguàn', vi: 'thói quen' },
+        { zh: '明显', py: 'míngxiǎn', vi: 'rõ rệt' }
+      ],
+      translations: [
+        { promptVi: 'Chọn đúng phương pháp học sẽ giúp bạn làm ít mà hiệu quả gấp đôi.', context: 'HSK 5 · Thành ngữ', answerZh: '选择正确的学习方法，往往能让你事半功倍。', answerPy: 'Xuǎnzé zhèngquè de xuéxí fāngfǎ, wǎngwǎng néng ràng nǐ shì bàn gōng bèi.', hints: ['方法'], grammarTag: '往往……' },
+        { promptVi: 'Sau ba tháng kiên trì tích lũy từ vựng, trình độ tiếng Trung của tôi tiến bộ rõ rệt.', context: 'HSK 5 · Thời gian', answerZh: '坚持积累生词三个月以后，我的中文水平有了明显提高。', answerPy: 'Jiānchí jīlěi shēngcí sān gè yuè yǐhòu, wǒ de Zhōngwén shuǐpíng yǒu le míngxiǎn tígāo.', hints: ['坚持', '积累', '明显'], grammarTag: '有了明显……' }
+      ],
+      modelParagraph: '学好一门外语没有捷径，关键在于找到适合自己的方法并养成好习惯。我每天都会抽出二十分钟复习生词，把新词放进生活句子里慢慢积累。只要坚持不懈，几个月后你就会发现自己的口语和阅读能力有了非常明显的进步，真正受益匪浅。'
+    }
+  ];
+
   window.baobeiWritingState = {
+    sourceMode: 'lesson', // 'lesson' (HSK 1-4B current lesson) | 'hsk5' (6 authentic HSK 5 exam packs)
+    hsk5PackIdx: 0,
     drafts: loadDrafts(),
     apiKey: loadApiKey(),
     showKeyBox: false,
@@ -169,6 +282,63 @@
     };
   }
 
+  function getActiveWritingContext() {
+    if (window.baobeiWritingState.sourceMode === 'hsk5') {
+      const pack = HSK5_WRITING_PACKS[window.baobeiWritingState.hsk5PackIdx] || HSK5_WRITING_PACKS[0];
+      return {
+        isHsk5Pack: true,
+        lessonKey: `hsk5_pack_${pack.id}`,
+        titleLabel: `HSK 5 · Đề ${pack.id}: ${pack.titleZh}`,
+        lesson: { id: pack.id, level: 'hsk5', titleZh: pack.titleZh, titleVi: pack.topic, topic: pack.topic },
+        translations: pack.translations || [],
+        paragraph: {
+          topic: pack.topic,
+          targetChars: pack.targetChars,
+          requiredWords: pack.requiredWords,
+          grammarHint: [],
+          modelParagraph: pack.modelParagraph,
+          levelLabel: 'HSK 5'
+        }
+      };
+    }
+    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
+    if (!lesson) return null;
+    const tasks = getWritingTasksForLesson(lesson);
+    return {
+      isHsk5Pack: false,
+      lessonKey: getLessonKey(lesson),
+      titleLabel: `${tasks.paragraph.levelLabel} · Bài ${lesson.id}: Dịch Câu & Viết Đoạn`,
+      lesson,
+      ...tasks
+    };
+  }
+
+  window.setWritingSourceMode = function (mode, packIdx) {
+    window.baobeiWritingState.sourceMode = mode === 'hsk5' ? 'hsk5' : 'lesson';
+    if (typeof packIdx === 'number') window.baobeiWritingState.hsk5PackIdx = packIdx;
+    window.baobeiWritingState.lastLocalReport = null;
+    window.baobeiWritingState.lastAiReport = null;
+    if (typeof playSfx === 'function') playSfx('select');
+    renderWritingLabPanel();
+  };
+
+  window.setWriterPageMode = function (mode) {
+    const strokeWrap = document.getElementById('writerStrokeSection');
+    const compWrap = document.getElementById('writerCompositionSection');
+    const bStroke = document.getElementById('writerModeBtn-stroke');
+    const bComp = document.getElementById('writerModeBtn-comp');
+    const isComp = mode === 'comp';
+    if (strokeWrap) strokeWrap.classList.toggle('hidden', isComp);
+    if (compWrap) compWrap.classList.toggle('hidden', !isComp);
+    if (bStroke) bStroke.className = !isComp
+      ? 'btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-sm'
+      : 'btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-white border border-sky-200 text-slate-600 hover:text-[#1562C7]';
+    if (bComp) bComp.className = isComp
+      ? 'btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-teal-500 to-emerald-600 text-white border-b-[3px] border-teal-800 shadow-sm'
+      : 'btn-press px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-white border border-teal-200 text-teal-800 hover:bg-teal-50';
+    if (isComp) renderWritingLabPanel();
+  };
+
   // Character-overlap F1 similarity for translation grading
   function calcZhSimilarity(userStr, refStr) {
     const u = Array.from(cleanZhCompare(userStr));
@@ -195,12 +365,11 @@
   };
 
   window.checkTranslation = function (idx) {
-    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-    if (!lesson) return;
-    const tasks = getWritingTasksForLesson(lesson);
-    const task = tasks.translations[idx];
+    const ctx = getActiveWritingContext();
+    if (!ctx) return;
+    const task = ctx.translations[idx];
     if (!task) return;
-    const lessonKey = getLessonKey(lesson);
+    const lessonKey = ctx.lessonKey;
     const userVal = (document.getElementById(`wrTrInput-${idx}`)?.value || '').trim();
     if (!userVal) {
       showToast('Hãy nhập câu tiếng Trung trước khi chấm nhé!');
@@ -243,8 +412,8 @@
     // Live update Hanzi count & keyword badges without losing cursor focus
     const countEl = document.getElementById('wrParaCount');
     if (countEl) {
-      const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-      const target = lesson ? (TARGET_CHARS[lesson.level] || 80) : 80;
+      const ctx = getActiveWritingContext();
+      const target = ctx?.paragraph?.targetChars || 80;
       const n = countHanzi(val);
       countEl.textContent = `${n} / ${target} chữ Hán`;
       countEl.className = `px-3 py-1 rounded-full text-xs font-black ${n >= target ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' : 'bg-sky-50 text-[#1562C7] border border-sky-200'}`;
@@ -271,9 +440,9 @@
   };
 
   window.gradeParagraphLocal = function () {
-    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-    if (!lesson) return;
-    const { paragraph } = getWritingTasksForLesson(lesson);
+    const ctx = getActiveWritingContext();
+    if (!ctx) return;
+    const { paragraph, lesson } = ctx;
     const text = (document.getElementById('wrParaInput')?.value || '').trim();
     if (!text) {
       showToast('Hãy viết đoạn văn tiếng Trung trước khi bấm chấm nhé!');
@@ -338,9 +507,9 @@ Hãy trả lời theo đúng 5 mục ngắn gọn:
   }
 
   window.copyWritingPromptForAi = function () {
-    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-    if (!lesson) return;
-    const { paragraph } = getWritingTasksForLesson(lesson);
+    const ctx = getActiveWritingContext();
+    if (!ctx) return;
+    const { lesson, paragraph } = ctx;
     const text = (document.getElementById('wrParaInput')?.value || '').trim();
     if (!text) {
       showToast('Hãy viết bài trước khi sao chép gửi AI chấm nhé!');
@@ -383,8 +552,8 @@ Hãy trả lời theo đúng 5 mục ngắn gọn:
   };
 
   window.gradeParagraphWithGemini = async function () {
-    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-    if (!lesson) return;
+    const ctx = getActiveWritingContext();
+    if (!ctx) return;
     const key = window.baobeiWritingState.apiKey;
     if (!key) {
       window.baobeiWritingState.showKeyBox = true;
@@ -397,7 +566,7 @@ Hãy trả lời theo đúng 5 mục ngắn gọn:
       showToast('Hãy viết bài trước khi nhờ AI chấm chữa nhé!');
       return;
     }
-    const { paragraph } = getWritingTasksForLesson(lesson);
+    const { lesson, paragraph } = ctx;
     const prompt = buildAiGradingPrompt(lesson, paragraph, text);
 
     const outBox = document.getElementById('wrAiResultBox');
@@ -438,31 +607,56 @@ Hãy trả lời theo đúng 5 mục ngắn gọn:
     renderWritingLabPanel();
   };
 
-  // Main renderer for Kho Bài Học sub-tab #libPanel-writing
+  // Main renderer for BOTH Kho Bài Học sub-tab AND Tập Viết tab (supports HSK 1-4B lessons + 6 HSK 5 exam packs)
   window.renderWritingLabPanel = function () {
-    const box = document.getElementById('writingLabContainer');
-    if (!box) return;
-    const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : null;
-    if (!lesson) {
-      box.innerHTML = `<div class="p-6 text-center text-xs font-bold text-inkMuted">Chọn một bài học để bắt đầu luyện viết!</div>`;
+    const ctx = getActiveWritingContext();
+    const boxes = [
+      document.getElementById('writingLabContainer'),
+      document.getElementById('writerCompositionMount')
+    ].filter(Boolean);
+    if (!boxes.length) return;
+    if (!ctx) {
+      boxes.forEach(b => { b.innerHTML = `<div class="p-6 text-center text-xs font-bold text-inkMuted">Chọn một bài học để bắt đầu luyện viết!</div>`; });
       return;
     }
+    const activeTarget = (typeof currentTab !== 'undefined' && currentTab === 'writer')
+      ? (document.getElementById('writerCompositionMount') || boxes[0])
+      : (document.getElementById('writingLabContainer') || boxes[0]);
+    boxes.forEach(b => { if (b !== activeTarget) b.innerHTML = ''; });
 
-    const lessonKey = getLessonKey(lesson);
-    const { translations, paragraph } = getWritingTasksForLesson(lesson);
+    const { lessonKey, lesson, translations, paragraph, isHsk5Pack, titleLabel } = ctx;
     const paraDraft = window.baobeiWritingState.drafts[`${lessonKey}_para`] || '';
     const paraCount = countHanzi(paraDraft);
     const localRep = window.baobeiWritingState.lastLocalReport;
     const aiRep = window.baobeiWritingState.lastAiReport;
 
-    box.innerHTML = `
+    const html = `
       <div class="space-y-6">
+        <!-- HSK 1 -> HSK 5 LEVEL SWITCHER -->
+        <div class="p-3.5 rounded-2xl bg-white border-2 border-teal-100 shadow-2xs flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="setWritingSourceMode('lesson')" class="btn-press px-4 py-2 rounded-xl text-xs font-extrabold transition ${!isHsk5Pack ? 'bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white shadow-xs' : 'bg-slate-100 text-slate-600 hover:bg-sky-50'}">
+              Bài Đang Học (HSK 1 → 4B)
+            </button>
+            <button onclick="setWritingSourceMode('hsk5', ${window.baobeiWritingState.hsk5PackIdx || 0})" class="btn-press px-4 py-2 rounded-xl text-xs font-extrabold transition ${isHsk5Pack ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-xs' : 'bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100'}">
+              Kho Đề Viết HSK 5 (${HSK5_WRITING_PACKS.length} đề chuẩn)
+            </button>
+          </div>
+          ${isHsk5Pack ? `
+            <div class="flex flex-wrap gap-1.5">
+              ${HSK5_WRITING_PACKS.map((p, i) => `
+                <button onclick="setWritingSourceMode('hsk5', ${i})" class="btn-press px-3 py-1 rounded-full text-[11px] font-extrabold transition ${window.baobeiWritingState.hsk5PackIdx === i ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-700 hover:bg-amber-50'}">Đề ${p.id}</button>
+              `).join('')}
+            </div>
+          ` : `<span class="text-[11px] font-bold text-slate-500">Đang chọn: ${esc(paragraph.levelLabel)} · Bài ${lesson.id}</span>`}
+        </div>
+
         <!-- HEADER & HSK 5-6 WRITING GUIDE TOGGLE -->
         <div class="rounded-[26px] bg-gradient-to-br from-[#0F766E] via-[#0D9488] to-[#2563EB] text-white p-5 sm:p-6 shadow-md">
           <div class="flex flex-wrap items-start justify-between gap-3">
             <div class="max-w-2xl">
-              <span class="inline-flex px-3 py-1 rounded-full bg-white/20 border border-white/30 text-[10px] font-black uppercase tracking-wider">LUYỆN VIẾT THỰC CHIẾN · CHUẨN HSK 5 &amp; HSK 6</span>
-              <h3 class="text-xl sm:text-2xl font-black mt-2">${esc(paragraph.levelLabel)} · Bài ${lesson.id}: Dịch Câu &amp; Viết Đoạn</h3>
+              <span class="inline-flex px-3 py-1 rounded-full bg-white/20 border border-white/30 text-[10px] font-black uppercase tracking-wider">LUYỆN VIẾT THỰC CHIẾN · HSK 1 → HSK 5</span>
+              <h3 class="text-xl sm:text-2xl font-black mt-2">${esc(titleLabel)}</h3>
               <p class="text-xs sm:text-sm text-teal-50 font-semibold mt-1">Tự động kết hợp từ vựng sách, từ Level-Up và cấu trúc viết HSK 5 Part 2 (5 từ khóa / 80–100 chữ) + chiến thuật tóm tắt HSK 6.</p>
             </div>
             <div class="flex flex-wrap gap-2">
@@ -635,5 +829,6 @@ Hãy trả lời theo đúng 5 mục ngắn gọn:
         </div>
       </div>
     `;
+    activeTarget.innerHTML = html;
   };
 })();
