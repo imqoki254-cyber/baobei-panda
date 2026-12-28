@@ -198,6 +198,11 @@
         id: 'exam',
         label: isEnMode() ? '50-Question Exam' : 'Bài Test 50 Câu',
         badge: '50 Qs'
+      },
+      {
+        id: 'roots',
+        label: isEnMode() ? 'Roots · HSK 5–6' : 'Từ Gốc · HSK 5–6',
+        badge: `${(typeof getWordFamiliesForLesson === 'function' ? getWordFamiliesForLesson(lesson).length : 0)} gốc`
       }
     ];
 
@@ -218,6 +223,7 @@
     if (sub === 'grammar') renderGrammarList();
     if (sub === 'takeaway') renderTakeawayList();
     if (sub === 'exam') renderExamBlueprintPanel();
+    if (sub === 'roots' && typeof renderLessonRootsPanel === 'function') renderLessonRootsPanel();
   };
 
   // Rich Vocab List (Full Textbook Words + Level-Up Advanced Words)

@@ -692,6 +692,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  class="tab-btn btn-press shrink-0 px-4 py-2 rounded-2xl text-xs sm:text-[13px] font-bold tracking-tight text-slate-600 hover:text-[#1562C7] hover:bg-sky-50/90 transition-all">
           <span data-i18n="navVocab">Kho Bài Học</span>
  </button>
+          <button onclick="switchTab('roots')" id="tab-roots"
+ class="tab-btn btn-press shrink-0 px-4 py-2 rounded-2xl text-xs sm:text-[13px] font-bold tracking-tight text-rose-600 hover:text-rose-700 hover:bg-rose-50/90 transition-all">
+          <span>Mở Rộng 5–6</span>
+ </button>
           </div>
           </div>
           </header>
@@ -1637,8 +1641,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
               <div class="px-3 py-2 flex items-center justify-between"><span class="text-xs font-extrabold text-ink">HSK 4B</span><span class="text-[10px] font-bold text-rose-700">10 <span data-i18n="lessonsUnit">bài</span></span></div>
             </button>
           </div>
-          <!-- 4-IN-1 LESSON MASTERY HUB SUB-TABS -->
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <!-- 5-IN-1 LESSON MASTERY HUB SUB-TABS -->
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-2.5">
             <button id="libSubBtn-vocab" onclick="setLibrarySubTab('vocab')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-md transition-all">
               <span>Từ Vựng Sách &amp; Level-Up</span>
             </button>
@@ -1650,6 +1654,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
             </button>
             <button id="libSubBtn-exam" onclick="setLibrarySubTab('exam')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
               <span>Bài Test 50 Câu</span>
+            </button>
+            <button id="libSubBtn-roots" onclick="setLibrarySubTab('roots')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-rose-100 hover:border-rose-300 text-rose-700 transition-all">
+              <span>Từ Gốc · HSK 5–6</span>
             </button>
           </div>
 
@@ -1706,6 +1713,41 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <div id="libPanel-exam" class="hidden space-y-4">
             <div id="examBlueprintContainer"></div>
           </div>
+
+          <!-- PANEL 5: LESSON-LINKED ROOT WORD FAMILIES (CẦU NỐI HSK 5–6) -->
+          <div id="libPanel-roots" class="hidden space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-gradient-to-r from-rose-50 via-white to-sky-50 border border-rose-100">
+              <div>
+                <h4 class="text-sm sm:text-base font-extrabold text-[#143052]">Mở Rộng Vốn Từ Theo Gốc Chữ &amp; Âm Hán–Việt (HSK 4 → HSK 5 &amp; 6)</h4>
+                <p class="text-xs font-medium text-slate-600 mt-0.5">Các gốc chữ liên quan trực tiếp đến bài học này — học 1 chữ gốc, nhớ nhanh cả chùm 7–8 từ nâng cao!</p>
+              </div>
+              <button onclick="switchTab('roots')" type="button" class="btn-press px-4 py-2 rounded-full bg-rose-500 hover:bg-rose-600 text-white text-xs font-extrabold shadow-xs">Xem tất cả 24 gốc chữ →</button>
+            </div>
+            <div id="lessonRootsContainer" class="space-y-5"></div>
+          </div>
+          </section>
+          <!-- ==================== TAB 6: WORD-FAMILY MINDMAP STUDIO (HSK 1 -> HSK 5 & 6) ==================== -->
+          <section id="view-roots" class="hidden animate-pop space-y-5">
+            <div class="rounded-[28px] bg-gradient-to-br from-rose-500 via-pink-500 to-indigo-600 text-white p-6 sm:p-8 shadow-lg">
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <div class="max-w-2xl">
+                  <span class="inline-flex px-3 py-1 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-[10px] font-black tracking-wider uppercase">CẦU NỐI HSK 4 → HSK 5 &amp; HSK 6</span>
+                  <h2 class="text-2xl sm:text-3xl font-black mt-2.5">Mở Rộng Vốn Từ Theo Gốc Chữ &amp; Âm Hán–Việt</h2>
+                  <p class="text-xs sm:text-sm text-rose-50 font-semibold mt-1.5 leading-relaxed">Học 1 chữ gốc ở giữa (như <span class="font-zh font-black">打</span> · đả), bật ngay cả chùm từ ghép thực chiến từ HSK 3 lên HSK 5 &amp; 6 kèm Pinyin, âm Hán–Việt, câu ví dụ và bài luyện nhanh.</p>
+                </div>
+                <div class="rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 px-5 py-3 text-center">
+                  <p class="text-[10px] font-extrabold uppercase tracking-wider text-rose-100">KHO TỪ MỞ RỘNG</p>
+                  <p id="rootsTotalStats" class="text-sm sm:text-base font-black mt-0.5">24 gốc chữ · 170+ từ</p>
+                </div>
+              </div>
+              <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+                <div id="rootsLevelFilterBar" class="flex flex-wrap gap-1.5"></div>
+                <input id="rootsSearchInput" oninput="setRootsSearch(this.value)" type="text" placeholder="Tìm gốc chữ, Hán-Việt, nghĩa..."
+                  class="px-4 py-2 rounded-full bg-white/95 text-[#143052] text-xs font-bold placeholder:text-slate-400 focus:outline-none w-full sm:w-64 shadow-sm" />
+              </div>
+            </div>
+            <div id="rootsQuickPicker" class="flex flex-wrap gap-2"></div>
+            <div id="rootsMindmapStage"></div>
           </section>
           <!-- ==================== MULTI-LEVEL HSK COURSE LIBRARY (HSK 1 / 2 / 4A / 4B) ==================== -->
           <section id="view-hsk4" class="hidden animate-pop">
@@ -1809,6 +1851,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <script src="curriculum/hsk4b_p2.js"></script>
           <script src="curriculum/curriculum-engine.js"></script>
           <script src="curriculum/baobei-studio-ui.js"></script>
+          <script src="curriculum/word-families.js"></script>
+          <script src="curriculum/baobei-word-families-ui.js"></script>
           <script src="assets/audio/baobei-audio.js"></script>
           <script>
  // =========================================================================
@@ -3736,7 +3780,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  syncBgmForTab(tabName);
  stopRainGame();
 
- const tabs = ['home', 'adventure', 'flashcard', 'writer', 'games', 'dialogue', 'vocab', 'hsk4'];
+ const tabs = ['home', 'adventure', 'flashcard', 'writer', 'games', 'dialogue', 'vocab', 'roots', 'hsk4'];
  tabs.forEach(tabKey => {
  const view = document.getElementById(`view-${tabKey}`);
  const btn = document.getElementById(`tab-${tabKey}`);
@@ -3773,6 +3817,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (typeof renderLibraryHub === 'function') renderLibraryHub();
  else { renderVocabList(); renderGrammarList(); }
  }
+ if (tabName === 'roots' && typeof renderRootsStudio === 'function') renderRootsStudio();
  if (tabName === 'home') { const v = document.getElementById('baobeiIntroVideo'); if (v && v.paused) { v.muted = true; v.play().catch(()=>{}); } }
  if (tabName === 'hsk4') { if (activeStudyLevel === 'hsk3') activeStudyLevel = 'hsk4'; state.studyLevel = activeStudyLevel; try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {} syncLevelButtonsUI(); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile(); }
  if (protectedTabs.includes(tabName)) persistLearnerProfile();
