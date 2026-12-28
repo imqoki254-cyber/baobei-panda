@@ -1074,10 +1074,15 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <section id="view-flashcard" class="hidden animate-pop">
           <!-- Top Controls Bar -->
           <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2">
           <span id="fcCounter" class="px-3.5 py-1.5 rounded-full bg-panda-soft border border-panda-softBorder text-xs font-extrabold text-panda-purple">
  Thẻ 1 / 12
  </span>
+          <div class="inline-flex items-center gap-1 p-1 rounded-full bg-sky-50/90 border border-sky-200/80">
+            <button id="fcTier-all" onclick="setFlashcardTierFilter('all')" type="button" class="btn-press px-3 py-1.5 rounded-full text-xs font-extrabold bg-[#2482F5] text-white shadow-2xs transition">Tất cả</button>
+            <button id="fcTier-core" onclick="setFlashcardTierFilter('core')" type="button" class="btn-press px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-gray-200 text-inkMuted hover:text-[#1562C7] transition">Sách</button>
+            <button id="fcTier-levelup" onclick="setFlashcardTierFilter('levelup')" type="button" class="btn-press px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-gray-200 text-inkMuted hover:text-[#1562C7] transition">Level-Up</button>
+          </div>
           <button onclick="togglePinyinVisibility()" id="togglePinyinBtn" data-i18n="fcHidePinyin"
  class="btn-press px-3.5 py-1.5 rounded-full border border-gray-200 bg-white text-xs font-bold text-ink hover:bg-panda-soft transition">
  Ẩn Pinyin
@@ -1156,20 +1161,22 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  Cho rằng, tưởng rằng
  </h3>
           <!-- Example Sentence from Book -->
-          <div id="fcExampleBox" class="mt-4 p-4 rounded-2xl bg-panda-soft/65 border border-panda-softBorder">
+          <div id="fcExampleBox" class="mt-3 p-3.5 rounded-2xl bg-panda-soft/65 border border-panda-softBorder">
           <div class="flex items-center justify-between mb-1">
-          <span data-i18n="fcExampleLabel" class="text-[11px] font-extrabold text-panda-purple uppercase tracking-wider">Ví dụ trong giáo trình</span>
+          <span id="fcExampleLabelEl" data-i18n="fcExampleLabel" class="text-[11px] font-extrabold text-panda-purple uppercase tracking-wider">Ví dụ trong giáo trình</span>
           <button onclick="event.stopPropagation(); speakExample()" data-i18n="fcListenSentence" class="text-xs font-extrabold text-panda-purple hover:underline">
  Nghe câu
  </button>
           </div>
-          <p id="fcExampleZh" class="font-zh text-lg sm:text-xl font-bold text-ink leading-relaxed">
+          <p id="fcExampleZh" class="font-zh text-base sm:text-lg font-bold text-ink leading-relaxed">
  我还以为是同乐呢，他们看上去有点儿像。
  </p>
-          <p id="fcExampleVi" class="text-xs font-semibold text-inkMuted mt-1">
+          <p id="fcExamplePy" class="text-[11px] font-bold text-panda-purple mt-0.5"></p>
+          <p id="fcExampleVi" class="text-xs font-semibold text-inkMuted mt-0.5">
  Tôi còn tưởng là Đồng Lạc cơ, trông họ hơi giống nhau.
  </p>
           </div>
+          <div id="fcLevelUpNoteBox" class="hidden mt-2.5 px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 text-[11px] font-semibold text-amber-950 leading-snug"></div>
           </div>
           <div data-i18n="fcFlipBackHint" class="text-center text-xs font-semibold text-inkMuted pt-2 border-t border-gray-100">
  Chạm lại để quay về mặt chữ Hán
@@ -1493,10 +1500,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           <section id="view-dialogue" class="hidden animate-pop">
           <!-- Sub-mode switcher -->
           <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div class="inline-flex rounded-full bg-white p-1 border border-gray-200 shadow-2xs">
+          <div class="inline-flex flex-wrap rounded-full bg-white p-1 border border-gray-200 shadow-2xs gap-1">
           <button onclick="setDialogueSubMode('roleplay')" id="dlgSub-roleplay" data-i18n="dlgRoleplayTab"
  class="btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-panda-purple text-white">
  Đóng Vai Hội Thoại Sách
+ </button>
+          <button onclick="setDialogueSubMode('takeaway')" id="dlgSub-takeaway" data-i18n="dlgTakeawayTab"
+ class="btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-inkMuted hover:text-ink">
+ Câu Đúc Kết Đời Sống
  </button>
           <button onclick="setDialogueSubMode('ai')" id="dlgSub-ai" data-i18n="dlgAiTab"
  class="btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-inkMuted hover:text-ink">
@@ -1626,31 +1637,74 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
               <div class="px-3 py-2 flex items-center justify-between"><span class="text-xs font-extrabold text-ink">HSK 4B</span><span class="text-[10px] font-bold text-rose-700">10 <span data-i18n="lessonsUnit">bài</span></span></div>
             </button>
           </div>
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <!-- Left 7 Cols: Vocabulary List -->
-          <div class="lg:col-span-7 surface-card rounded-[30px] p-5 sm:p-6">
-          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <h3 data-i18n="vocabListTitle" class="text-base sm:text-lg font-extrabold text-ink">Danh Sách Từ Vựng Bài Học</h3>
-          <input id="vocabSearchInput" oninput="renderVocabList()" type="text" placeholder="Tìm Hán tự, Pinyin, nghĩa..."
- class="px-3.5 py-2 rounded-full bg-panda-soft/50 border border-panda-softBorder text-xs font-semibold focus:outline-none focus:border-panda-purple w-full sm:w-56" />
+          <!-- 4-IN-1 LESSON MASTERY HUB SUB-TABS -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+            <button id="libSubBtn-vocab" onclick="setLibrarySubTab('vocab')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-b from-[#3B9EFF] to-[#2482F5] text-white border-b-[3px] border-[#1562C7] shadow-md transition-all">
+              <span>Từ Vựng Sách &amp; Level-Up</span>
+            </button>
+            <button id="libSubBtn-grammar" onclick="setLibrarySubTab('grammar')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+              <span>Ngữ Pháp &amp; Bài Tập</span>
+            </button>
+            <button id="libSubBtn-takeaway" onclick="setLibrarySubTab('takeaway')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+              <span>Câu Đúc Kết Đời Sống</span>
+            </button>
+            <button id="libSubBtn-exam" onclick="setLibrarySubTab('exam')" type="button" class="btn-press flex items-center justify-between gap-2 px-4 py-3 rounded-2xl text-xs sm:text-sm font-extrabold bg-white border-2 border-sky-100 hover:border-sky-300 text-[#143052] transition-all">
+              <span>Bài Test 50 Câu</span>
+            </button>
           </div>
-          <div id="vocabTableBody" class="space-y-2.5 max-h-[540px] overflow-y-auto pr-1">
-          <!-- Vocab cards injected here -->
+
+          <!-- PANEL 1: FULL TEXTBOOK VOCABULARY + LEVEL-UP ADVANCED VOCABULARY -->
+          <div id="libPanel-vocab" class="surface-card rounded-[30px] p-5 sm:p-6 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h3 data-i18n="vocabListTitle" class="text-base sm:text-lg font-extrabold text-ink">Toàn Bộ Từ Mới Sách Giáo Trình &amp; Từ Vựng Level-Up</h3>
+                <p class="text-xs font-medium text-inkMuted mt-0.5">Đầy đủ 100% từ mới chuẩn 《新HSK教程》 kèm kho từ mở rộng Level-Up giao tiếp thực chiến ngoài đời.</p>
+              </div>
+              <input id="vocabSearchInput" oninput="renderVocabList()" type="text" placeholder="Tìm Hán tự, Pinyin, nghĩa..."
+                class="px-4 py-2.5 rounded-full bg-panda-soft/50 border border-panda-softBorder text-xs font-semibold focus:outline-none focus:border-panda-purple w-full sm:w-64" />
+            </div>
+            <div id="vocabTierFilterBar" class="flex flex-wrap items-center gap-2"></div>
+            <div id="vocabTableBody" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              <!-- Vocab cards injected here -->
+            </div>
           </div>
+
+          <!-- PANEL 2: DEEP GRAMMAR + INTERACTIVE GRAMMAR DRILLS -->
+          <div id="libPanel-grammar" class="hidden surface-card rounded-[30px] p-5 sm:p-7 space-y-5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-panda-soft text-panda-purple flex items-center justify-center text-base font-black shrink-0">语</span>
+              <div>
+                <h3 data-i18n="grammarTitle" class="text-base sm:text-lg font-extrabold text-ink">Ngữ Pháp Chuyên Sâu &amp; Bài Tập Thực Hành (小语讲堂)</h3>
+                <p id="grammarBookSubtitle" class="text-xs font-medium text-inkMuted">Công thức, phân tích chuyên sâu, bẫy lỗi thường gặp và bài tập trắc nghiệm tương tác từng chủ điểm</p>
+              </div>
+            </div>
+            <div id="grammarDrillSummaryBar"></div>
+            <div id="grammarListContainer" class="space-y-5">
+              <!-- Grammar cards & interactive drills injected here -->
+            </div>
           </div>
-          <!-- Right 5 Cols: Xiaoyu's Grammar Notes (小语讲堂) -->
-          <div class="lg:col-span-5 surface-card rounded-[30px] p-5 sm:p-6">
-          <div class="flex items-center gap-2.5 mb-4">
-          <span class="w-8 h-8 rounded-xl bg-panda-soft text-panda-purple flex items-center justify-center text-sm font-extrabold">语</span>
-          <div>
-          <h3 data-i18n="grammarTitle" class="text-base font-extrabold text-ink">Ngữ Pháp Trọng Tâm (小语讲堂)</h3>
-          <p id="grammarBookSubtitle" class="text-[11px] font-medium text-inkMuted">Tóm tắt cấu trúc chuẩn sách 《新HSK教程3》</p>
+
+          <!-- PANEL 3: REAL-LIFE SYNTHESIS SENTENCES ("CÂU ĐÚC KẾT ĐỜI SỐNG") -->
+          <div id="libPanel-takeaway" class="hidden surface-card rounded-[30px] p-5 sm:p-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] font-black uppercase tracking-wider">ỨNG DỤNG NGAY SAU KHI HỌC TỪ</span>
+                <h3 class="text-base sm:text-lg font-extrabold text-ink mt-1">Các Câu Đúc Kết Thân Thuộc Dùng Hàng Ngày Trong Đời Sống</h3>
+                <p class="text-xs font-medium text-inkMuted mt-0.5">Ghép các từ vựng và ngữ pháp vừa học trong bài thành những câu nói tự nhiên nhất ngoài đời thực. Chạm vào từ gạch chân để nghe phát âm.</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="takeawayPyToggleBtn" onclick="toggleTakeawayPinyin()" type="button" class="btn-press px-3.5 py-2 rounded-full border border-slate-200 bg-white text-xs font-extrabold text-ink hover:bg-sky-50">Ẩn Pinyin</button>
+                <button onclick="playAllTakeawaySentences()" type="button" class="btn-press px-4 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">Nghe cả bộ câu</button>
+              </div>
+            </div>
+            <div id="takeawayListContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <!-- Real-life takeaway sentences injected here -->
+            </div>
           </div>
-          </div>
-          <div id="grammarListContainer" class="space-y-3.5">
-          <!-- Grammar cards injected here -->
-          </div>
-          </div>
+
+          <!-- PANEL 4: 50-QUESTION LESSON MASTERY EXAM BLUEPRINT -->
+          <div id="libPanel-exam" class="hidden space-y-4">
+            <div id="examBlueprintContainer"></div>
           </div>
           </section>
           <!-- ==================== MULTI-LEVEL HSK COURSE LIBRARY (HSK 1 / 2 / 4A / 4B) ==================== -->
@@ -1702,34 +1756,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
               </div>
             </div>
           </footer>
-          <!-- ==================== LESSON REVIEW MODAL (HSK 1 -> HSK 4B) ==================== -->
-          <div id="lessonReviewModal" class="hidden fixed inset-0 z-[90] bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
-            <div class="review-scene relative w-full max-w-6xl shadow-2xl" role="dialog" aria-modal="true" aria-label="Lesson review">
-              <div class="review-top-panel">
-                <div class="review-heading">
-                  <div class="min-w-0">
-                    <span id="reviewLevelTag" class="inline-flex rounded-full bg-white/80 text-[#7656ef] px-3 py-1 text-[10px] sm:text-xs font-extrabold shadow-sm">HSK 3 · ÔN TẬP</span>
-                    <h3 id="reviewTitle" class="font-extrabold text-base sm:text-xl text-[#252b45] mt-1">Ôn tập bài học</h3>
-                    <p id="reviewSubtitle" class="text-[10px] sm:text-xs text-slate-600 mt-0.5"></p>
-                  </div>
-                  <button onclick="closeLessonReview()" data-i18n="closeBtn" class="shrink-0 rounded-full bg-white/85 border border-white px-3.5 py-2 text-[10px] sm:text-xs font-extrabold text-slate-700 shadow-sm">Đóng</button>
-                </div>
-                <div class="review-status">
-                  <span id="reviewQuestionCount">Câu 1 / 10</span>
-                  <span id="reviewScoreLabel">Đúng: 0</span>
-                </div>
-                <div class="review-progress"><div id="reviewProgressBar" style="width:0%"></div></div>
-                <div id="reviewQuestionPanel" class="review-question-panel">
-                  <p id="reviewQuestionType" class="text-[10px] sm:text-xs uppercase tracking-wider font-extrabold text-[#7959ef]">TỪ VỰNG</p>
-                  <h4 id="reviewQuestionPrompt" class="font-zh text-2xl sm:text-4xl font-black text-[#252b45] text-center py-2 sm:py-3">你好</h4>
-                  <p id="reviewPromptSub" class="text-center text-[10px] sm:text-xs font-bold text-[#7959ef]"></p>
-                  <div id="reviewFeedback" class="hidden text-[10px] sm:text-xs font-bold mt-2 rounded-xl p-2"></div>
-                </div>
-              </div>
-              <div id="reviewAnswerOptions" class="review-answer-grid">
-                <button class="review-option">Đáp án A</button><button class="review-option">Đáp án B</button><button class="review-option">Đáp án C</button><button class="review-option">Đáp án D</button>
-              </div>
-              <div id="reviewFooter" class="review-footer"><button id="reviewNextButton" onclick="nextLessonReviewQuestion()" disabled class="rounded-full bg-[#7959ef]/50 text-white px-5 py-2.5 text-xs font-extrabold">Câu tiếp theo →</button></div>
+          <!-- ==================== 50-QUESTION LESSON MASTERY EXAM MODAL (HSK 1 -> HSK 4B) ==================== -->
+          <div id="lessonReviewModal" class="hidden fixed inset-0 z-[90] bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-2 sm:p-5">
+            <div id="examStudioMount" class="relative w-full max-w-4xl rounded-[30px] bg-white border-2 border-white shadow-2xl overflow-hidden" role="dialog" aria-modal="true" aria-label="50-Question Lesson Mastery Exam">
             </div>
           </div>
           <!-- ==================== LESSON SELECTOR MODAL ==================== -->
@@ -1767,6 +1796,19 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
           </div>
           <script src="hsk-extra-lessons.js"></script>
           <script src="hsk-en-pack.js"></script>
+          <script src="curriculum/hsk1_p1.js"></script>
+          <script src="curriculum/hsk1_p2.js"></script>
+          <script src="curriculum/hsk2_p1.js"></script>
+          <script src="curriculum/hsk2_p2.js"></script>
+          <script src="curriculum/hsk3_p1.js"></script>
+          <script src="curriculum/hsk3_p2.js"></script>
+          <script src="curriculum/hsk3_p3.js"></script>
+          <script src="curriculum/hsk4a_p1.js"></script>
+          <script src="curriculum/hsk4a_p2.js"></script>
+          <script src="curriculum/hsk4b_p1.js"></script>
+          <script src="curriculum/hsk4b_p2.js"></script>
+          <script src="curriculum/curriculum-engine.js"></script>
+          <script src="curriculum/baobei-studio-ui.js"></script>
           <script src="assets/audio/baobei-audio.js"></script>
           <script>
  // =========================================================================
@@ -3192,12 +3234,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    const h1 = typeof HSK1_LESSONS !== 'undefined' ? HSK1_LESSONS : [];
    const h2 = typeof HSK2_LESSONS !== 'undefined' ? HSK2_LESSONS : [];
    const h4b = typeof HSK4B_LESSONS !== 'undefined' ? HSK4B_LESSONS : [];
+   const checkTuple = (arr) => Array.isArray(arr?.[0]?.words?.[0]);
    const map = {
-     hsk1:  { key:'hsk1',  label:'HSK 1',  book:'《新HSK教程1》',  cover:'assets/level-hsk1.jpg',  lessons:h1,             isTuple:true },
-     hsk2:  { key:'hsk2',  label:'HSK 2',  book:'《新HSK教程2》',  cover:'assets/level-hsk2.jpg',  lessons:h2,             isTuple:true },
-     hsk3:  { key:'hsk3',  label:'HSK 3',  book:'《新HSK教程3》',  cover:'assets/level-hsk3.jpg',  lessons:LESSONS,        isTuple:false },
-     hsk4:  { key:'hsk4',  label:'HSK 4A', book:'《新HSK教程4上》', cover:'assets/level-hsk4a.jpg', lessons:HSK4A_LESSONS,  isTuple:true },
-     hsk4b: { key:'hsk4b', label:'HSK 4B', book:'《新HSK教程4下》', cover:'assets/level-hsk4b.jpg', lessons:h4b,            isTuple:true }
+     hsk1:  { key:'hsk1',  label:'HSK 1',  book:'《新HSK教程1》',  cover:'assets/level-hsk1.jpg',  lessons:h1,             isTuple:checkTuple(h1) },
+     hsk2:  { key:'hsk2',  label:'HSK 2',  book:'《新HSK教程2》',  cover:'assets/level-hsk2.jpg',  lessons:h2,             isTuple:checkTuple(h2) },
+     hsk3:  { key:'hsk3',  label:'HSK 3',  book:'《新HSK教程3》',  cover:'assets/level-hsk3.jpg',  lessons:LESSONS,        isTuple:checkTuple(LESSONS) },
+     hsk4:  { key:'hsk4',  label:'HSK 4A', book:'《新HSK教程4上》', cover:'assets/level-hsk4a.jpg', lessons:HSK4A_LESSONS,  isTuple:checkTuple(HSK4A_LESSONS) },
+     hsk4b: { key:'hsk4b', label:'HSK 4B', book:'《新HSK教程4下》', cover:'assets/level-hsk4b.jpg', lessons:h4b,            isTuple:checkTuple(h4b) }
    };
    return map[key] || map.hsk3;
  }
@@ -3223,21 +3266,30 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function normalizeHSK4Word(w, lessonId, level = activeStudyLevel) {
    if (!Array.isArray(w)) {
      const viOrig = w.viOrig !== undefined ? w.viOrig : w.vi;
-     return { ...w, viOrig, vi: getWordMeaning({ zh: w.zh, viOrig }), lessonId, level };
+     const locMeaning = uiLang === 'en' && w.en ? w.en : getWordMeaning({ zh: w.zh, viOrig });
+     return { ...w, viOrig, vi: locMeaning, lessonId, level };
    }
-   return { zh:w[0], py:w[1], pos:'', viOrig:w[2], vi:getWordMeaning(w), exZh:'', exVi:'', lessonId, level };
+   return { zh:w[0], py:w[1], pos:w[2] && w.length >= 8 ? w[2] : '', viOrig:w.length >= 8 ? w[3] : w[2], vi:getWordMeaning(w.length >= 8 ? [w[0], w[1], w[3]] : w), en:w.length >= 8 ? w[4] : '', exZh:w.length >= 8 ? w[5] : '', exPy:w.length >= 8 ? w[6] : '', exVi:w.length >= 8 ? w[7] : '', noteVi:w[8] || '', lessonId, level };
  }
- function getAllWords(level = activeStudyLevel) {
+ function getLessonCombinedWords(lesson, levelKey, tier = 'all') {
+   if (!lesson) return [];
+   const core = (lesson.words || []).map(w => normalizeHSK4Word(w, lesson.id, levelKey));
+   const lu = (lesson.levelUpWords || []).map(w => normalizeHSK4Word(w, lesson.id, levelKey));
+   if (tier === 'core') return core;
+   if (tier === 'levelup') return lu;
+   return [...core, ...lu];
+ }
+ function getAllWords(level = activeStudyLevel, tier = 'all') {
    const meta = getLevelMeta(level);
-   return meta.lessons.flatMap(l => l.words.map(w => normalizeHSK4Word(w, l.id, meta.key)));
+   return meta.lessons.flatMap(l => getLessonCombinedWords(l, meta.key, tier));
  }
- function getActiveWords() {
+ function getActiveWords(tier = 'all') {
    const meta = getLevelMeta(activeStudyLevel);
    const activeId = getActiveLessonIdForLevel(activeStudyLevel);
-   if (activeId === 'all') return getAllWords(activeStudyLevel);
+   if (activeId === 'all') return getAllWords(activeStudyLevel, tier);
    const lesson = meta.lessons.find(l => l.id === activeId) || meta.lessons[0];
    if (!lesson) return [];
-   return lesson.words.map(w => normalizeHSK4Word(w, lesson.id, meta.key));
+   return getLessonCombinedWords(lesson, meta.key, tier);
  }
  function getActiveLessonObj() {
    const meta = getLevelMeta(activeStudyLevel);
@@ -3245,21 +3297,27 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    const l = activeId === 'all' ? meta.lessons[0] : (meta.lessons.find(x => x.id === activeId) || meta.lessons[0]);
    if (!l) return LESSONS[0];
    const locTitle = getLessonTitle(meta.key, l);
+   const coreWords = (l.words || []).map(w => normalizeHSK4Word(w, l.id, meta.key));
+   const levelUpWords = (l.levelUpWords || []).map(w => normalizeHSK4Word(w, l.id, meta.key));
    if (!meta.isTuple) {
      return {
        ...l,
-       titleViOrig: l.titleVi,
+       titleViOrig: l.titleViOrig || l.titleVi,
        titleVi: locTitle,
-       words: l.words.map(w => normalizeHSK4Word(w, l.id, meta.key))
+       words: coreWords,
+       levelUpWords,
+       allWords: [...coreWords, ...levelUpWords]
      };
    }
    return {
      ...l,
      titleViOrig: l.titleVi,
      titleVi: locTitle,
-     words: l.words.map(w => normalizeHSK4Word(w, l.id, meta.key)),
-     grammar: (l.grammar || []).map((g, i) => ({ title: `${i + 1}. ${g}`, desc: `${t('grammarDefaultDesc')} ${meta.label}.`, ex: '' })),
-     dialogue: null
+     words: coreWords,
+     levelUpWords,
+     allWords: [...coreWords, ...levelUpWords],
+     grammar: (l.grammar || []).map((g, i) => typeof g === 'string' ? ({ title: `${i + 1}. ${g}`, desc: `${t('grammarDefaultDesc')} ${meta.label}.`, ex: '' }) : g),
+     dialogue: l.dialogue || null
    };
  }
  function syncLevelButtonsUI() {
@@ -3453,7 +3511,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const container = document.getElementById('homeFeaturedCourses');
 
  container.innerHTML = featured.map((item, idx) => {
- const itemWords = item.words.map(w => normalizeHSK4Word(w, item.id, meta.key));
+ const itemWords = getLessonCombinedWords(item, meta.key, 'all');
  const mCount = itemWords.filter(w => state.mastered[w.zh]).length;
  const p = itemWords.length ? Math.round((mCount / itemWords.length) * 100) : 0;
  const isCurrent = item.id === l.id;
@@ -3508,7 +3566,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  `;
 
  html += meta.lessons.map((l, idx) => {
- const lWords = l.words.map(w => normalizeHSK4Word(w, l.id, meta.key));
+ const lWords = getLessonCombinedWords(l, meta.key, 'all');
  const done = lWords.filter(w => state.mastered[w.zh]).length;
  const active = activeId === l.id;
  const thumb = getLessonThumb(meta.key, l, idx);
@@ -3610,7 +3668,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   const bHead = document.getElementById('hskCourseListHeading'); if (bHead) bHead.textContent = `${t('hskRoadmapPrefix')} ${meta.label}`;
   grid.innerHTML = meta.lessons.map((l, idx) => {
     const locTitle = getLessonTitle(lvl, l);
-    return `<button onclick="selectHSK4Lesson(${l.id})" class="lux-card text-left overflow-hidden rounded-2xl border-2 bg-white ${activeId===l.id?'border-[#2482F5] ring-2 ring-sky-100':'border-gray-100 hover:border-sky-200'}"><div class="aspect-[16/10] w-full overflow-hidden bg-sky-50"><img src="${getLessonThumb(lvl, l, idx)}" alt="${t('lessonPrefix')} ${l.id}" class="w-full h-full object-cover" /></div><div class="p-3"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-[#1562C7] tracking-wider">${t('lessonPrefix').toUpperCase()} ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">${l.words.length} ${t('wordsUnit')}</span></div><h4 class="font-zh font-bold text-[#143052] mt-1 truncate">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-0.5 truncate">${locTitle}</p></div></button>`;
+    const totalW = (l.words?.length || 0) + (l.levelUpWords?.length || 0);
+    return `<button onclick="selectHSK4Lesson(${l.id})" class="lux-card text-left overflow-hidden rounded-2xl border-2 bg-white ${activeId===l.id?'border-[#2482F5] ring-2 ring-sky-100':'border-gray-100 hover:border-sky-200'}"><div class="aspect-[16/10] w-full overflow-hidden bg-sky-50"><img src="${getLessonThumb(lvl, l, idx)}" alt="${t('lessonPrefix')} ${l.id}" class="w-full h-full object-cover" /></div><div class="p-3"><div class="flex items-center justify-between gap-2"><span class="text-[10px] font-extrabold text-[#1562C7] tracking-wider">${t('lessonPrefix').toUpperCase()} ${String(l.id).padStart(2,'0')}</span><span class="text-[10px] text-inkMuted">${totalW} ${t('wordsUnit')}</span></div><h4 class="font-zh font-bold text-[#143052] mt-1 truncate">${l.titleZh}</h4><p class="text-[11px] text-inkMuted mt-0.5 truncate">${locTitle}</p></div></button>`;
   }).join('');
   const count=document.getElementById('hsk4LessonCount'); if(count) count.textContent=`${meta.lessons.length} ${t('lessonsUnit')} · ${meta.label}`;
   renderHSK4LessonDetail();
@@ -3629,7 +3688,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
   const l = meta.lessons.find(x => x.id === activeId) || meta.lessons[0];
   if (!l) return;
   const locTitle = getLessonTitle(lvl, l);
-  box.innerHTML=`<div class="rounded-2xl overflow-hidden mb-4 aspect-[16/10] bg-sky-50"><img src="${getLessonThumb(lvl, l, 0)}" alt="${locTitle}" class="w-full h-full object-cover" /></div><div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-sky-100 text-[#1562C7] text-[10px] font-extrabold">${meta.label} · ${t('lessonPrefix').toUpperCase()} ${l.id}</span><span class="text-[10px] text-inkMuted">${l.pages ? `${t('hskPagesPrefix')} ${l.pages}` : ''}</span></div><h3 class="font-zh text-2xl font-black text-[#143052] mt-2.5">${l.titleZh}</h3><p class="font-bold text-[#1562C7] text-sm mt-1">${locTitle}</p><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">${t('hskKeyVocab')}</h4><div class="grid grid-cols-2 gap-2">${l.words.map(w=>`<div class="rounded-xl bg-slate-50 border border-slate-100 p-2.5"><div class="font-zh text-lg font-bold text-ink">${w[0]}</div><div class="text-[10px] font-bold text-[#1562C7]">${w[1]}</div><div class="text-[11px] text-slate-600 mt-0.5">${getWordMeaning(w)}</div></div>`).join('')}</div></div><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">${t('hskGrammarNotes')}</h4><div class="space-y-2">${(l.grammar||[]).map((g,i)=>`<div class="flex gap-2 p-2.5 rounded-xl bg-[#F2F8FF]"><span class="text-xs font-black text-[#1562C7]">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${g}</span></div>`).join('')}</div></div><div class="mt-4 grid grid-cols-2 gap-2"><button onclick="switchTab('flashcard')" class="duo-btn duo-btn-sky rounded-xl p-2.5 text-xs font-extrabold">${t('modeFlashcard')}</button><button onclick="switchTab('writer')" class="rounded-xl bg-amber-50 text-amber-800 border border-amber-200 p-2.5 text-xs font-extrabold">${t('modeWriter')}</button><button onclick="switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 border border-blue-200 p-2.5 text-xs font-extrabold">${t('modeGames')}</button><button onclick="openLessonReview(${l.id})" class="rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 p-2.5 text-xs font-extrabold">${t('modeReview')}</button></div>`;
+  const normWords = getLessonCombinedWords(l, lvl, 'all');
+  const coreCount = (l.words || []).length;
+  const luCount = (l.levelUpWords || []).length;
+  box.innerHTML=`<div class="rounded-2xl overflow-hidden mb-4 aspect-[16/10] bg-sky-50"><img src="${getLessonThumb(lvl, l, 0)}" alt="${locTitle}" class="w-full h-full object-cover" /></div><div class="flex items-center justify-between gap-3"><span class="px-3 py-1 rounded-full bg-sky-100 text-[#1562C7] text-[10px] font-extrabold">${meta.label} · ${t('lessonPrefix').toUpperCase()} ${l.id}</span><span class="text-[10px] font-bold text-inkMuted">${coreCount} từ sách + ${luCount} Level-Up</span></div><h3 class="font-zh text-2xl font-black text-[#143052] mt-2.5">${l.titleZh}</h3><p class="font-bold text-[#1562C7] text-sm mt-1">${locTitle}</p><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">${t('hskKeyVocab')} (${normWords.length})</h4><div class="grid grid-cols-2 gap-2 max-h-64 overflow-y-auto pr-1">${normWords.map(w=>`<div class="rounded-xl ${w.tier==='levelup'?'bg-amber-50/70 border-amber-200':'bg-slate-50 border-slate-100'} border p-2.5"><div class="flex items-center justify-between gap-1"><span class="font-zh text-lg font-bold text-ink">${w.zh}</span>${w.tier==='levelup'?'<span class="text-[9px] font-black px-1.5 py-0.5 rounded bg-amber-200 text-amber-900">LV+</span>':''}</div><div class="text-[10px] font-bold text-[#1562C7]">${w.py}</div><div class="text-[11px] text-slate-600 mt-0.5">${w.vi}</div></div>`).join('')}</div></div><div class="mt-4"><h4 class="font-extrabold text-sm text-ink mb-2">${t('hskGrammarNotes')}</h4><div class="space-y-2">${(l.grammar||[]).map((g,i)=>`<div class="flex gap-2 p-2.5 rounded-xl bg-[#F2F8FF]"><span class="text-xs font-black text-[#1562C7]">${i+1}.</span><span class="text-xs font-semibold text-slate-700">${typeof g === 'string' ? g : g.title}</span></div>`).join('')}</div></div><div class="mt-4 grid grid-cols-2 gap-2"><button onclick="switchTab('vocab')" class="duo-btn duo-btn-sky rounded-xl p-2.5 text-xs font-extrabold">Mở Kho Bài Học</button><button onclick="switchTab('flashcard')" class="rounded-xl bg-amber-50 text-amber-800 border border-amber-200 p-2.5 text-xs font-extrabold">${t('modeFlashcard')}</button><button onclick="switchTab('games')" class="rounded-xl bg-blue-50 text-blue-700 border border-blue-200 p-2.5 text-xs font-extrabold">${t('modeGames')}</button><button onclick="openLessonReview(${l.id})" class="rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 p-2.5 text-xs font-extrabold">${t('modeReview')}</button></div>`;
  }
 
  // =========================================================================
@@ -3785,8 +3847,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (tabName === 'games') selectGameMode(activeGameMode);
  if (tabName === 'dialogue') initDialogueTab();
  if (tabName === 'vocab') {
- renderVocabList();
- renderGrammarList();
+ if (typeof renderLibraryHub === 'function') renderLibraryHub();
+ else { renderVocabList(); renderGrammarList(); }
  }
  if (tabName === 'home') { const v = document.getElementById('baobeiIntroVideo'); if (v && v.paused) { v.muted = true; v.play().catch(()=>{}); } }
  if (tabName === 'hsk4') { if (activeStudyLevel === 'hsk3') activeStudyLevel = 'hsk4'; state.studyLevel = activeStudyLevel; try { localStorage.setItem('baobeiStudyLevel', activeStudyLevel); } catch(e) {} syncLevelButtonsUI(); renderHSK4Library(); renderLessonControls(); updateHeaderStats(); persistLearnerProfile(); }
@@ -3798,7 +3860,10 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // 6. FLASHCARD ENGINE (MI-ZI-GE + KAITI FONT)
  // =========================================================================
  function rebuildFlashcardDeck() {
- let words = getActiveWords();
+ const fcTier = window.baobeiStudioState?.fcTier || 'all';
+ let words = getActiveWords(fcTier);
+ if (!words.length) words = getActiveWords('all');
+ if (typeof updateFlashcardTierPillsUI === 'function') updateFlashcardTierPillsUI();
  if (onlyUnmastered) {
  const filtered = words.filter(w => !state.mastered[w.zh]);
  if (filtered.length > 0) words = filtered;
@@ -3818,7 +3883,14 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  inner.classList.toggle('rotate-y-180', isCardFlipped);
 
  document.getElementById('fcCounter').textContent = `${t('fcCardPrefix')} ${fcIndex + 1} / ${currentDeck.length}`;
- document.getElementById('fcPosBadge').textContent = w.pos || getLevelMeta(activeStudyLevel).label;
+ const posEl = document.getElementById('fcPosBadge');
+ if (w.tier === 'levelup') {
+   posEl.className = 'px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-xs font-black text-amber-900';
+   posEl.textContent = `LEVEL-UP${w.pos ? ' · ' + w.pos : ''}`;
+ } else {
+   posEl.className = 'px-3 py-1 rounded-full bg-panda-soft text-xs font-extrabold text-panda-purple';
+   posEl.textContent = w.pos ? `SÁCH · ${w.pos}` : getLevelMeta(activeStudyLevel).label;
+ }
  document.getElementById('fcPinyin').textContent = showPinyin ? w.py : '••••••';
  document.getElementById('fcMasteredBadge').classList.toggle('hidden', !state.mastered[w.zh]);
 
@@ -3826,7 +3898,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const chars = Array.from(w.zh);
  const boxSize = chars.length === 1 ? 'w-36 h-36 sm:w-44 sm:h-44 text-7xl sm:text-8xl'
  : chars.length === 2 ? 'w-28 h-28 sm:w-32 sm:h-32 text-5xl sm:text-6xl'
- : 'w-20 h-20 sm:w-24 sm:h-24 text-4xl sm:text-5xl';
+ : chars.length === 3 ? 'w-20 h-20 sm:w-24 sm:h-24 text-4xl sm:text-5xl'
+ : 'w-16 h-16 sm:w-20 sm:h-20 text-3xl sm:text-4xl';
 
  document.getElementById('fcMiZiGrid').innerHTML = chars.map(ch => `
  <div class="mi-zi-ge ${boxSize} flex items-center justify-center">
@@ -3841,10 +3914,20 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  const exBox = document.getElementById('fcExampleBox');
  if (exBox) exBox.classList.toggle('hidden', !w.exZh);
  document.getElementById('fcExampleZh').textContent = w.exZh || '';
+ const exPyEl = document.getElementById('fcExamplePy');
+ if (exPyEl) {
+   exPyEl.textContent = w.exPy || '';
+   exPyEl.classList.toggle('hidden', !w.exPy);
+ }
  const exViEl = document.getElementById('fcExampleVi');
  if (exViEl) {
-   exViEl.textContent = uiLang === 'en' ? '' : (w.exVi || '');
-   exViEl.classList.toggle('hidden', uiLang === 'en' || !w.exVi);
+   exViEl.textContent = w.exVi || '';
+   exViEl.classList.toggle('hidden', !w.exVi);
+ }
+ const noteBox = document.getElementById('fcLevelUpNoteBox');
+ if (noteBox) {
+   noteBox.textContent = w.noteVi ? `Mẹo Level-Up: ${w.noteVi}` : '';
+   noteBox.classList.toggle('hidden', !w.noteVi);
  }
  }
 
@@ -4542,8 +4625,20 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
 
  // --- GAME 4: SENTENCE BUILDER ---
  function initBuildGame() {
- const words = getActiveWords();
- buildSentences = [...words].sort(() => Math.random() - 0.5).slice(0, 8);
+ const lesson = typeof getActiveLessonRich === 'function' ? getActiveLessonRich() : getActiveLessonObj();
+ const takeawayPool = (lesson?.takeawaySentences || []).map(ts => ({
+   zh: ts.usedWords?.[0] || ts.zh,
+   py: ts.py,
+   vi: uiLang === 'en' && ts.en ? ts.en : ts.vi,
+   exZh: ts.zh,
+   exVi: `[${ts.contextVi}] ${uiLang === 'en' && ts.en ? ts.en : ts.vi}`
+ }));
+ const wordSentPool = getActiveWords().filter(w => w.exZh).map(w => ({
+   ...w,
+   exVi: w.exVi || w.vi
+ }));
+ const merged = [...takeawayPool, ...wordSentPool].sort(() => Math.random() - 0.5);
+ buildSentences = (merged.length ? merged : [...getActiveWords()].sort(() => Math.random() - 0.5)).slice(0, 8);
  buildIdx = 0;
  renderBuildQuestion();
  }
@@ -4566,8 +4661,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  if (!item) return;
 
  document.getElementById('buildQNum').textContent = buildIdx + 1;
- const isWordMode = !item.exZh || uiLang === 'en';
- document.getElementById('buildPromptVi').textContent = isWordMode ? `${t('buildWordPromptPrefix')} ${item.vi}` : item.exVi;
+ const isWordMode = !item.exZh;
+ document.getElementById('buildPromptVi').textContent = isWordMode ? `${t('buildWordPromptPrefix')} ${item.vi}` : (item.exVi || item.vi);
  document.getElementById('buildHintPinyin').textContent = isWordMode ? `${item.zh} · ${item.py}` : item.exZh;
  document.getElementById('buildHintPinyin').classList.add('hidden');
  document.getElementById('buildFeedback').classList.add('hidden');
@@ -4632,13 +4727,13 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function speakBuildSentence() {
  const item = buildSentences[buildIdx];
  if (!item) return;
- const isWordMode = !item.exZh || uiLang === 'en';
+ const isWordMode = !item.exZh;
  speakChinese(isWordMode ? item.zh : item.exZh, 0.9);
  }
 
  function checkBuildSentence() {
  const item = buildSentences[buildIdx];
- const isWordMode = !item.exZh || uiLang === 'en';
+ const isWordMode = !item.exZh;
  const targetSource = isWordMode ? item.zh : item.exZh;
  const userStr = buildChosenTokens.map(tok => tok.text).join('');
  const targetClean = targetSource.replace(/[。！？，、]/g, '');
@@ -4672,18 +4767,22 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // =========================================================================
  function setDialogueSubMode(mode) {
  dialogueSubMode = mode;
- document.getElementById('dialogue-roleplay-panel').classList.toggle('hidden', mode !== 'roleplay');
+ const isLinesMode = mode === 'roleplay' || mode === 'takeaway';
+ document.getElementById('dialogue-roleplay-panel').classList.toggle('hidden', !isLinesMode);
  document.getElementById('roleplayToolbar').classList.toggle('hidden', mode !== 'roleplay');
  document.getElementById('dialogue-ai-panel').classList.toggle('hidden', mode !== 'ai');
 
- document.getElementById('dlgSub-roleplay').className = mode === 'roleplay'
- ? "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-panda-purple text-white"
- : "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-inkMuted hover:text-ink";
- document.getElementById('dlgSub-ai').className = mode === 'ai'
- ? "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-panda-purple text-white"
- : "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-inkMuted hover:text-ink";
+ ['roleplay', 'takeaway', 'ai'].forEach(k => {
+   const btn = document.getElementById(`dlgSub-${k}`);
+   if (btn) {
+     btn.className = mode === k
+       ? "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-panda-purple text-white"
+       : "btn-press px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-inkMuted hover:text-ink";
+   }
+ });
 
  if (mode === 'ai') resetAiChat();
+ else initDialogueTab();
  }
 
  function setUserRole(role) {
@@ -4720,7 +4819,19 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
 
  function getDialogueForLesson(lesson) {
-   if (uiLang === 'vi' && lesson.dialogue && lesson.dialogue.lines && lesson.dialogue.lines.length) return lesson.dialogue;
+   if (dialogueSubMode === 'takeaway' && Array.isArray(lesson.takeawaySentences) && lesson.takeawaySentences.length) {
+     return {
+       scene: uiLang === 'en' ? 'Real-Life Daily Sentences' : 'Các Câu Đúc Kết Giao Tiếp Đời Sống',
+       lines: lesson.takeawaySentences.map((ts, i) => ({
+         spk: String(i + 1),
+         name: ts.contextVi || 'Đời sống',
+         zh: ts.zh,
+         py: ts.py,
+         vi: uiLang === 'en' && ts.en ? ts.en : ts.vi
+       }))
+     };
+   }
+   if (lesson.dialogue && lesson.dialogue.lines && lesson.dialogue.lines.length) return lesson.dialogue;
    const meta = getLevelMeta(activeStudyLevel);
    const ws = (lesson.words || []).slice(0, 6);
    const w1 = ws[0] || { zh: lesson.titleZh, py: '', vi: lesson.titleVi };
@@ -4978,67 +5089,29 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // 10. VOCABULARY & GRAMMAR LIST RENDERER
  // =========================================================================
  function renderVocabList() {
- const container = document.getElementById('vocabTableBody');
- if (!container) return;
- const query = (document.getElementById('vocabSearchInput')?.value || '').trim().toLowerCase();
- let words = getActiveWords();
-
- if (query) {
- words = words.filter(w =>
- w.zh.toLowerCase().includes(query) ||
- w.py.toLowerCase().includes(query) ||
- w.vi.toLowerCase().includes(query)
- );
- }
-
- container.innerHTML = words.map(w => {
- const isDone = !!state.mastered[w.zh];
- return `
- <div class="p-3.5 rounded-2xl border ${isDone ? 'border-emerald-200 bg-emerald-50/35' : 'border-gray-100 bg-white hover:border-panda-softBorder'} flex items-center justify-between gap-3 transition-all duration-300">
-          <div class="min-w-0">
-          <div class="flex items-baseline gap-2 flex-wrap">
-          <span class="font-zh text-2xl font-bold text-[#143052]">${w.zh}</span>
-          <span class="text-xs font-extrabold text-[#1562C7]">${w.py}</span>
-          ${w.pos ? `<span class="text-[11px] font-semibold text-inkMuted">(${w.pos})</span>` : ''}
- ${isDone ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-extrabold">${t('fcMasteredBadge')}</span>` : ''}
- </div>
-          <p class="text-xs sm:text-sm font-extrabold text-ink mt-0.5">${w.vi}</p>
-          ${w.exZh ? `<p class="text-[11px] font-medium text-inkMuted truncate mt-0.5">${w.exZh}</p>` : ''}
-          </div>
-          <div class="flex items-center gap-1.5 shrink-0">
-          <button onclick="speakChinese('${w.zh}')" title="${t('vocabListen')}"
- class="btn-press px-3 h-8 rounded-full bg-sky-50 hover:bg-[#2482F5] hover:text-white text-[#1562C7] text-[11px] font-extrabold transition">${t('vocabListen')}</button>
-          <button onclick="openWriterForWord('${w.zh}')" title="${t('vocabWrite')}"
- class="btn-press px-3 h-8 rounded-full bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[11px] font-extrabold transition">${t('vocabWrite')}</button>
-          </div>
-          </div>
- `;
- }).join('');
+   if (typeof renderVocabListEnhanced === 'function') {
+     renderVocabListEnhanced();
+     return;
+   }
  }
 
  function renderGrammarList() {
- const container = document.getElementById('grammarListContainer');
- if (!container) return;
- const meta = getLevelMeta(activeStudyLevel);
- const sub = document.getElementById('grammarBookSubtitle');
- if (sub) sub.textContent = `${t('grammarSubPrefix')} ${meta.book}`;
- const lesson = getActiveLessonObj();
- container.innerHTML = (lesson.grammar || []).map(g => `
- <div class="p-4 rounded-2xl bg-panda-soft/55 border border-panda-softBorder">
-          <h4 class="text-xs sm:text-sm font-extrabold text-panda-purple">${g.title}</h4>
-          <p class="text-xs font-medium text-ink mt-1 leading-relaxed">${g.desc}</p>
-          ${g.ex ? `<div class="mt-2.5 p-2.5 rounded-xl bg-white border border-purple-100 flex items-center justify-between gap-2">
-          <span class="font-zh text-base font-bold text-ink">${g.ex}</span>
-          <button onclick="speakChinese('${g.ex.split('(')[0].trim().replace(/'/g, "\\'")}')" class="text-xs font-extrabold text-panda-purple shrink-0">${t('vocabListen')}</button>
-          </div>` : ''}
-          </div>
- `).join('');
+   if (typeof renderGrammarListEnhanced === 'function') {
+     renderGrammarListEnhanced();
+     if (typeof renderLibraryHub === 'function' && currentTab === 'vocab') {
+       const sub = window.baobeiStudioState?.libSubTab;
+       if (sub === 'takeaway' && typeof renderTakeawayList === 'function') renderTakeawayList();
+       if (sub === 'exam' && typeof renderExamBlueprintPanel === 'function') renderExamBlueprintPanel();
+     }
+     return;
+   }
  }
 
  // =========================================================================
  // 11. INITIALIZATION & KEYBOARD SHORTCUTS
  // =========================================================================
  function initApp() {
+ if (typeof activateBaobeiFullCurriculum === 'function') activateBaobeiFullCurriculum();
  loadState();
  if (state.studyLevel) activeStudyLevel = VALID_STUDY_LEVELS.includes(state.studyLevel) ? state.studyLevel : 'hsk3';
  state.hsk4ActiveLesson = Number(state.hsk4ActiveLesson) || 1;
