@@ -5148,6 +5148,7 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  // =========================================================================
  function initApp() {
  if (typeof activateBaobeiFullCurriculum === 'function') activateBaobeiFullCurriculum();
+ if (typeof distributeVaultIntoLessons === 'function') distributeVaultIntoLessons();
  loadState();
  if (state.studyLevel) activeStudyLevel = VALID_STUDY_LEVELS.includes(state.studyLevel) ? state.studyLevel : 'hsk3';
  state.hsk4ActiveLesson = Number(state.hsk4ActiveLesson) || 1;

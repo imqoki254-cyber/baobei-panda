@@ -59,6 +59,86 @@
     return set.size;
   };
 
+  // Topic affinity map: matches each HSK 5-6 Vault pack into the most relevant lessons across HSK 1 -> HSK 4B
+  const VAULT_LESSON_KEYWORDS = {
+    daily: /chào|tên|gia đình|bạn|nhớ|quên|cảm xúc|tính cách|sinh nhật|ngày|nghỉ|thói quen|hạnh phúc|hàng xóm|tình cảm|người thân|cuộc sống/i,
+    work: /làm việc|công ty|nghề|mua|bán|giá|tiền|thuê|ứng tuyển|phỏng vấn|kế hoạch|hợp|ngân hàng|thẻ|kinh doanh|thời gian|lịch/i,
+    tech: /học|trường|đại học|thi|đọc|sách|điện thoại|máy|công nghệ|quét mã|internet|thư viện|chuyên ngành|ngôn ngữ|kiến thức|bài|nghiên cứu/i,
+    society: /thành phố|giao thông|sân bay|tàu|thời tiết|mùa|môi trường|khu dân cư|quốc tịch|luật|tin tức|xã hội|gấu trúc|miền bắc|miền nam|xe/i,
+    culture: /ăn|uống|trà|phim|âm nhạc|du lịch|khách sạn|tham quan|tết|quà|bệnh|sức khỏe|thể thao|vận động|ảnh|lịch sử|văn hóa|trang phục|mặc|đồ uống/i,
+    idioms: /suốt đời|thành công|thay đổi|giải quyết|truyền cảm hứng|khen|cảm ơn|tiếp tục|kiên trì|đời|mới|thích|giới thiệu|trải nghiệm|học hỏi|đọc/i
+  };
+
+  window.distributeVaultIntoLessons = function () {
+    const packs = getVaultPacks();
+    if (!packs.length) return;
+    const allLevels = [
+      { key: 'hsk1', arr: typeof HSK1_LESSONS !== 'undefined' ? HSK1_LESSONS : [] },
+      { key: 'hsk2', arr: typeof HSK2_LESSONS !== 'undefined' ? HSK2_LESSONS : [] },
+      { key: 'hsk3', arr: typeof LESSONS !== 'undefined' ? LESSONS : [] },
+      { key: 'hsk4', arr: typeof HSK4A_LESSONS !== 'undefined' ? HSK4A_LESSONS : [] },
+      { key: 'hsk4b', arr: typeof HSK4B_LESSONS !== 'undefined' ? HSK4B_LESSONS : [] }
+    ];
+    const allLessons = allLevels.flatMap(g => g.arr.map(l => ({ level: g.key, lesson: l })));
+    if (!allLessons.length) return;
+
+    // Avoid running twice on the same lesson objects
+    if (allLessons[0].lesson._vaultDistributed) return;
+    allLessons.forEach(x => { x.lesson._vaultDistributed = true; });
+
+    // Pre-build a set of existing words per lesson to prevent duplicates inside a lesson
+    const seenPerLesson = new Map();
+    allLessons.forEach(({ lesson }) => {
+      const s = new Set();
+      (lesson.words || []).forEach(w => s.add(Array.isArray(w) ? w[0] : w.zh));
+      (lesson.levelUpWords || []).forEach(w => s.add(Array.isArray(w) ? w[0] : w.zh));
+      seenPerLesson.set(lesson, s);
+    });
+
+    packs.forEach(pack => {
+      const re = VAULT_LESSON_KEYWORDS[pack.key];
+      let targets = allLessons.filter(({ lesson }) => {
+        const hay = `${lesson.titleVi || ''} ${lesson.topic || ''}`;
+        return re ? re.test(hay) : true;
+      });
+      // Spread idioms/academic words mostly to HSK 3, 4A, 4B for natural difficulty ramp
+      if (pack.key === 'idioms') {
+        const upper = targets.filter(x => x.level === 'hsk3' || x.level === 'hsk4' || x.level === 'hsk4b');
+        if (upper.length >= 10) targets = upper;
+      }
+      if (!targets.length) targets = allLessons;
+
+      pack.words.forEach((w, idx) => {
+        const [zh, py, hv, vi, hsk] = w;
+        const pick = targets[idx % targets.length].lesson;
+        const seen = seenPerLesson.get(pick);
+        if (!seen || seen.has(zh)) return;
+        seen.add(zh);
+        if (!Array.isArray(pick.levelUpWords)) pick.levelUpWords = [];
+        const richObj = {
+          zh,
+          py,
+          pos: hsk,
+          viOrig: vi,
+          vi,
+          en: `${vi} (${hv})`,
+          exZh: '',
+          exPy: '',
+          exVi: '',
+          noteVi: `Mở rộng ${hsk} · ${pack.title} · Hán–Việt: ${hv}`,
+          tier: 'levelup',
+          hskTag: hsk,
+          hanViet: hv,
+          fromVault: true,
+          lessonId: pick.id,
+          level: pick.level
+        };
+        pick.levelUpWords.push(richObj);
+        if (Array.isArray(pick.allWords)) pick.allWords.push(richObj);
+      });
+    });
+  };
+
   window.setRootsOrVaultMode = function (mode) {
     window.baobeiVaultState.mode = mode === 'vault' ? 'vault' : 'roots';
     const rootsBox = document.getElementById('rootsMindmapWrap');
