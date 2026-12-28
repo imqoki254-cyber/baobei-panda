@@ -861,7 +861,7 @@
           </div>
 
           <div class="flex-1 overflow-y-auto p-5 sm:p-7 space-y-6">
-            <div class="p-6 rounded-[26px] bg-gradient-to-br from-[#123E7C] via-[#1D63C2] to-[#5B4SF5] text-white flex flex-col sm:flex-row items-center justify-between gap-5">
+            <div class="p-6 rounded-[26px] bg-gradient-to-br from-[#123E7C] via-[#1D63C2] to-[#4F46E5] text-white flex flex-col sm:flex-row items-center justify-between gap-5">
               <div class="flex items-center gap-4">
                 <img src="assets/panda-celebrate.png" onerror="this.src='assets/baobei-mascot-orig.jpg'" alt="Panda" class="w-20 h-20 rounded-2xl bg-white p-1.5 object-contain shrink-0 shadow-md" />
                 <div>
