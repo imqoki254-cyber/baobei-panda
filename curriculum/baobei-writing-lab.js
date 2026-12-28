@@ -185,11 +185,27 @@
     showGuide: false
   };
 
+  function scopedDraftKey() {
+    const uid = (typeof baobeiUser !== 'undefined' && baobeiUser?.uid) ? baobeiUser.uid : 'guest';
+    return `${DRAFT_KEY}_${uid}`;
+  }
   function loadDrafts() {
-    try { return JSON.parse(localStorage.getItem(DRAFT_KEY) || '{}') || {}; } catch (e) { return {}; }
+    try {
+      if (typeof state !== 'undefined' && state.writingDrafts && Object.keys(state.writingDrafts).length) {
+        return { ...state.writingDrafts };
+      }
+      return JSON.parse(localStorage.getItem(scopedDraftKey()) || localStorage.getItem(DRAFT_KEY) || '{}') || {};
+    } catch (e) { return {}; }
   }
   function saveDrafts() {
-    try { localStorage.setItem(DRAFT_KEY, JSON.stringify(window.baobeiWritingState.drafts)); } catch (e) {}
+    try {
+      localStorage.setItem(scopedDraftKey(), JSON.stringify(window.baobeiWritingState.drafts));
+      if (typeof state !== 'undefined') {
+        state.writingDrafts = { ...window.baobeiWritingState.drafts };
+        state.writingChecks = { ...window.baobeiWritingState.translationChecks };
+        if (typeof saveState === 'function') saveState();
+      }
+    } catch (e) {}
   }
   function loadApiKey() {
     try { return localStorage.getItem(AI_KEY_STORAGE) || ''; } catch (e) { return ''; }
@@ -390,6 +406,7 @@
     window.baobeiWritingState.translationChecks[`${lessonKey}_${idx}`] = {
       score, sim, usedHints, missingHints, hasPunct, userVal
     };
+    saveDrafts();
 
     if (score >= 8) {
       if (typeof playSfx === 'function') playSfx('correct');

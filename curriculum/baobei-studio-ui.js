@@ -346,6 +346,10 @@
     const key = `${lesson.level}_${lesson.id}_${gIdx}_${dIdx}`;
     if (window.baobeiStudioState.grammarAnswers[key] !== undefined) return;
     window.baobeiStudioState.grammarAnswers[key] = optIdx;
+    if (typeof state !== 'undefined') {
+      state.grammarAnswers = { ...(state.grammarAnswers || {}), [key]: optIdx };
+      if (typeof saveState === 'function') saveState();
+    }
 
     const drill = lesson.grammar?.[gIdx]?.drills?.[dIdx];
     if (drill) {
@@ -366,6 +370,12 @@
     Object.keys(window.baobeiStudioState.grammarAnswers).forEach(k => {
       if (k.startsWith(prefix)) delete window.baobeiStudioState.grammarAnswers[k];
     });
+    if (typeof state !== 'undefined' && state.grammarAnswers) {
+      Object.keys(state.grammarAnswers).forEach(k => {
+        if (k.startsWith(prefix)) delete state.grammarAnswers[k];
+      });
+      if (typeof saveState === 'function') saveState();
+    }
     if (typeof playSfx === 'function') playSfx('tap');
     renderGrammarListEnhanced();
   };

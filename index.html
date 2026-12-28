@@ -2824,7 +2824,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  function defaultLearningState() {
  return {
  currentLessonId: 1, currentAdventureId: 1, studyLevel: 'hsk3', hsk4ActiveLesson: 1,
- reviewProgress: {}, xp: 0, streak: 1,
+ levelActiveLessons: { hsk1: 1, hsk2: 1, hsk3: 1, hsk4: 1, hsk4b: 11 },
+ reviewProgress: {}, grammarAnswers: {}, writingDrafts: {}, writingChecks: {},
+ xp: 0, streak: 1,
  lastStudyDate: new Date().toDateString(),
  mastered: {}, matchRecords: {}
  };
@@ -2834,7 +2836,11 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  currentAdventureId: 1,
  studyLevel: 'hsk3',
  hsk4ActiveLesson: 1,
+ levelActiveLessons: { hsk1: 1, hsk2: 1, hsk3: 1, hsk4: 1, hsk4b: 11 },
  reviewProgress: {},
+ grammarAnswers: {},
+ writingDrafts: {},
+ writingChecks: {},
  xp: 0,
  streak: 1,
  lastStudyDate: new Date().toDateString(),
@@ -3004,6 +3010,18 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  }
 
  function refreshAfterAccountSync() {
+ if (state.levelActiveLessons && typeof levelActiveLessons === 'object') {
+   Object.assign(levelActiveLessons, state.levelActiveLessons);
+ }
+ if (window.baobeiStudioState) {
+   window.baobeiStudioState.grammarAnswers = { ...(state.grammarAnswers || {}) };
+ }
+ if (window.baobeiWritingState) {
+   window.baobeiWritingState.drafts = { ...(state.writingDrafts || {}) };
+   window.baobeiWritingState.translationChecks = { ...(state.writingChecks || {}) };
+   window.baobeiWritingState.lastLocalReport = null;
+   window.baobeiWritingState.lastAiReport = null;
+ }
  updateHeaderStats();
  renderLessonControls();
  renderHomeDashboard();
@@ -3011,6 +3029,9 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
  rebuildFlashcardDeck();
  renderVocabList();
  renderGrammarList();
+ if (typeof renderLibraryHub === 'function' && currentTab === 'vocab') renderLibraryHub();
+ if (typeof renderWritingLabPanel === 'function' && (currentTab === 'writer' || (currentTab === 'vocab' && window.baobeiStudioState?.libSubTab === 'writing'))) renderWritingLabPanel();
+ if (typeof renderRootsStudio === 'function' && currentTab === 'roots') renderRootsStudio();
  if (typeof renderAdventureDetail === 'function') {
  const detail = document.getElementById('adventureDetail');
  if (detail && !detail.classList.contains('hidden')) renderAdventureDetail(Number(state.currentLessonId) || 1);
@@ -3315,6 +3336,8 @@ window.BAO_BEI_FIREBASE_CONFIG = firebaseConfig;
    if (level === 'hsk3') { state.currentLessonId = id; levelActiveLessons.hsk3 = id; }
    else if (level === 'hsk4') { hsk4ActiveLesson = id; state.hsk4ActiveLesson = id === 'all' ? 1 : id; levelActiveLessons.hsk4 = id; }
    else { levelActiveLessons[level] = id; }
+   state.levelActiveLessons = { ...levelActiveLessons };
+   if (typeof saveState === 'function') saveState();
  }
  function getLessonThumb(level, lesson, idx = 0) {
    const id = lesson && lesson.id ? lesson.id : (idx + 1);
